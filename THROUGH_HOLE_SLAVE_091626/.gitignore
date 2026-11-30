@@ -1,0 +1,25 @@
+# KiCad lock files
+~*.lck
+
+# KiCad autosave files
+_autosave-*
+
+# KiCad backup directories
+*-backups/
+
+# KiCad footprint cache
+fp-info-cache
+
+# Backup files
+*.bak
+
+# VS Code local history
+.history/
+
+# Netlist files (can be regenerated)
+*.net
+
+# Generated exports (regenerate from source)
+*.gbr
+*.drl
+*.pos

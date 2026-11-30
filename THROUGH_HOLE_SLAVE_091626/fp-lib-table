@@ -1,4 +1,5 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "DOWNLOADED_FOOTPRINT")(type "KiCad")(uri "C:/Users/SUBASRI/Downloads/091626_PCB_CHECK_BACKUP-20260916T010413Z-1-001/091626_PCB_CHECK_BACKUP/FOOTPRINT_091626/FOOTPRINT")(options "")(descr ""))
+	(version 7)
+	(lib (name "DOWNLOADED_FOOTPRINT") (type "KiCad") (uri "C:/Users/SUBASRI/Downloads/091626_PCB_CHECK_BACKUP-20260916T010413Z-1-001/091626_PCB_CHECK_BACKUP/FOOTPRINT_091626/FOOTPRINT") (options "") (descr ""))
+	(lib (name "deva_lib") (type "KiCad") (uri "${KIPRJMOD}/deva_lib.pretty") (options "") (descr ""))
 )

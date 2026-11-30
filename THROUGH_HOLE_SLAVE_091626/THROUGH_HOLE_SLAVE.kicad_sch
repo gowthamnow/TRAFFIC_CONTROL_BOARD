@@ -1,7 +1,7 @@
 (kicad_sch
-	(version 20231120)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "8.0")
+	(generator_version "10.0")
 	(uuid "3cabee44-f35a-4ea9-a55c-577032c145c9")
 	(paper "A4")
 	(title_block
@@ -164,17 +164,23 @@
 	(sheet
 		(at 109.22 34.29)
 		(size 67.31 125.73)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "75ba1abc-3d49-40dc-b20a-dccf91df4cc8")
 		(property "Sheetname" "MCU"
 			(at 109.22 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -184,6 +190,8 @@
 		)
 		(property "Sheetfile" "MCU.kicad_sch"
 			(at 109.22 160.6046 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -193,153 +201,153 @@
 		)
 		(pin "MCU_POLE_RED" output
 			(at 176.53 97.79 0)
+			(uuid "f329d7bc-28de-423f-879f-0fdea9c0ac92")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "f329d7bc-28de-423f-879f-0fdea9c0ac92")
 		)
 		(pin "MCU_POLE_AMBER" output
 			(at 176.53 101.6 0)
+			(uuid "a77deddc-1503-4703-a411-9a5b7125bb19")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a77deddc-1503-4703-a411-9a5b7125bb19")
 		)
 		(pin "MCU_POLE_GREEN1" output
 			(at 176.53 105.41 0)
+			(uuid "d8585e6f-5468-4089-bd15-0b812fad4e62")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "d8585e6f-5468-4089-bd15-0b812fad4e62")
 		)
 		(pin "MCU_POLE_GREEN2" output
 			(at 176.53 109.22 0)
+			(uuid "0e8ecff6-1ef0-436a-82d5-fb9f1a47f0d9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "0e8ecff6-1ef0-436a-82d5-fb9f1a47f0d9")
 		)
 		(pin "MCU_POLE_RED_RB" input
 			(at 176.53 118.11 0)
+			(uuid "5a2f871e-757c-4e46-ae7f-255553298857")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "5a2f871e-757c-4e46-ae7f-255553298857")
 		)
 		(pin "MCU_POLE_AMBER_RB" input
 			(at 176.53 121.92 0)
+			(uuid "c975b120-8301-4e30-8f84-49159df285c6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "c975b120-8301-4e30-8f84-49159df285c6")
 		)
 		(pin "MCU_POLE_GREEN1_RB" input
 			(at 176.53 125.73 0)
+			(uuid "be7630b2-ff34-4591-b0d4-7ed91e7e9cd0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "be7630b2-ff34-4591-b0d4-7ed91e7e9cd0")
 		)
 		(pin "MCU_POLE_GREEN2_RB" input
 			(at 176.53 129.54 0)
+			(uuid "68a96708-00b5-41e6-a164-88dd450d282a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "68a96708-00b5-41e6-a164-88dd450d282a")
 		)
 		(pin "RS485_MCU_TX_ENABLE" output
 			(at 176.53 45.72 0)
+			(uuid "a6d2a282-f1cb-44d3-98dc-64157fe49cb7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "a6d2a282-f1cb-44d3-98dc-64157fe49cb7")
 		)
 		(pin "RS485_MCU_TX" output
 			(at 176.53 40.64 0)
+			(uuid "43bf7eff-c3f0-49db-8b99-b044043812b7")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "43bf7eff-c3f0-49db-8b99-b044043812b7")
 		)
 		(pin "RS485_MCU_RX" input
 			(at 176.53 36.83 0)
+			(uuid "4d64c4d6-f649-4b5d-9b19-213571ae34f9")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "4d64c4d6-f649-4b5d-9b19-213571ae34f9")
 		)
 		(pin "RS232_DEBUG_RX" input
 			(at 109.22 97.79 180)
+			(uuid "655f51a8-09fe-484f-90d0-f83e4163531e")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "655f51a8-09fe-484f-90d0-f83e4163531e")
 		)
 		(pin "RS232_DEBUG_TX" output
 			(at 109.22 101.6 180)
+			(uuid "76742407-4cbd-47ab-bbaa-b73d1d5895ad")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "76742407-4cbd-47ab-bbaa-b73d1d5895ad")
 		)
 		(pin "TOOL0" bidirectional
 			(at 109.22 105.41 180)
+			(uuid "11a82c6b-ddfa-4139-b489-1384d3968312")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "11a82c6b-ddfa-4139-b489-1384d3968312")
 		)
 		(pin "RESETn" input
 			(at 109.22 109.22 180)
+			(uuid "b1504c31-afa7-4146-a51f-00aa42404c41")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "b1504c31-afa7-4146-a51f-00aa42404c41")
 		)
 		(instances
 			(project "THROUGH_HOLE_SLAVE"
@@ -352,17 +360,23 @@
 	(sheet
 		(at 220.98 91.44)
 		(size 35.56 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "93d5f5e0-1a24-4f84-8c28-6546d0322964")
 		(property "Sheetname" "POLE_IF"
 			(at 220.98 90.7284 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -372,6 +386,8 @@
 		)
 		(property "Sheetfile" "POLE_IF.kicad_sch"
 			(at 220.98 136.4746 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -381,83 +397,83 @@
 		)
 		(pin "MCU_POLE_RED_RB" output
 			(at 220.98 118.11 180)
+			(uuid "73542834-8e4b-4500-af32-1888bebd4f25")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "73542834-8e4b-4500-af32-1888bebd4f25")
 		)
 		(pin "MCU_POLE_AMBER_RB" output
 			(at 220.98 121.92 180)
+			(uuid "566cf15c-a659-400d-acb3-cba93c49f0cc")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "566cf15c-a659-400d-acb3-cba93c49f0cc")
 		)
 		(pin "MCU_POLE_GREEN1" input
 			(at 220.98 105.41 180)
+			(uuid "0eb4afd2-cccc-4a52-af53-f7cd0725d7b6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "0eb4afd2-cccc-4a52-af53-f7cd0725d7b6")
 		)
 		(pin "MCU_POLE_AMBER" input
 			(at 220.98 101.6 180)
+			(uuid "ee0afa2c-3ee5-4c10-b63b-76b40474ce28")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "ee0afa2c-3ee5-4c10-b63b-76b40474ce28")
 		)
 		(pin "MCU_POLE_GREEN2" input
 			(at 220.98 109.22 180)
+			(uuid "e782c629-c073-4972-99d6-d33c8e09c665")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "e782c629-c073-4972-99d6-d33c8e09c665")
 		)
 		(pin "MCU_POLE_RED" input
 			(at 220.98 97.79 180)
+			(uuid "a95e4240-2071-44f5-b57d-5ca88422771c")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "a95e4240-2071-44f5-b57d-5ca88422771c")
 		)
 		(pin "MCU_POLE_GREEN2_RB" output
 			(at 220.98 129.54 180)
+			(uuid "49617bdb-ce08-4927-ad10-3f232ebdaca5")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "49617bdb-ce08-4927-ad10-3f232ebdaca5")
 		)
 		(pin "MCU_POLE_GREEN1_RB" output
 			(at 220.98 125.73 180)
+			(uuid "b8e66964-0938-48d3-9d69-a6802ed2abd6")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "b8e66964-0938-48d3-9d69-a6802ed2abd6")
 		)
 		(instances
 			(project "THROUGH_HOLE_SLAVE"
@@ -470,17 +486,23 @@
 	(sheet
 		(at 220.98 33.02)
 		(size 31.75 29.21)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a613e831-9a00-482b-9d13-62402d80865c")
 		(property "Sheetname" "RS485_IF"
 			(at 220.98 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -490,6 +512,8 @@
 		)
 		(property "Sheetfile" "RS485_IF.kicad_sch"
 			(at 220.98 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -499,33 +523,33 @@
 		)
 		(pin "RS485_MCU_RX" output
 			(at 220.98 36.83 180)
+			(uuid "14a49d3b-a59b-4079-a5ba-b1b83b0643f0")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "14a49d3b-a59b-4079-a5ba-b1b83b0643f0")
 		)
 		(pin "RS485_MCU_TX" input
 			(at 220.98 40.64 180)
+			(uuid "d251fba5-b79c-41e6-9313-a738137f62eb")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "d251fba5-b79c-41e6-9313-a738137f62eb")
 		)
 		(pin "RS485_MCU_TX_ENABLE" input
 			(at 220.98 45.72 180)
+			(uuid "eb5e9772-9b79-45c4-b0a7-8f01de7388ac")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify left)
 			)
-			(uuid "eb5e9772-9b79-45c4-b0a7-8f01de7388ac")
 		)
 		(instances
 			(project "THROUGH_HOLE_SLAVE"
@@ -538,17 +562,23 @@
 	(sheet
 		(at 43.18 34.29)
 		(size 31.75 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "a82d7bee-36c8-49a0-8fe0-dad2f34d4aff")
 		(property "Sheetname" "Power"
 			(at 43.18 33.5784 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -558,6 +588,8 @@
 		)
 		(property "Sheetfile" "Power.kicad_sch"
 			(at 43.18 62.8146 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -576,17 +608,23 @@
 	(sheet
 		(at 43.18 86.36)
 		(size 36.83 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 0 0 0 0)
 		)
 		(uuid "ed36a23e-3845-4305-9949-ceaffe72fbe6")
 		(property "Sheetname" "OTHER_PER_IF"
 			(at 43.18 85.6484 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -596,6 +634,8 @@
 		)
 		(property "Sheetfile" "OTHER_PER_IF.kicad_sch"
 			(at 43.18 131.3946 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -605,43 +645,43 @@
 		)
 		(pin "TOOL0" bidirectional
 			(at 80.01 105.41 0)
+			(uuid "ce4b76f7-7ade-4e87-a75c-41725fd197af")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "ce4b76f7-7ade-4e87-a75c-41725fd197af")
 		)
 		(pin "RS232_DEBUG_RX" output
 			(at 80.01 97.79 0)
+			(uuid "528e0882-ee2b-4e9e-91bc-59aa1638158a")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "528e0882-ee2b-4e9e-91bc-59aa1638158a")
 		)
 		(pin "RS232_DEBUG_TX" input
 			(at 80.01 101.6 0)
+			(uuid "0ee0dfa4-4a25-41f9-aa33-438718dcb396")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "0ee0dfa4-4a25-41f9-aa33-438718dcb396")
 		)
 		(pin "RESETn" output
 			(at 80.01 109.22 0)
+			(uuid "c4e35c17-407c-4a27-95c5-e7e329543c92")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
 			)
-			(uuid "c4e35c17-407c-4a27-95c5-e7e329543c92")
 		)
 		(instances
 			(project "THROUGH_HOLE_SLAVE"
@@ -651,9 +691,33 @@
 			)
 		)
 	)
+	(text "THROUGH HOLE SLAVE MODULE - TOP LEVEL BLOCK DIAGRAM"
+		(exclude_from_sim no)
+		(at 60 25 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "440baac3-e09e-4ecc-b574-7e1044daaa11")
+	)
+	(text "Traffic Signal Controller - Slave Board\n24V Input → LM2574 → 5V Rail\nRS485 Dual-Port Communication\n4-Channel Lamp Driver (R/A/G1/G2)\nRL78/G13 MCU (R7F100GAJ3CSP)"
+		(exclude_from_sim no)
+		(at 60 32 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "92815be1-4e33-46ac-bbef-c751aca9d4d2")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

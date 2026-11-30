@@ -1,0 +1,152 @@
+(footprint "2036-15-BLF_2036-XX-B_inline"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Bourns 2036-15-BLF, 2036-XX-B lead style; three through-hole terminals in one straight row. Based on datasheet 26.9 mm dimension and supplied STEP; verify prototype fit before production.")
+	(tags "Bourns 2036 GDT gas discharge tube 3-pole inline")
+	(property "Reference" "GDT**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "412cf85e-0260-4f39-8c25-7b2b37d68ffd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "2036-15-BLF"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "89e10a02-ca2b-4eb8-9f6f-c631e041f841")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f89352c7-9776-44a3-883d-7f9584179d12")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3a989055-a53c-4c98-a4ef-1cbee5036c2b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center 0 0)
+		(end 2.65 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d330716c-f608-4c6a-912e-f42bf2b29316")
+	)
+	(fp_line
+		(start -15 -3.2)
+		(end 15 -3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "2a7f81b7-77d2-47ce-91a8-4766de7346bb")
+	)
+	(fp_line
+		(start -15 3.2)
+		(end -15 -3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0e3fa8d0-0a3e-4468-a488-3ba9dde1b451")
+	)
+	(fp_line
+		(start 15 -3.2)
+		(end 15 3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f86b2bd4-c746-4d4b-aa11-04b807f7c825")
+	)
+	(fp_line
+		(start 15 3.2)
+		(end -15 3.2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "f22d9f33-2df7-4661-8aa5-2211fcdb6154")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 2.5 0)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "2e788eb7-d95d-434b-b1c9-1b5c7be41354")
+	)
+	(fp_text user "2036-XX-B"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "2c826222-78c3-4a6c-aff6-e507a4386b00")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -13.45 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4d7ec0e9-8eb5-4fff-a7a8-dc7e8fbcf53d")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cf41d0a6-7af8-4230-a39d-a98d5f4502aa")
+	)
+	(pad "3" thru_hole circle
+		(at 13.45 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "dad3fa18-30a2-4cb3-ae5e-1fbd61178810")
+	)
+	(embedded_fonts no)
+)
