@@ -11324,15 +11324,4 @@
 			)
 		)
 	)
-	(text "IC1: Renesas RL78/G13 (R7F100GAJ3CSP) - 30 Pin QFP\nXTAL1: 16MHz Main Clock  |  XTAL2: 32.768kHz RTC Clock\nSW1: A6D-4100 DIP Switch (4-bit Address Config)\nQ1/D3: Status LED1  |  Q2/D4: Status LED2"
-		(exclude_from_sim no)
-		(at 54.61 50 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "764d758a-36ec-41be-8409-d3cb675b9a16")
-	)
 )

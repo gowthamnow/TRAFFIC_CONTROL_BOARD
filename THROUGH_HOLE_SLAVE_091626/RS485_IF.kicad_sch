@@ -2480,7 +2480,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 119.38) (xy 203.2 119.38)
+			(xy 173.99 119.38) (xy 203.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2830,7 +2830,7 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 68.58) (xy 201.93 68.58)
+			(xy 173.99 68.58) (xy 201.93 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3230,7 +3230,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 119.38) (xy 167.64 119.38)
+			(xy 156.21 119.38) (xy 166.37 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3330,7 +3330,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 68.58) (xy 167.64 68.58)
+			(xy 158.75 68.58) (xy 166.37 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4038,7 +4038,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
+		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
 			(at 158.75 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6430,7 +6430,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 171.45 68.58 90)
+		(at 170.18 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6441,7 +6441,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfaef4f2-f124-4a38-977e-c273783e7965")
 		(property "Reference" "F1"
-			(at 171.45 62.23 90)
+			(at 170.18 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6451,7 +6451,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 171.45 64.77 90)
+			(at 170.18 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6461,7 +6461,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 176.53 67.31 0)
+			(at 175.26 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6473,7 +6473,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 171.45 68.58 0)
+			(at 170.18 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6484,7 +6484,7 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 171.45 68.58 0)
+			(at 170.18 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7322,7 +7322,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 171.45 119.38 90)
+		(at 170.18 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7333,7 +7333,7 @@
 		(fields_autoplaced yes)
 		(uuid "f43b52b7-0cd0-4482-be7c-f76e443a9229")
 		(property "Reference" "F4"
-			(at 171.45 113.03 90)
+			(at 170.18 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7343,7 +7343,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 171.45 115.57 90)
+			(at 170.18 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7353,7 +7353,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 176.53 118.11 0)
+			(at 175.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7365,7 +7365,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 171.45 119.38 0)
+			(at 170.18 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7376,7 +7376,7 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 171.45 119.38 0)
+			(at 170.18 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7803,16 +7803,5 @@
 				)
 			)
 		)
-	)
-	(text "U2: THVD1552 RS485 Transceiver (Isolated, Half-Duplex)\nDual RS485 Ports: J6/J7 (Daisy-chain capable)\nSurge Protection: GDT1/GDT2 (Gas Discharge Tubes)\nTVS Diodes: CR7-CR15 (SAC12) | TBU Fuses: F1-F4\nTermination: R9/R10 (120Ω)"
-		(exclude_from_sim no)
-		(at 21.59 30 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "f5134a3c-1a44-4559-a999-5f849be500c6")
 	)
 )

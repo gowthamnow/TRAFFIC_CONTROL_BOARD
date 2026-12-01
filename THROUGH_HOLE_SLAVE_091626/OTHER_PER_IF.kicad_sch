@@ -8030,15 +8030,4 @@
 			)
 		)
 	)
-	(text "J13: UART Debug Header (3-pin)\nJ14: Programming Header (TSW-107-14-T-D)\nJ15: Reset Connector | SW2: Reset Button\nJ17: RS232 Debug Port (SFH11-PBPC-D05-RA-BK)\nU4: SN74LVC1G126 Buffer (RTS gate for debug)"
-		(exclude_from_sim no)
-		(at 31.75 34 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "0b33837f-3f6e-4193-ac38-f56063b18abc")
-	)
 )

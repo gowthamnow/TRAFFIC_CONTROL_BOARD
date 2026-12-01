@@ -6373,15 +6373,4 @@
 			)
 		)
 	)
-	(text "U3: ULQ2803A Darlington Driver (8-ch, 24V/500mA per ch)\n4 Lamp Channels: RED, AMBER, GREEN1, GREEN2\nR31-R36 (100k): Readback voltage dividers for lamp status\nR29/R30/R33/R34 (10k): Readback low-pass filter\nJ12: 10-pin Lamp Output Connector (1935242)"
-		(exclude_from_sim no)
-		(at 38.1 32 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "dd4d7124-a435-4fc6-ada9-a3c1565c3593")
-	)
 )

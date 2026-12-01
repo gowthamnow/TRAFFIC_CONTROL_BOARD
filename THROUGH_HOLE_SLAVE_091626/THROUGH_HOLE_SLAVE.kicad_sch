@@ -691,29 +691,6 @@
 			)
 		)
 	)
-	(text "THROUGH HOLE SLAVE MODULE - TOP LEVEL BLOCK DIAGRAM"
-		(exclude_from_sim no)
-		(at 60 25 0)
-		(effects
-			(font
-				(size 3 3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-		(uuid "440baac3-e09e-4ecc-b574-7e1044daaa11")
-	)
-	(text "Traffic Signal Controller - Slave Board\n24V Input → LM2574 → 5V Rail\nRS485 Dual-Port Communication\n4-Channel Lamp Driver (R/A/G1/G2)\nRL78/G13 MCU (R7F100GAJ3CSP)"
-		(exclude_from_sim no)
-		(at 60 32 0)
-		(effects
-			(font
-				(size 1.5 1.5)
-			)
-			(justify left bottom)
-		)
-		(uuid "92815be1-4e33-46ac-bbef-c751aca9d4d2")
-	)
 	(sheet_instances
 		(path "/"
 			(page "1")
