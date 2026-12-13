@@ -676,7 +676,7 @@
         "uuid": "3cabee44-f35a-4ea9-a55c-577032c145c9"
       }
     ],
-    "used_designators": "F1-4,R49-52,GDT1-2,CR9-15,#PWR52-54",
+    "used_designators": "#PWR63,#PWR72,MIKROBUS1,U7,R66",
     "variants": []
   },
   "sheets": [
@@ -701,8 +701,16 @@
       "POLE_IF"
     ],
     [
+      "4e9636bc-5208-4572-be41-2ac75de2fde4",
+      "POLE_IF_2"
+    ],
+    [
       "ed36a23e-3845-4305-9949-ceaffe72fbe6",
       "OTHER_PER_IF"
+    ],
+    [
+      "0572a95a-6d97-43b3-b100-753bb833a89f",
+      "WI-SUN"
     ]
   ],
   "text_variables": {},

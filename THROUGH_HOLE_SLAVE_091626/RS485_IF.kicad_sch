@@ -6075,7 +6075,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
+		(property "Value" "SA15CA"
 			(at 134.112 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6169,7 +6169,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
+		(property "Value" "SA15CA"
 			(at 160.02 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6612,7 +6612,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
+		(property "Value" "SA15CA"
 			(at 135.89 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6798,7 +6798,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
+		(property "Value" "SA15CA"
 			(at 162.56 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)

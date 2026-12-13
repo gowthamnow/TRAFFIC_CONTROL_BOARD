@@ -2359,12 +2359,6 @@
 		(uuid "16f9dd08-05fd-4f93-b19b-e77eb42c5d15")
 	)
 	(junction
-		(at 158.75 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "19adac12-8404-4c98-a022-61ab3bbdcf49")
-	)
-	(junction
 		(at 73.66 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2453,12 +2447,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "918a5a43-f52f-4ec9-9ed9-4b93efb48bac")
-	)
-	(junction
-		(at 170.18 139.7)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a388ba38-1ea0-4b83-8a9f-cbbc1d7ace14")
 	)
 	(junction
 		(at 254 102.87)
@@ -2728,6 +2716,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 57.15) (xy 99.06 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31e384c1-02bb-43ed-9b82-a1a1594e9f60")
+	)
+	(wire
+		(pts
 			(xy 198.12 54.61) (xy 198.12 55.88)
 		)
 		(stroke
@@ -2968,16 +2966,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 57.15) (xy 91.44 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6a8d004c-597c-4270-a3b0-f9ed7322f4b9")
-	)
-	(wire
-		(pts
 			(xy 213.36 29.21) (xy 213.36 24.13)
 		)
 		(stroke
@@ -3025,16 +3013,6 @@
 			(type default)
 		)
 		(uuid "7541cb06-9a8e-4c55-9885-547cbca6d3a8")
-	)
-	(wire
-		(pts
-			(xy 158.75 139.7) (xy 170.18 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "79179bfa-b937-4536-ab3e-e336f1a81ab0")
 	)
 	(wire
 		(pts
@@ -3806,47 +3784,7 @@
 		)
 		(uuid "fc68e8b3-ea07-454c-ac77-72faf3fe6273")
 	)
-	(label "POLE_AMBER"
-		(at 233.68 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1d20c6d2-bfba-45d2-b309-b59d9984530f")
-	)
-	(label "POLE_GREEN2"
-		(at 231.14 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "22fd412b-e403-4c36-8800-c5b0ccb87688")
-	)
-	(label "POLE_AMBER"
-		(at 231.14 87.63 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3fdbafd2-85a8-4cd7-99a2-76dabfc30966")
-	)
-	(label "POLE_RED"
-		(at 189.2155 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "55453880-30f8-4a76-9047-8743967b5add")
-	)
-	(label "POLE_RED"
+	(label "POLE_RED_1"
 		(at 233.68 40.64 0)
 		(effects
 			(font
@@ -3854,49 +3792,9 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "60c0d587-5782-42fc-806f-77f6008a36ba")
+		(uuid "0212e89e-3223-4bbb-9d37-caf18dc66597")
 	)
-	(label "POLE_GREEN1"
-		(at 231.14 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8f09a89f-9474-4db2-86d0-14d242eb1d8d")
-	)
-	(label "POLE_GREEN1"
-		(at 97.7526 107.95 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9419887a-a482-487e-a25d-3782203ba626")
-	)
-	(label "POLE_GREEN2"
-		(at 233.68 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dec3286d-6ce6-488f-b642-d556bf395971")
-	)
-	(label "POLE_GREEN2"
-		(at 100.33 139.7 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ec9bc0b6-7f59-41d8-88fb-9a74847bc5c9")
-	)
-	(label "POLE_AMBER"
+	(label "POLE_AMBER_1"
 		(at 194.31 139.7 0)
 		(effects
 			(font
@@ -3904,19 +3802,19 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "f3d713c8-7b38-44ab-9d0f-b630366c2d5e")
+		(uuid "2a39436a-26af-48e8-90f9-9279c52df6c1")
 	)
-	(label "POLE_GREEN1"
-		(at 233.68 50.8 0)
+	(label "POLE_GREEN1_1"
+		(at 97.79 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "f8ca4757-065c-4ed0-bf26-f6f48c8b0833")
+		(uuid "3e0c76ef-79a3-44e1-b611-594539eb4ca4")
 	)
-	(label "POLE_RED"
+	(label "POLE_RED_1"
 		(at 231.14 82.55 0)
 		(effects
 			(font
@@ -3924,75 +3822,89 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "fa5f370c-89a8-4fc9-bf50-ca1bcc2bf89b")
+		(uuid "65485aa5-3d12-41b2-ba81-bcf1758085f1")
 	)
-	(hierarchical_label "MCU_POLE_RED_RB"
-		(shape output)
-		(at 140.97 107.95 180)
+	(label "POLE_RED_1"
+		(at 189.23 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "08ce88f5-2150-4316-95a9-359ba01abeac")
+		(uuid "6fbb2b75-57a8-4bf4-9149-7469f0004f10")
 	)
-	(hierarchical_label "MCU_POLE_RED"
-		(shape input)
-		(at 74.93 43.18 180)
+	(label "POLE_GREEN2_1"
+		(at 231.14 97.79 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "0f27e489-aae0-4bd6-b01d-0bd3210a7d7a")
+		(uuid "73c82438-0a6a-466b-94fb-4c6b2079fd3c")
 	)
-	(hierarchical_label "MCU_POLE_GREEN1"
-		(shape input)
-		(at 74.93 53.34 180)
+	(label "POLE_GREEN2_1"
+		(at 233.68 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "47a04e18-a8c2-4919-833d-a713dbd83c65")
+		(uuid "73efceba-4bec-4e47-bfb8-90b44c56ca8d")
 	)
-	(hierarchical_label "MCU_POLE_AMBER"
-		(shape input)
-		(at 74.93 48.26 180)
+	(label "POLE_GREEN1_1"
+		(at 233.68 50.8 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "6548dbc3-e0e8-4320-bee2-a181d41159d3")
+		(uuid "93bff45a-aa42-4af1-8d43-25a92e1b01ab")
 	)
-	(hierarchical_label "MCU_POLE_GREEN2"
-		(shape input)
-		(at 74.93 58.42 180)
+	(label "POLE_AMBER_1"
+		(at 233.68 45.72 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "9bedc130-fdd5-443a-97d2-ae680d2a9d64")
+		(uuid "9671ce63-ce6b-422c-949b-8fa6b73a7640")
 	)
-	(hierarchical_label "MCU_POLE_AMBER_RB"
-		(shape output)
-		(at 146.05 139.7 180)
+	(label "POLE_GREEN2_1"
+		(at 100.33 139.7 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left bottom)
 		)
-		(uuid "a50fb564-a220-4ec8-a86e-7cd5f8aeaede")
+		(uuid "a3b29fbc-9b96-4957-9dc7-93e1b644bc17")
 	)
-	(hierarchical_label "MCU_POLE_GREEN2_RB"
+	(label "POLE_GREEN1_1"
+		(at 231.14 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e494eed6-4d0d-4fcb-b9c2-f3cadfdb80da")
+	)
+	(label "POLE_AMBER_1"
+		(at 231.14 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e7203685-b916-4807-ab21-11bc4cd0dadb")
+	)
+	(hierarchical_label "MCU_POLE_GREEN2_RB_1"
 		(shape output)
 		(at 52.07 139.7 180)
 		(effects
@@ -4001,9 +3913,64 @@
 			)
 			(justify right)
 		)
-		(uuid "ab6675c4-58c8-43b0-85d7-c06a719c7f2d")
+		(uuid "2d012240-6a46-46e5-8ee2-092d7838552f")
 	)
-	(hierarchical_label "MCU_POLE_GREEN1_RB"
+	(hierarchical_label "MCU_POLE_RED_RB_1"
+		(shape output)
+		(at 140.97 107.95 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "4e7679fb-5cf6-4b49-a453-6a4e649055e8")
+	)
+	(hierarchical_label "MCU_POLE_RED_1"
+		(shape input)
+		(at 74.93 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74d5dfcf-f3e4-495e-9707-d73861e8732c")
+	)
+	(hierarchical_label "MCU_POLE_AMBER_RB_1"
+		(shape output)
+		(at 146.05 139.7 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7d8a2f70-f020-4d5f-9ca2-3f3796ba6b90")
+	)
+	(hierarchical_label "MCU_POLE_GREEN2_1"
+		(shape input)
+		(at 74.93 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9d78b966-e4a7-4e51-9799-70a02bca2d17")
+	)
+	(hierarchical_label "MCU_POLE_AMBER_1"
+		(shape input)
+		(at 74.93 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b0670d55-805f-490a-b889-038b4d9f8725")
+	)
+	(hierarchical_label "MCU_POLE_GREEN1_RB_1"
 		(shape output)
 		(at 49.53 107.95 180)
 		(effects
@@ -4012,7 +3979,18 @@
 			)
 			(justify right)
 		)
-		(uuid "bbe5cb04-43ea-4c80-8505-0484096e1655")
+		(uuid "d37ed965-fe6b-4344-a72a-f6dbe63c3ca5")
+	)
+	(hierarchical_label "MCU_POLE_GREEN1_1"
+		(shape input)
+		(at 74.93 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f60f23c9-57e7-41e2-aa8e-da3a989a6cc1")
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
