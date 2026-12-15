@@ -153,6 +153,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 149.86) (xy 109.22 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79e60ea0-5297-4801-b10d-1207ebea0417")
+	)
+	(wire
+		(pts
 			(xy 80.01 132.08) (xy 109.22 132.08)
 		)
 		(stroke
@@ -190,6 +200,16 @@
 			(type default)
 		)
 		(uuid "8f5188ad-f72f-4dd9-98bb-9ee93831bb19")
+	)
+	(wire
+		(pts
+			(xy 80.01 152.4) (xy 109.22 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "949afdf8-4c9c-4be9-aa9f-15d5a30c1a2d")
 	)
 	(wire
 		(pts
@@ -357,7 +377,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "0572a95a-6d97-43b3-b100-753bb833a89f")
-		(property "Sheetname" "WI-SUN"
+		(property "Sheetname" "MIKROBUS"
 			(at 43.18 117.3984 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -379,39 +399,9 @@
 				(justify left top)
 			)
 		)
-		(pin "ON{slash}SLEEP" input
-			(at 80.01 123.19 0)
-			(uuid "6f66e602-eff4-4d3c-9918-64a30ec338bf")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "RESET_U6" output
-			(at 80.01 125.73 0)
-			(uuid "336bd767-ad46-4b98-b1cf-22c355e7562f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "RXDx" input
 			(at 80.01 129.54 0)
 			(uuid "3b35e70a-1939-49ba-922e-9068b1ed920c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "SLEEP_RQ" input
-			(at 80.01 132.08 0)
-			(uuid "519bcc1d-c31c-4a27-ad50-0785a577fa66")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -472,6 +462,56 @@
 		(pin "TXDx" input
 			(at 80.01 147.32 0)
 			(uuid "199f1bbc-cb03-4e99-9bd0-68eff0a796cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIKROBUS_AN" input
+			(at 80.01 123.19 0)
+			(uuid "31869cb0-9259-4029-86db-c0c36b38e489")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIKROBUS_SCL" input
+			(at 80.01 149.86 0)
+			(uuid "91f36d89-ede4-4eeb-9ef2-21259da52660")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIKROBUS_SDA" input
+			(at 80.01 152.4 0)
+			(uuid "dc2a8320-c640-4b5f-acb4-9ebe33798a5d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIKROBUS_PWM" input
+			(at 80.01 132.08 0)
+			(uuid "660d053d-6746-48b0-be8f-c2f26b0f9d61")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MIKROBUS_RST" input
+			(at 80.01 125.73 0)
+			(uuid "85c1c9de-dd8b-43ac-93f9-336e37239562")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -801,39 +841,9 @@
 				(justify right)
 			)
 		)
-		(pin "ON{slash}SLEEP" output
-			(at 109.22 123.19 180)
-			(uuid "99fe2fc0-081c-4dec-89f6-f9d408a15036")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "RESET_U6" output
-			(at 109.22 125.73 180)
-			(uuid "5beea83c-7d58-4492-b795-056365aa3ced")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "RXDx" output
 			(at 109.22 129.54 180)
 			(uuid "cc900c6e-d69c-41d7-a02e-cec98aaf33ce")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "SLEEP_RQ" output
-			(at 109.22 132.08 180)
-			(uuid "6324b5a3-9d7c-4ce2-9608-c42341b32613")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -979,6 +989,56 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "MIKROBUS_AN" output
+			(at 109.22 123.19 180)
+			(uuid "16cd1720-617d-422e-8327-3555fda9e00a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIKROBUS_PWM" output
+			(at 109.22 132.08 180)
+			(uuid "4030e562-e873-47e9-81d4-b6a4a522e27d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIKROBUS_RST" output
+			(at 109.22 125.73 180)
+			(uuid "4e3e1e3d-852c-4f1f-b0a7-ef37c3051036")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIKROBUS_SCL" input
+			(at 109.22 149.86 180)
+			(uuid "0b19aa50-82cb-4ce9-968a-2c8ea92ccc2f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MIKROBUS_SDA" input
+			(at 109.22 152.4 180)
+			(uuid "cc3322e7-38f0-48d9-bfe5-b2111e293857")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
