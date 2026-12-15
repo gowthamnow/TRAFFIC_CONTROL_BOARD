@@ -2601,7 +2601,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 119.38) (xy 203.2 119.38)
+			(xy 179.07 119.38) (xy 203.2 119.38)
 		)
 		(stroke
 			(width 0)
@@ -2821,6 +2821,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 68.58) (xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d6aa39c-a1ce-4b37-8679-c8fe398fc847")
+	)
+	(wire
+		(pts
 			(xy 85.09 63.5) (xy 85.09 66.04)
 		)
 		(stroke
@@ -2951,7 +2961,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 68.58) (xy 201.93 68.58)
+			(xy 177.8 68.58) (xy 201.93 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3101,7 +3111,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 68.58) (xy 151.13 68.58)
+			(xy 143.51 68.58) (xy 160.02 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3171,16 +3181,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 68.58) (xy 158.75 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9cdb7601-b462-4ce8-bd2c-2c0465f79ee0")
-	)
-	(wire
-		(pts
 			(xy 118.11 86.36) (xy 121.92 86.36)
 		)
 		(stroke
@@ -3201,7 +3201,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 119.38) (xy 151.13 119.38)
+			(xy 143.51 119.38) (xy 161.29 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3361,7 +3361,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 119.38) (xy 166.37 119.38)
+			(xy 166.37 119.38) (xy 171.45 119.38)
 		)
 		(stroke
 			(width 0)
@@ -3458,16 +3458,6 @@
 			(type default)
 		)
 		(uuid "e15e1c22-aa08-44a5-b217-1ab7263de6be")
-	)
-	(wire
-		(pts
-			(xy 158.75 68.58) (xy 166.37 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e392aa91-dbab-4778-85f8-ccaca6ec9452")
 	)
 	(wire
 		(pts
@@ -5176,7 +5166,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 68.58 90)
+		(at 162.56 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5186,7 +5176,7 @@
 		(dnp no)
 		(uuid "6a4f11be-e9ae-4bc9-8028-17aff0daa8bb")
 		(property "Reference" "R6"
-			(at 153.416 63.754 90)
+			(at 162.306 63.754 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5196,7 +5186,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.416 66.04 90)
+			(at 162.306 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5206,7 +5196,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 68.58 0)
+			(at 162.56 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5217,7 +5207,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 68.58 0)
+			(at 162.56 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,7 +5218,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 68.58 0)
+			(at 162.56 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5239,7 +5229,7 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 68.58 90)
+			(at 162.56 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6571,7 +6561,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 68.58 90)
+		(at 173.99 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6582,7 +6572,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfaef4f2-f124-4a38-977e-c273783e7965")
 		(property "Reference" "F1"
-			(at 170.18 62.23 90)
+			(at 173.99 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6592,7 +6582,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 64.77 90)
+			(at 173.99 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6602,7 +6592,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 67.31 0)
+			(at 179.07 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6614,7 +6604,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 68.58 0)
+			(at 173.99 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6625,7 +6615,7 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 68.58 0)
+			(at 173.99 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7097,7 +7087,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 119.38 90)
+		(at 163.83 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7108,7 +7098,7 @@
 		(fields_autoplaced yes)
 		(uuid "e545ae94-f13f-40a1-80e1-f0ae09e2bce0")
 		(property "Reference" "R5"
-			(at 153.67 112.786 90)
+			(at 163.83 112.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7118,7 +7108,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.67 115.326 90)
+			(at 163.83 115.326 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7128,7 +7118,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 119.38 0)
+			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7139,7 +7129,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 119.38 0)
+			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7150,7 +7140,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 119.38 0)
+			(at 163.83 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7161,7 +7151,7 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 119.38 90)
+			(at 163.83 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7541,7 +7531,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 119.38 90)
+		(at 175.26 119.38 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7552,7 +7542,7 @@
 		(fields_autoplaced yes)
 		(uuid "f43b52b7-0cd0-4482-be7c-f76e443a9229")
 		(property "Reference" "F4"
-			(at 170.18 113.03 90)
+			(at 175.26 113.03 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7562,7 +7552,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 115.57 90)
+			(at 175.26 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7572,7 +7562,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 118.11 0)
+			(at 180.34 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7584,7 +7574,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 119.38 0)
+			(at 175.26 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7595,7 +7585,7 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 119.38 0)
+			(at 175.26 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
