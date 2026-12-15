@@ -5078,7 +5078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:1935242"
+		(property "Footprint" "DEVA:1935242"
 			(at 252.73 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -5628,7 +5628,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:ULQ2803A"
+		(property "Footprint" "DEVA:ULQ2803A"
 			(at 93.98 43.18 0)
 			(hide yes)
 			(show_name no)

@@ -4900,7 +4900,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d964c20-6ddb-48a6-9d46-330079d7620e")
 		(property "Reference" "J1"
-			(at 33.02 58.42 0)
+			(at 33.02 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4919,7 +4919,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:PJ-102AH_CUD"
+		(property "Footprint" "DEVA:PJ-102AH_CUD"
 			(at 53.34 69.85 0)
 			(hide yes)
 			(show_name no)

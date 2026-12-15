@@ -2590,7 +2590,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "deva_lib:mikroBUS - Large"
 			(at 187.96 102.87 0)
 			(hide yes)
 			(show_name no)

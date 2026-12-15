@@ -3903,7 +3903,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 146.05 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -4179,7 +4179,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 158.75 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4599,7 +4599,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Bourns_2036:2036-XX-B"
+		(property "Footprint" "deva_lib:203615B2LF"
 			(at 192.278 41.148 0)
 			(hide yes)
 			(show_name no)
@@ -5589,7 +5589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Bourns_2036:2036-XX-B"
+		(property "Footprint" "deva_lib:203615B2LF"
 			(at 193.802 149.352 0)
 			(hide yes)
 			(show_name no)
@@ -5778,7 +5778,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 146.05 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -6227,7 +6227,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6321,7 +6321,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 158.75 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6764,7 +6764,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6950,7 +6950,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 158.75 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -7219,7 +7219,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
 			(at 158.75 146.05 0)
 			(hide yes)
 			(show_name no)
