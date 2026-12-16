@@ -6540,4 +6540,26 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 158.75 139.7) (xy 170.18 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a1b2c3d4-1587-4397-9001-000000000001")
+	)
+	(junction
+		(at 158.75 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1b2c3d4-1587-4397-9001-000000000002")
+	)
+	(junction
+		(at 170.18 139.7)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1b2c3d4-1587-4397-9001-000000000003")
+	)
 )

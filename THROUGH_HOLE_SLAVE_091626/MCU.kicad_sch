@@ -4990,7 +4990,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 113.03) (xy 157.48 113.03)
+			(xy 132.08 111.76) (xy 133.35 111.76)
 		)
 		(stroke
 			(width 0)
@@ -5330,6 +5330,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 120.65) (xy 157.48 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68e382b9-3300-4117-9920-8801ad59ca25")
+	)
+	(wire
+		(pts
 			(xy 387.35 209.55) (xy 383.54 209.55)
 		)
 		(stroke
@@ -5500,7 +5510,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 120.65) (xy 157.48 120.65)
+			(xy 132.08 119.38) (xy 133.35 119.38)
 		)
 		(stroke
 			(width 0)
@@ -5670,6 +5680,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 113.03) (xy 157.48 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95361aa9-a721-4937-b126-fff0817d1fb9")
+	)
+	(wire
+		(pts
 			(xy 219.71 73.66) (xy 219.71 68.58)
 		)
 		(stroke
@@ -5700,6 +5720,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 121.92) (xy 133.35 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97ccebf0-fa8b-44ac-9521-5ece51533eed")
+	)
+	(wire
+		(pts
 			(xy 66.04 234.95) (xy 74.93 234.95)
 		)
 		(stroke
@@ -5727,6 +5757,16 @@
 			(type default)
 		)
 		(uuid "9cbbe52b-a273-4e6f-8e06-1a8f9d065a66")
+	)
+	(wire
+		(pts
+			(xy 133.35 123.19) (xy 157.48 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cc97d9b-2cde-4d01-86d5-83a1e88c0981")
 	)
 	(wire
 		(pts
@@ -5930,6 +5970,16 @@
 	)
 	(wire
 		(pts
+			(xy 133.35 111.76) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b56269f6-3581-47ef-a7f8-d70751e57c37")
+	)
+	(wire
+		(pts
 			(xy 104.14 251.46) (xy 104.14 245.11)
 		)
 		(stroke
@@ -5997,6 +6047,16 @@
 			(type default)
 		)
 		(uuid "c0073907-3ef5-455f-bdbb-b252ea1426ba")
+	)
+	(wire
+		(pts
+			(xy 133.35 119.38) (xy 133.35 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1c5c085-af31-44e5-ac45-3b8bcd7e4f9f")
 	)
 	(wire
 		(pts
@@ -6550,7 +6610,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 123.19) (xy 157.48 123.19)
+			(xy 132.08 121.92) (xy 133.35 121.92)
 		)
 		(stroke
 			(width 0)
@@ -6909,7 +6969,7 @@
 	)
 	(hierarchical_label "RESETn"
 		(shape input)
-		(at 132.08 123.19 180)
+		(at 132.08 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6986,7 +7046,7 @@
 	)
 	(hierarchical_label "MCU_POLE_RED_1"
 		(shape output)
-		(at 132.08 113.03 180)
+		(at 132.08 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6997,7 +7057,7 @@
 	)
 	(hierarchical_label "TOOL0"
 		(shape bidirectional)
-		(at 132.08 120.65 180)
+		(at 132.08 119.38 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8271,10 +8331,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "46f85bfc-7fbd-42fd-983a-657f0acba70c")
 		(property "Reference" "R75"
-			(at 55.88 127 0)
+			(at 57.658 125.476 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8285,7 +8344,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 55.88 129.54 0)
+			(at 57.404 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10543,10 +10602,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "98ee6177-b2b8-4ff5-96b5-f0f1164bdc22")
 		(property "Reference" "C42"
-			(at 76.2 127 0)
+			(at 74.422 124.968 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10557,7 +10615,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 76.2 129.54 0)
+			(at 74.93 130.556 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11736,10 +11794,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c590d37b-02db-44fb-b6aa-9b55b29ee1df")
 		(property "Reference" "R74"
-			(at 66.04 127 0)
+			(at 64.008 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11750,7 +11807,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 66.04 129.54 0)
+			(at 64.262 130.302 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
