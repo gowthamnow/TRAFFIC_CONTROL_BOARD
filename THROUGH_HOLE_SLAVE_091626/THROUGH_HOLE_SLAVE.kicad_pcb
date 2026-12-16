@@ -358,12 +358,12 @@
 			(uuid "72b05a45-dea1-4bec-9224-3ab06f1100ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Bourns_TBU-CA.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_4x4mm_P0.65mm_EP2.65x3.05mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1.625 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -2480,26 +2480,26 @@
 				(checksum "A2190CEBC499D568FC7BE8D3C32CA119")
 			)
 		)
-		(model "kicad-embed://Header 1x8.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x08_P2.54mm_Vertical.step"
 			(offset
-				(xyz -96.4448 -63.246 0)
+				(xyz 1.27 21.59 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 0)
+				(xyz 0 0 0)
 			)
 		)
-		(model "kicad-embed://Header 1x8.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x08_P2.54mm_Vertical.step"
 			(offset
-				(xyz -73.5848 -63.246 0)
+				(xyz 24.13 3.81 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -0 -0 0)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -3425,6 +3425,17 @@
 			(uuid "35a92501-acfd-4f72-8454-342323af6218")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "Fuse:Fuse_Bourns_TBU-CA"
 		(layer "F.Cu")
@@ -3653,12 +3664,12 @@
 			(uuid "3ececb43-191b-4ce2-bfe3-f29b91da5fcc")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Bourns_TBU-CA.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_4x4mm_P0.65mm_EP2.65x3.05mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1.625 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -4583,9 +4594,9 @@
 			(uuid "10777e4b-ad84-4ee6-b842-152c6f61932e")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/New folder/LIB_1935190/1935190/3D/1935190.stp"
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_PT-1,5-5-5.0-H_1x05_P5.00mm_Horizontal.step"
 			(offset
-				(xyz 22.5 3.5 0)
+				(xyz 20 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -4822,12 +4833,12 @@
 			(uuid "d2f6f0cf-6684-4d8e-a280-cdff7f53941e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Bourns_TBU-CA.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_4x4mm_P0.65mm_EP2.65x3.05mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1.625 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -5195,7 +5206,7 @@
 			(uuid "a6480d45-2536-4968-ab01-12a5cb9d7ac2")
 		)
 		(embedded_fonts no)
-		(model "XG8T-0231.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5203,7 +5214,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -6324,7 +6335,7 @@
 			(uuid "058debdf-b4a1-4a0a-af31-c7c00e817691")
 		)
 		(embedded_fonts no)
-		(model "XG8T-0231.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6332,7 +6343,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -7610,6 +7621,17 @@
 			(uuid "ebb06fb2-b2a8-4ee2-b155-9420dc8fdb7e")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
@@ -9542,7 +9564,7 @@
 			(uuid "61406709-0c8e-48e7-b31f-d62750855edb")
 		)
 		(embedded_fonts no)
-		(model "XG8T-0231.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9550,7 +9572,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -11067,7 +11089,7 @@
 			(uuid "71572d81-6ad9-43f4-8e8a-1d035e3a6fce")
 		)
 		(embedded_fonts no)
-		(model "XG8T-0231.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11075,7 +11097,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -12781,12 +12803,12 @@
 			(uuid "3c5e4bfe-dc5b-4264-8fb0-ce555462cb38")
 		)
 		(embedded_fonts no)
-		(model "2036-15-B2LF.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_THT.3dshapes/L_Axial_L7.0mm_D3.3mm_P10.16mm_Horizontal_Fastron_MICC.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 0.866 1.5 1.5)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -14605,7 +14627,7 @@
 			(uuid "01b32de6-b12e-4755-bcc1-d627849e697d")
 		)
 		(embedded_fonts no)
-		(model "R7F100GJN3CFA#BA0.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-52_10x10mm_P0.65mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16911,7 +16933,7 @@
 			(uuid "0e2d8824-77ff-44a0-8b92-9a39a1a5050a")
 		)
 		(embedded_fonts no)
-		(model "XG8T-0231.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x02_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16919,7 +16941,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 -90)
 			)
 		)
 	)
@@ -20259,9 +20281,9 @@
 			(uuid "3a214825-c42c-441c-a4a0-75a1cc102e4d")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/LIB_ULQ2803A/ULQ2803A/3D/ULQ2803A.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-18_W7.62mm.step"
 			(offset
-				(xyz 4 -10.5 0)
+				(xyz 0.44 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -20498,12 +20520,12 @@
 			(uuid "d1b4ecc8-73cb-4716-97a7-f1ba2b40021f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_Bourns_TBU-CA.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/DFN-10-1EP_4x4mm_P0.65mm_EP2.65x3.05mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1.625 1 1)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -21821,15 +21843,15 @@
 			(uuid "69ef9684-2159-4b2e-9351-b238d4c27b14")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/New folder/LIB_1935190/1935190/3D/1935190.stp"
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_PT-1,5-5-5.0-H_1x05_P5.00mm_Horizontal.step"
 			(offset
-				(xyz 22.5 3.5 0)
+				(xyz 20 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 -180)
+				(xyz 0 0 180)
 			)
 		)
 	)
@@ -22756,6 +22778,17 @@
 			(uuid "245ab629-047e-4c85-b44a-229602c9fd1f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
@@ -24335,12 +24368,12 @@
 			(uuid "3d771b11-e7db-4f87-8903-803ede256f23")
 		)
 		(embedded_fonts no)
-		(model "2036-15-B2LF.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_THT.3dshapes/L_Axial_L7.0mm_D3.3mm_P10.16mm_Horizontal_Fastron_MICC.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 0.866 1.5 1.5)
 			)
 			(rotate
 				(xyz 0 0 0)
@@ -27030,15 +27063,15 @@
 			(uuid "b5d66ba9-16ea-441a-ae1c-7f651c7cf620")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/LIB_A6D-4100/A6D-4100/3D/A6D-4100.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_DIP_SPSTx04_Slide_6.7x11.72mm_W7.62mm_P2.54mm_LowProfile.step"
 			(offset
-				(xyz 3.5 -4 0)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -27328,6 +27361,17 @@
 			(uuid "dae2a69c-d7ef-41ad-85d9-e11b4dd1682f")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_HC49-U_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "DOWNLOADED_FOOTPRINT:TL1105BF250Q"
 		(layer "F.Cu")
@@ -27662,6 +27706,17 @@
 			(uuid "be60a845-ec83-4bd0-866c-ff64df9829de")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_PUSH_6mm_H5mm.step"
+			(offset
+				(xyz 0 3.52 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 		(layer "F.Cu")
@@ -28400,6 +28455,17 @@
 			(uuid "a1209841-11ac-4c17-94f0-abc45cb2d439")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Diode_THT.3dshapes/D_DO-41_SOD81_P12.70mm_Horizontal.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.952 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "DOWNLOADED_FOOTPRINT:SRR1280-331K"
 		(layer "F.Cu")
@@ -28769,15 +28835,15 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/LIB_SRR1280-331K/SRR1280-331K/3D/SRR1280-331K.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Bourns_SRR1260.step"
 			(offset
 				(xyz 0 0 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 1 1 1.33)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -31486,6 +31552,17 @@
 			(uuid "3816990e-413f-4d67-afb2-255cff048193")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/MSOP-10_3x3mm_P0.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -32546,9 +32623,9 @@
 			(uuid "d957c8e6-e0ad-4332-9f26-02b50e6da0f9")
 		)
 		(embedded_fonts no)
-		(model "AB26T-32.768KHZ-6.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Crystal.3dshapes/Crystal_C26-LF_D2.1mm_L6.5mm_Vertical.step"
 			(offset
-				(xyz 0.4 0 3.449999996)
+				(xyz 0 -0.55 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -35673,6 +35750,17 @@
 			(uuid "ffbc9bad-6efa-4927-a706-4a43942c9101")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-353_SC-70-5.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -36996,6 +37084,17 @@
 			(uuid "8831b063-c8a4-462d-bedb-277a72d4c7f5")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_PT-1,5-10-5.0-H_1x10_P5.00mm_Horizontal.step"
+			(offset
+				(xyz 45 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 180)
+			)
+		)
 	)
 	(footprint "DOWNLOADED_FOOTPRINT:SFH11-PBPC-D05-RA-BK"
 		(layer "F.Cu")
@@ -37436,7 +37535,7 @@
 			(uuid "57c873d9-a97a-4d44-a084-a11cd57e8d36")
 		)
 		(embedded_fonts no)
-		(model "SFH11-PBPC-D05-RA-BK.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_2x05_P2.54mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -37444,18 +37543,7 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
-			)
-		)
-		(model "C:/Users/SUBASRI/Downloads/New folder/LIB_SFH11-PBPC-D05-RA-BK/SFH11-PBPC-D05-RA-BK/3D/SFH11-PBPC-D05-RA-BK.stp"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -38280,6 +38368,17 @@
 			(uuid "b34126eb-c092-485a-9a58-d6801f5c8992")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
 		(layer "F.Cu")
@@ -39713,6 +39812,17 @@
 			(uuid "f85958f7-acc5-4c20-901e-3352348d9e2b")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_1x03_P2.54mm_Vertical.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 -90)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -42195,6 +42305,17 @@
 			(uuid "08cc12af-3244-4050-b06c-0f09d014e487")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Package_DIP.3dshapes/DIP-18_W7.62mm.step"
+			(offset
+				(xyz 0.44 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 		(layer "F.Cu")
@@ -43917,15 +44038,15 @@
 			(uuid "50b3fc4a-05a5-4352-85a1-4cd13f7b3a8f")
 		)
 		(embedded_fonts no)
-		(model "SMA6J26CA.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SMA.step"
 			(offset
-				(xyz 0 0 1.309999923)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 0)
 			)
 		)
 	)
@@ -44407,15 +44528,15 @@
 			(uuid "0189d71f-8651-4e14-b5d6-35bd6f062e89")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/New folder/LIB_TSW-107-14-T-D/TSW-107-14-T-D/3D/TSW-107-14-T-D.stp"
+		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x07_P2.54mm_Vertical.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 7.62 1.27 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz -90 0 0)
+				(xyz 0 0 90)
 			)
 		)
 	)
@@ -45430,9 +45551,9 @@
 			(uuid "17d94273-1f90-4c6a-a6e6-eeb28ab5f7e4")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/SUBASRI/Downloads/New folder/LIB_1935242/1935242/3D/1935242.stp"
+		(model "${KICAD10_3DMODEL_DIR}/TerminalBlock_Phoenix.3dshapes/TerminalBlock_Phoenix_PT-1,5-10-5.0-H_1x10_P5.00mm_Horizontal.step"
 			(offset
-				(xyz 47.5 4 0)
+				(xyz 45 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -49329,16 +49450,381 @@
 		(layer "F.SilkS")
 		(uuid "4db91807-7c8c-496c-9057-49c41093adf5")
 	)
-	(gr_rect
-		(start 74.64 35.6)
-		(end 246.87 123.09)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "b69f006a-7eed-48f4-92fe-da946a9eed33")
+		(at 77.1500 38.6500)
+		(descr "Mounting Hole 2.2mm, M2, no annular")
+		(tags "mountinghole M2")
+		(property "Reference" "H1"
+			(at 0 -3.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "59ea1bc7-128d-4fc8-8616-33e18cc48c91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebeae905-7a38-411b-8a71-3ce90fd6f9c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "42560444-6892-42a7-85f1-d0a5914f9f56")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "5eca4bd3-999b-40b5-b626-8f77338bbbe5")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6a24c998-0da5-47c2-95a4-484749e066dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c875298b-3711-44d2-98e3-7a92f37c9344")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "1d7bc2ba-0cb9-4b94-9e88-f720dec4b259")
+		(at 244.3600 38.6500)
+		(descr "Mounting Hole 2.2mm, M2, no annular")
+		(tags "mountinghole M2")
+		(property "Reference" "H2"
+			(at 0 -3.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e047c036-eda4-410b-9a8b-ab4290f169e4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2694335c-6c73-4a6b-8429-ffd0a1bc6efd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "a36ac42b-c932-4e1b-aa98-804e80c6058f")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "d1ebbcda-9207-4fd1-8813-242325fa7ef9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "598e82bf-e2d4-4794-904f-82a9823d3fdc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "0807d8cf-14dc-4370-9e76-3e2611801e1e")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "a2107c77-18b8-4a83-a914-9f13c96feefe")
+		(at 77.1500 120.0400)
+		(descr "Mounting Hole 2.2mm, M2, no annular")
+		(tags "mountinghole M2")
+		(property "Reference" "H3"
+			(at 0 -3.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "73456318-6c70-431e-a347-25ca8007595e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "acc4d173-b066-4df9-8fee-2c6b9fd221c1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "54efabe4-4909-4248-ac10-03cbc5443d10")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "82c623dd-4413-4aea-848d-81ea8167b511")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0509bb88-e38e-4244-9ddc-9ba87a49950e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "7b1b210b-4979-4ce9-a913-2ec92d61281c")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
+		(layer "F.Cu")
+		(uuid "77b5863d-d5b9-4616-80f5-a288ca2cc8a7")
+		(at 244.3600 120.0400)
+		(descr "Mounting Hole 2.2mm, M2, no annular")
+		(tags "mountinghole M2")
+		(property "Reference" "H4"
+			(at 0 -3.15 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e173cc9b-e7bb-45e0-8bea-5188f6fda2ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "MountingHole_2.2mm_M2"
+			(at 0 3.15 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63ed192a-e7ef-49c9-861e-b145a441c7d8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(fp_circle
+			(center 0 0)
+			(end 2.2 0)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(fill no)
+			(layer "Cmts.User")
+			(uuid "28ade9c9-74d5-4bb0-ab41-f0b807af5c1a")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 2.45 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "1b8a083d-a6a2-482c-a2b8-4c6ce228fb4a")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1ce9c833-cf1b-47b8-8cb1-e683d60b9f6e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.2 2.2)
+			(drill 2.2)
+			(layers "*.Cu" "*.Mask")
+			(uuid "380d8fc8-756e-4d5b-9b73-b027ad9b33da")
+		)
+		(embedded_fonts no)
+	)
+	(gr_line
+		(start 77.6400 35.6000)
+		(end 243.8700 35.6000)
 		(stroke
 			(width 0.1)
 			(type default)
 		)
-		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "4ec4514f-57d6-4d26-84e6-15c8b72f7ab4")
+		(uuid "4733d1d5-0916-44b3-ab49-9b97763a956b")
+	)
+	(gr_arc
+		(start 243.8700 35.6000)
+		(mid 245.9913 36.4787)
+		(end 246.8700 38.6000)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "44d5c565-bfa7-4dc1-b1b6-990d3914671a")
+	)
+	(gr_line
+		(start 246.8700 38.6000)
+		(end 246.8700 120.0900)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4822d292-6935-4a84-b5d7-1aac66b15832")
+	)
+	(gr_arc
+		(start 246.8700 120.0900)
+		(mid 245.9913 122.2113)
+		(end 243.8700 123.0900)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6b23ae03-b10f-49c2-8b2e-067fe42fd296")
+	)
+	(gr_line
+		(start 243.8700 123.0900)
+		(end 77.6400 123.0900)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3f183b60-3cd2-4d07-87ef-8e4c337a5410")
+	)
+	(gr_arc
+		(start 77.6400 123.0900)
+		(mid 75.5187 122.2113)
+		(end 74.6400 120.0900)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "dd88bd94-0adf-485b-b3d4-857c799285d4")
+	)
+	(gr_line
+		(start 74.6400 120.0900)
+		(end 74.6400 38.6000)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cc79c87d-1e32-457f-8075-2c10b868d691")
+	)
+	(gr_arc
+		(start 74.6400 38.6000)
+		(mid 75.5187 36.4787)
+		(end 77.6400 35.6000)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "586dec29-68bb-4be7-a46a-df8417b94143")
 	)
 	(gr_text "USER LED1\n"
 		(at 82.5175 90.9025 0)
@@ -49652,443 +50138,6 @@
 			(justify left top)
 		)
 	)
-	(table
-		(column_count 4)
-		(uuid "37e0c3c2-af8a-46e4-aa46-b5448b296f09")
-		(layer "F.Cu")
-		(border
-			(external no)
-			(header no)
-		)
-		(separators
-			(rows no)
-			(cols no)
-		)
-		(column_widths 39.978931 36.3501 28.128459 15.564641)
-		(row_heights 4.405 4.204748 3.776176 4.274527 4.197388 4.197388 4.205)
-		(cells
-			(table_cell "BOARD CHARACTERISTICS"
-				(start 91.58 139.68)
-				(end 211.602131 144.085)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 4 1)
-				(layer "F.Cu")
-				(uuid "9f90153f-d42b-469b-802e-55be5951b164")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 131.558931 139.68)
-				(end 167.909031 144.085)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "ae9680fe-3ce1-4b2d-85b4-b2177c322a82")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 167.909031 139.68)
-				(end 196.03749 144.085)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "4cd18a03-ac3a-42ba-b372-fc642a91c0a5")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 196.03749 139.68)
-				(end 211.602131 144.085)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 0 1)
-				(layer "F.Cu")
-				(uuid "904ffd0a-7d66-4f9a-94e3-3b9143c1c84e")
-				(effects
-					(font
-						(size 2 2)
-						(thickness 0.4)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper layer count: "
-				(start 91.58 144.085)
-				(end 131.558931 148.289748)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "96290a99-10ce-4608-9366-caa860ef49f5")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "2"
-				(start 131.558931 144.085)
-				(end 167.909031 148.289748)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "f2198081-6c41-44c3-8b5a-b60f0c215f25")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board thickness: "
-				(start 167.909031 144.085)
-				(end 196.03749 148.289748)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "311eeb04-6acc-4243-95bd-b5c2a59f187c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "1.6000 mm"
-				(start 196.03749 144.085)
-				(end 211.602131 148.289748)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "05c19ca5-5adf-4aff-9c5f-a0cf475427db")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Board overall dimensions: "
-				(start 91.58 148.289748)
-				(end 131.558931 152.065924)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "049e7291-aeef-48af-b3d5-23eb5a368e4c")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "172.4800 mm x 87.4900 mm"
-				(start 131.558931 148.289748)
-				(end 167.909031 152.065924)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "a9508a3c-f17a-410b-a2df-3a55445e848e")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 167.909031 148.289748)
-				(end 196.03749 152.065924)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "41354ae0-dd4c-45f4-ba75-9e484cf367e2")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell ""
-				(start 196.03749 148.289748)
-				(end 211.602131 152.065924)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "d160dff6-f1be-4bd5-9b3c-20dbc42d6b98")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min track/spacing: "
-				(start 91.58 152.065924)
-				(end 131.558931 156.340451)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "1da93c71-617b-4be2-9215-9cdaed832e79")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.2000 mm / 0.2000 mm"
-				(start 131.558931 152.065924)
-				(end 167.909031 156.340451)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "b4fc38a6-7640-4e70-a047-e881cc7e4789")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Min hole diameter: "
-				(start 167.909031 152.065924)
-				(end 196.03749 156.340451)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9672024c-4f36-47ce-9f3c-7c04a097dac0")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "0.4572 mm"
-				(start 196.03749 152.065924)
-				(end 211.602131 156.340451)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "39922b23-755e-4d3b-b6cd-48878cdca7fa")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Copper finish: "
-				(start 91.58 156.340451)
-				(end 131.558931 160.537839)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "84c28b54-d9b8-4eaa-a27d-136a0c0d0214")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "None"
-				(start 131.558931 156.340451)
-				(end 167.909031 160.537839)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "aabcd6bb-7fe6-4772-bad9-d0b59ea164e9")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Impedance control: "
-				(start 167.909031 156.340451)
-				(end 196.03749 160.537839)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "dd1d1ae6-cdf2-4597-9eb0-edaf86949365")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 196.03749 156.340451)
-				(end 211.602131 160.537839)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "f037b9d1-69bb-4982-96c8-a14b95bc9a62")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Castellated pads: "
-				(start 91.58 160.537839)
-				(end 131.558931 164.735227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "503c8f3f-c92f-46dc-b3ed-1b0dfe392d6b")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 131.558931 160.537839)
-				(end 167.909031 164.735227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "acf57ba1-4fe7-4704-bd50-bd0ee38ced7b")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Press-fit pads: "
-				(start 167.909031 160.537839)
-				(end 196.03749 164.735227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "9ec5c1b3-237d-43c5-a2da-d2f48d46a88d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 196.03749 160.537839)
-				(end 211.602131 164.735227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "06ba3e7a-dc44-4726-862f-753d65c8f8d1")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Plated board edge: "
-				(start 91.58 164.735227)
-				(end 131.558931 168.940227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "1e5d068a-1ef1-40c9-877f-aec5ea6a8834")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 131.558931 164.735227)
-				(end 167.909031 168.940227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "70b79fd1-93f5-4ae5-a7a0-4b43c80eeab0")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "Edge card connectors: "
-				(start 167.909031 164.735227)
-				(end 196.03749 168.940227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "af2e3145-d9dd-4de3-bc9b-ad8eb6d0a02d")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-			(table_cell "No"
-				(start 196.03749 164.735227)
-				(end 211.602131 168.940227)
-				(margins 1.0025 1.0025 1.0025 1.0025)
-				(span 1 1)
-				(layer "F.Cu")
-				(uuid "ed9b5aad-44ef-416e-b2b0-f311b995de0f")
-				(effects
-					(font
-						(size 1.5 1.5)
-						(thickness 0.2)
-					)
-					(justify left)
-				)
-			)
-		)
-	)
 	(segment
 		(start 126.975 69.084999)
 		(end 126.975 64.634999)
@@ -50115,25 +50164,6 @@
 		(filling no)
 		(net "")
 		(uuid "b41744b8-8bd1-4cda-a5d1-822e0089e13e")
-	)
-	(via
-		(at 76.87 38.66)
-		(size 2)
-		(drill 1.9)
-		(layers "F.Cu" "B.Cu")
-		(free yes)
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "")
-		(uuid "f6a9f12f-3924-467b-951f-a2e2413141d6")
 	)
 	(segment
 		(start 241.46 100.98)
