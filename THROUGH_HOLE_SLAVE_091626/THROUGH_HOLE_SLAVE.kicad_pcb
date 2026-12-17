@@ -47268,7 +47268,7 @@
 		(layer "Edge.Cuts")
 		(uuid "6b23ae03-b10f-49c2-8b2e-067fe42fd296")
 	)
-	(gr_text "PWR_LED"
+	(gr_text "PWR"
 		(at 84 88.04 0)
 		(layer "F.SilkS")
 		(uuid "c06f4bb1-42fb-4c04-adaf-54199f7f4984")
@@ -47280,7 +47280,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "USER_LED2"
+	(gr_text "USER_1\n"
 		(at 84 90.43 0)
 		(layer "F.SilkS")
 		(uuid "d20e605f-8f3c-45cc-b49c-24ccff9accb4")
@@ -47292,7 +47292,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "USER_LED1"
+	(gr_text "USER_2\n"
 		(at 84 93.18 0)
 		(layer "F.SilkS")
 		(uuid "c29d199b-1846-47de-9bb0-d53542dd01c1")
