@@ -3905,7 +3905,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 146.05 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -3928,7 +3928,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 146.05 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 146.05 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -4030,6 +4041,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 140.97 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2a58df34-7291-4b40-9f8c-8f5fb1e17393")
 		)
@@ -4121,6 +4143,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 140.97 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8a885ca5-fefb-48a5-bca6-a2aa6fc7615c")
 		)
@@ -4181,7 +4214,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 158.75 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -4204,7 +4237,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 158.75 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 158.75 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -4542,6 +4586,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/RC0805FR-07120RL/727575?s=N4IgTCBcDaIEoGEAMAOJBWAYnAtEg7AIxhJwAyIAugL5A"
+			(at 203.2 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1b15cb24-3075-4125-bac6-128f87a4c935")
 		)
@@ -4612,6 +4667,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 193.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/2036-15-BLF/1219704?s=N4IgTCBcDa4AwGYBsBaAjAVhQIQDIDEQBdAXyA"
 			(at 193.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -4796,6 +4862,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/RC0805FR-07120RL/727575?s=N4IgTCBcDaIEoGEAMAOJBWAYnAtEg7AIxhJwAyIAugL5A"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "02381381-d8e0-4977-8cfe-8cafe5126337")
 		)
@@ -4880,6 +4957,17 @@
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
 			(at 71.12 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 71.12 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5058,6 +5146,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 140.97 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ebf17834-824c-4985-ab7d-0d51bd043759")
 		)
@@ -5149,6 +5248,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 153.67 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4792f5bf-f890-4aa7-94a1-d3366cfecb81")
 		)
@@ -5229,6 +5339,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
+			(at 162.56 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
 			(at 162.56 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5532,6 +5653,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 213.36 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c991e36-d947-4cd4-b8b5-a8b2fff53394")
 		)
@@ -5602,6 +5734,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 193.04 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/2036-15-BLF/1219704?s=N4IgTCBcDa4AwGYBsBaAjAVhQIQDIDEQBdAXyA"
 			(at 193.04 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5696,6 +5839,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/texas-instruments/THVD1552DGSR/8038000?s=N4IgTCBcDaIC4AsBuATAjAVg2FBzAzgE4gC6AvkA"
+			(at 100.33 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f274d67-d8ae-47be-8402-d55caf596636")
 		)
@@ -5780,7 +5934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 146.05 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -5803,7 +5957,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 146.05 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 146.05 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -5985,6 +6150,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 59.69 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46dd19f8-3d57-4220-9c18-027082f93d70")
 		)
@@ -6066,6 +6242,17 @@
 			)
 		)
 		(property "Manufacture Part no" "WR404140A2209G4100"
+			(at 140.97 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
 			(at 140.97 119.38 90)
 			(hide yes)
 			(show_name no)
@@ -6169,6 +6356,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 59.69 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5419cbe9-014c-4c67-903a-c0384ce23456")
 		)
@@ -6229,7 +6427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 146.05 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6252,7 +6450,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 146.05 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 146.05 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -6323,7 +6532,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 158.75 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6346,7 +6555,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 158.75 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 158.75 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -6451,6 +6671,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/phoenix-contact/1935190/568617?s=N4IgTCBcDaIIwE4DMBWRAGEBdAvkA"
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eaaf212d-9015-4184-9616-49b51b9e0e8e")
 		)
@@ -6541,6 +6772,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 170.18 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e0375a67-0a8d-475b-8242-e4432ccf3f39")
 		)
@@ -6616,6 +6858,17 @@
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
 			(at 173.99 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 173.99 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6766,7 +7019,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 146.05 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -6789,7 +7042,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 146.05 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 146.05 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -6891,6 +7155,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 153.67 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3532551e-b4c8-43fd-b753-9c3700ee6661")
 		)
@@ -6952,7 +7227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 158.75 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6975,7 +7250,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 158.75 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 158.75 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -7058,6 +7344,17 @@
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
 			(at 170.18 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 170.18 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7161,6 +7458,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 163.83 119.38 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "af7bb3f5-4c85-4c3c-ab43-070468e656be")
 		)
@@ -7221,7 +7529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
+		(property "Datasheet" "SA15CA"
 			(at 158.75 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -7244,7 +7552,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
+		(property "Manufacturer Part no" "SA15CA"
+			(at 158.75 146.05 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
 			(at 158.75 146.05 90)
 			(hide yes)
 			(show_name no)
@@ -7505,6 +7824,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/phoenix-contact/1935190/568617?s=N4IgTCBcDaIIwE4DMBWRAGEBdAvkA"
+			(at 259.08 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0f56d19b-6421-443a-8e5a-f76a8338c96f")
 		)
@@ -7586,6 +7916,17 @@
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
 			(at 175.26 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 175.26 119.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7691,6 +8032,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
+			(at 90.17 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "171fd75c-9ffe-4fb6-b214-c48abc5249f3")
 		)
@@ -7774,6 +8126,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CC0805KRX7R8BB104"
+			(at 78.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
 			(at 78.74 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7996,6 +8359,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 208.28 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"

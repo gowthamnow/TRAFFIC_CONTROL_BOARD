@@ -7331,6 +7331,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805JRNPO9BN470/302841?s=N4IgTCBcDaIMJwAwA5EFYBSAlAcgBQHkBOAIRwBYB2REAXQF8g"
+			(at 383.54 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ad24bcdb-bb6e-49d5-93e3-15287b03ccfd")
 		)
@@ -7412,6 +7423,17 @@
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
 			(at 303.53 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 196.85 60.96 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7592,6 +7614,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
+			(at 57.15 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "53b3ced4-624f-4fde-bad5-107cb7a62b4f")
 		)
@@ -7685,6 +7718,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/CBR08C409B5GAC/3474178?s=N4IgTCBcDaIMICEBKAGAHHALCgnAgrAOICCcIAugL5A"
+			(at 386.08 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc56566c-92d6-4440-8d21-4a58719858ea")
 		)
@@ -7766,6 +7810,17 @@
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
 			(at 303.53 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 295.91 120.65 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7946,6 +8001,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/CBR08C409B5GAC/3474178?s=N4IgTCBcDaIMICEBKAGAHHALCgnAgrAOICCcIAugL5A"
+			(at 342.9 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "680a6937-2f5c-4f47-8ed3-01a19451516c")
 		)
@@ -8029,6 +8095,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "C2012X6S1C106K125AC"
+			(at 135.89 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 135.89 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8123,6 +8200,17 @@
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
 			(at 63.5 67.31 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 63.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8303,6 +8391,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/rochester-electronics-llc/BC487/12098099?s=N4IgTCBcDaIEIGEAsAOA7CAugXyA"
+			(at 180.34 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "048a2b3f-5e85-4f29-9808-ad0ba27b9fb3")
 		)
@@ -8398,6 +8497,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 53.34 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "53b9bc46-3934-48be-838a-270fc6a76ab7")
 		)
@@ -8481,6 +8591,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "CL21B104KBCNNWC"
+			(at 124.46 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
 			(at 124.46 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -8705,6 +8826,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/XG8T-0231/1829453?s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 306.07 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d455cedc-e155-4822-8a5a-59f0680276ad")
 		)
@@ -8869,6 +9001,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/renesas-electronics-corporation/R7F100GJN3CFA-BA0/18162584?s=N4IgTCBcDaIEoHYBiBGADGg4gKQHIGYBhJAQQGIAhEtEAXQF8g"
+			(at 146.05 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -9114,6 +9257,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
+			(at 104.14 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f753e400-9fde-4b2b-b6d6-b8a17b9d0fc0")
 		)
@@ -9197,6 +9351,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
+			(at 257.81 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
 			(at 257.81 226.06 0)
 			(hide yes)
 			(show_name no)
@@ -9494,6 +9659,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/abracon-llc/AB26T-32-768KHZ-6/8543561?s=N4IgTCBcDaIIICEwDYAqBaAzGAdAdmQA4BpACQC11kQBdAXyA"
+			(at 359.41 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e79566d-48cb-4e3b-8cd9-9af81a99aafb")
 		)
@@ -9587,6 +9763,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 68.58 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3e7028db-f14d-460b-8968-8b182ba505e7")
 		)
@@ -9670,6 +9857,17 @@
 			)
 		)
 		(property "Manufacturer part no" "LG R971-KN-1-0-20-R18"
+			(at 257.81 238.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/ams-osram-ag/LG-R971-KN-1-0-20-R18/1227925?s=N4IgTCBcDaIDIHEAEAlAnAdgIwFoDSAcjrgAw5hkpYAcIAugL5A"
 			(at 257.81 238.76 90)
 			(hide yes)
 			(show_name no)
@@ -9773,6 +9971,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 240.03 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15108bb0-9b66-4f86-bd3c-9af721bf43d6")
 		)
@@ -9857,6 +10066,17 @@
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
 			(at 49.53 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 49.53 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10115,6 +10335,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 182.88 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6d681a56-dde7-48d4-9a09-a75f81b12af1")
 		)
@@ -10199,6 +10430,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 48.26 254 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 48.26 254 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10301,6 +10543,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 58.42 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7e53b949-5265-4110-896e-8e19de860ddd")
 		)
@@ -10394,6 +10647,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
+			(at 33.02 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5938c1a4-14a3-4afe-907b-1db5f6d4f63b")
 		)
@@ -10475,6 +10739,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
+			(at 229.87 255.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
 			(at 229.87 255.27 90)
 			(hide yes)
 			(show_name no)
@@ -10577,6 +10852,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/abracon-llc/ABL-16-000MHZ-B2/675236?s=N4IgTCBcDaIIICEAyBaAjANgHQAY8FkAJALRQQgF0BfIA"
+			(at 356.87 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c3455647-3103-4f20-a51a-c2b3c8efc977")
 		)
@@ -10669,6 +10955,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
+			(at 73.66 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ec62d4d1-6370-4a6c-8583-a98f182c4b95")
 		)
@@ -10744,6 +11041,17 @@
 		)
 		(property "Description" "2-Position Slide DIP Switch, SPST, 2.54mm Pitch, 7.62mm Row Spacing"
 			(at 63.5 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/aratas/a6d-2100/switch-dil-2way/dp/1148638"
+			(at 63.5 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10840,6 +11148,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
+			(at 154.94 256.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
 			(at 154.94 256.54 90)
 			(hide yes)
 			(show_name no)
@@ -11012,6 +11331,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/A6D-4100/307740?s=N4IgTCBcDaIIIDYAiBaALARgAxZAXQF8g"
+			(at 71.12 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9852df0b-65e1-4c6a-9cda-be8b4eb75301")
 		)
@@ -11120,6 +11450,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 303.53 123.19 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "07190a61-0eb7-4e93-bcf3-0e4f2eb4e4a4")
 		)
@@ -11213,6 +11554,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 95.25 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e934b98-4b03-4c45-b132-a35be3b6798f")
 		)
@@ -11296,6 +11648,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "C0805C101J5GACTU"
+			(at 80.01 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
 			(at 80.01 254 0)
 			(hide yes)
 			(show_name no)
@@ -11555,6 +11918,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 24.13 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a6a769df-0712-44ef-bdb6-e1eba230d4dd")
 		)
@@ -11769,6 +12143,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/XG8T-0231/1829453?s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 207.01 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2631b553-028d-47d4-a5a8-76c25d0566c7")
 		)
@@ -11852,6 +12237,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 68.58 128.27 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 68.58 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12032,6 +12428,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/ams-osram-ag/LG-R971-KN-1-0-20-R18/1227925?s=N4IgTCBcDaIDIHEAEAlAnAdgIwFoDSAcjrgAw5hkpYAcIAugL5A"
+			(at 182.88 240.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e37461bb-f666-41db-9b61-4fc22b03920f")
 		)
@@ -12192,7 +12599,18 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" "C0805C101J5GACTU"
+		(property "Manufacturer Part no" "C0805C474K5R "
+			(at 109.22 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C474K5RACTU/2212887?s=N4IgTCBcDaIMIAYAcCCscAsB2DBpVASgAQgC6AvkA"
 			(at 109.22 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -12362,6 +12780,17 @@
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
 			(at 295.91 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 199.39 50.8 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12542,6 +12971,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 58.42 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bc054822-8423-4263-92ae-2154fe71935f")
 		)
@@ -12712,6 +13152,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 71.12 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e088f622-61e9-4b08-86bf-fad251d0bb12")
 		)
@@ -12795,6 +13246,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "BC487"
+			(at 255.27 255.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/rochester-electronics-llc/BC487/12098099?s=N4IgTCBcDaIEIGEAsAOA7CAugXyA"
 			(at 255.27 255.27 0)
 			(hide yes)
 			(show_name no)
@@ -12891,6 +13353,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "C0805C101J5GACTU"
+			(at 48.26 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/C0805C101J5GACTU/411121?s=N4IgTCBcDaIMIAYAcCCscCMCMClUHEBBOAFQFUQBdAXyA"
 			(at 48.26 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -13152,6 +13625,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825?s=N4IgTCBcDaIGwEYDMAGFSGbAkBdAvkA"
+			(at 344.17 210.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b3b2c983-1f75-4bbb-ab08-25164b9c5855")
 		)
@@ -13238,6 +13722,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "CC0805JRNPO9BN470"
+			(at 340.36 236.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805JRNPO9BN470/302841?s=N4IgTCBcDaIMJwAwA5EFYBSAlAcgBQHkBOAIRwBYB2REAXQF8g"
 			(at 340.36 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -13421,6 +13916,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825?s=N4IgTCBcDaIGwEYDMAGFSGbAkBdAvkA"
+			(at 387.35 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "63afa2d1-1763-4757-9874-62580cddfc40")
 		)
@@ -13508,6 +14014,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 165.1 266.7 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 165.1 266.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13679,6 +14196,17 @@
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
 			(at 76.2 170.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 76.2 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

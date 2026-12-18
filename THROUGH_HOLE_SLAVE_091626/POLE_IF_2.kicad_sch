@@ -4056,6 +4056,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 59.69 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a7b98fd8-7a60-41ba-84af-a62b2546a005")
 		)
@@ -4137,6 +4148,17 @@
 			)
 		)
 		(property "Manufacture Part no" "ERJ-6RBD1003V"
+			(at 176.53 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
 			(at 176.53 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -4240,6 +4262,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 57.15 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0e70bdf5-fb1e-46ab-867d-b49c75f969e0")
 		)
@@ -4323,6 +4356,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CC0805KRX7R8BB104"
+			(at 153.67 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
 			(at 153.67 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4426,6 +4470,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 199.39 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "117d4cae-a0cd-414f-bcac-809150798bb8")
 		)
@@ -4519,6 +4574,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 208.28 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "63b81817-9dc6-4db7-8b13-4ccdff2220c5")
 		)
@@ -4600,6 +4666,17 @@
 			)
 		)
 		(property "Manufacture Part no" "ERJ-6RBD1003V"
+			(at 171.45 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
 			(at 171.45 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -4781,6 +4858,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 165.1 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b01be00-9b0b-4ea0-8cd4-96e698ddb9ee")
 		)
@@ -4943,6 +5031,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 160.02 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 160.02 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5124,6 +5223,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/phoenix-contact/1935242/568622?s=N4IgTCBcDaIIwE4DMBWMAWCBdAvkA"
+			(at 252.73 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9261e757-9d28-420c-8bc6-0f9ad3d7e58c")
 		)
@@ -5241,6 +5351,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 148.59 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "058c4a4d-f0d4-4917-8f9b-74c64123b80b")
 		)
@@ -5334,6 +5455,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 68.58 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "afeefca9-0ea5-48c8-b61a-9809a0960165")
 		)
@@ -5418,6 +5550,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 71.12 148.59 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 71.12 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5674,6 +5817,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stmicroelectronics/ULQ2803A/599518?s=N4IgTCBcDaIKoBkCKYAcAGAzAQRAXQF8g"
+			(at 93.98 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c8ed5758-d000-4485-8e8d-8e7591a5cf43")
 		)
@@ -5893,6 +6047,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 217.17 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "cc8b291a-2182-4b80-afc3-05aca0fe8a8a")
 		)
@@ -6061,6 +6226,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 80.01 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9953b450-3873-42af-b56a-f3b52e87fbe4")
 		)
@@ -6142,6 +6318,17 @@
 			)
 		)
 		(property "Manufacture Part no" "ERJ-6RBD1003V"
+			(at 82.55 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
 			(at 82.55 140.97 90)
 			(hide yes)
 			(show_name no)
@@ -6236,6 +6423,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 226.06 33.02 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 226.06 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

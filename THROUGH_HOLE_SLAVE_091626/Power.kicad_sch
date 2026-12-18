@@ -4954,6 +4954,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/same-sky-formerly-cui-devices/PJ-102AH/408448?s=N4IgTCBcDaIAoCkC0BGADGAggCRAXQF8g"
+			(at 53.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a243718-942f-4b37-b420-0468824a8b35")
 		)
@@ -5040,6 +5051,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 119.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 119.38 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5152,6 +5174,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 83.82 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99c7a57e-63c2-40bf-9ae6-5407d633a506")
 		)
@@ -5235,6 +5268,17 @@
 			)
 		)
 		(property "Manufacturer part no" "CL21B104KBCNNWC"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
 			(at 137.16 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5338,6 +5382,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/ams-osram-ag/LG-R971-KN-1-0-20-R18/1227925?s=N4IgTCBcDaIDIHEAEAlAnAdgIwFoDSAcjrgAw5hkpYAcIAugL5A"
+			(at 276.86 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db19b5e8-b7a3-4090-8584-b140e365127e")
 		)
@@ -5421,6 +5476,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 128.27 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 128.27 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5645,6 +5711,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/SMA6J26CA/10511996?s=N4IgTCBcDaIMoFkCCA2AUmFBhJIC6AvkA"
+			(at 80.01 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9013a49b-5dd4-4001-bd48-61b492690abc")
 		)
@@ -5816,6 +5893,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
+			(at 265.43 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9991493-35a8-4d9c-9953-f4d31273238f")
 		)
@@ -5899,6 +5987,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 256.54 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6119,6 +6218,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 265.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6422,6 +6532,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 245.11 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77f5b78e-d934-47a1-ba38-1274ba1ed12c")
 		)
@@ -6505,6 +6626,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/SRR1280-331K/1970010?s=N4IgTCBcDaIMoCUEEYwA4AMBaAzD5A0iALoC%2BQA"
+			(at 214.63 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45ea7151-1f28-40f3-befc-00af80121c2a")
 		)
@@ -6576,6 +6708,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 57.15 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 57.15 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6749,6 +6892,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
+			(at 276.86 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
 			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -6971,6 +7125,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 219.71 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -7265,6 +7430,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 232.41 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e82ab97d-9183-4477-a5d9-087987ac418c")
 		)
@@ -7337,6 +7513,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 162.56 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/microchip-technology/LM2574-5-0YN/1027624?s=N4IgTCBcDaIDIFkwFYDsAWAtMgdABgE0A5EAXQF8g"
 			(at 162.56 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7579,6 +7766,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/XG8T-0231/1829453?s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 95.25 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46553ebf-75a5-46a5-b093-12e3b6a797ce")
 		)
@@ -7654,6 +7852,17 @@
 		)
 		(property "Description" ""
 			(at 186.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/smc-diode-solutions/11DQ05/12142357?s=N4IgTCBcDaIIxwCIEUAMBWEBdAvkA"
+			(at 186.69 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7746,6 +7955,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 110.49 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 110.49 68.58 0)
 			(hide yes)
 			(show_name no)

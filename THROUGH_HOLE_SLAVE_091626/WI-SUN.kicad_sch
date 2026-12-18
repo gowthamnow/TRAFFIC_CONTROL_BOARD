@@ -1791,6 +1791,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
+			(at 46.99 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1fdaaee3-7137-4166-9090-fd5ce74e897a")
 		)
@@ -2040,6 +2051,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 35.56 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "855b45a1-bf7f-4fca-b3d5-53e73e7d2ebd")
 		)
@@ -2119,7 +2141,18 @@
 				)
 			)
 		)
-		(property "Manufacture Part no" "RMCF0805FT10K0"
+		(property "Manufacture Part no" "AC0805FR‑0722RL"
+			(at 200.66 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/AC0805FR-0722RL/5896684?s=N4IgTCBcDaIIIGEAMAOJBWAYgJUIgESB2MMbAGRAF0BfIA"
 			(at 200.66 85.09 90)
 			(hide yes)
 			(show_name no)
@@ -2213,6 +2246,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CC0805KRX7R8BB104"
+			(at 95.25 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
 			(at 95.25 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2534,8 +2578,19 @@
 				)
 			)
 		)
-		(property "Manufacture Part no" "RMCF0805FT10K0"
+		(property "Manufacture Part no" "CRCW08054K70FKEAC "
 			(at 228.6 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08054K70FKEAC/7928553?s=N4IgTCBcDaIMICU4HUAMAOVBWALAaQHZUAxPAUQEE4ACEAXQF8g"
+			(at 228.6 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2616,6 +2671,17 @@
 		)
 		(property "Description" "mikroBUS Host Socket"
 			(at 175.26 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 165.1 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2746,7 +2812,18 @@
 				)
 			)
 		)
-		(property "Manufacture Part no" "RMCF0805FT10K0"
+		(property "Manufacture Part no" "AC0805FR‑0722RL"
+			(at 200.66 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/AC0805FR-0722RL/5896684?s=N4IgTCBcDaIIIGEAMAOJBWAYgJUIgESB2MMbAGRAF0BfIA"
 			(at 200.66 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -2913,8 +2990,19 @@
 				)
 			)
 		)
-		(property "Manufacture Part no" "RMCF0805FT10K0"
+		(property "Manufacture Part no" "CRCW08054K70FKEAC "
 			(at 224.79 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08054K70FKEAC/7928553?s=N4IgTCBcDaIMICU4HUAMAOVBWALAaQHZUAxPAUQEE4ACEAXQF8g"
+			(at 224.79 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3328,6 +3416,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 57.15 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5969de41-9b23-4f4b-b2bc-2ffc0f593a6d")
 		)
@@ -3408,6 +3507,17 @@
 			)
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
+			(at 116.84 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08054K70FKEAC/7928553?s=N4IgTCBcDaIMICU4HUAMAOVBWALAaQHZUAxPAUQEE4ACEAXQF8g"
 			(at 116.84 85.09 90)
 			(hide yes)
 			(show_name no)
