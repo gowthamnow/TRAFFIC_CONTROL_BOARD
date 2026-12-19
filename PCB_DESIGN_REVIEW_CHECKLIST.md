@@ -5,7 +5,7 @@
 | Field | Value |
 |:---|:---|
 | **Board** | Traffic Control Slave Board (`THROUGH_HOLE_SLAVE_091626`) |
-| **Stackup Basis** | PCB Power (India) — 2-layer FR-4, 1.6 mm total (`h = 1.51 mm` core, `ε_r = 4.3–4.5`, 1 oz / `35 µm` Cu) |
+| **Stackup Basis** | PCB Power (India) — 2-layer FR-4, **`Core-1.50 (0.018/0.018)`**, **Total `1.575 mm`** (`h = 1.50 mm`, `t_fin ≈ 0.0375 mm`, `ε_r = 4.2–4.6`) |
 | **Board Size** | `172.33 × 87.59 mm` · 175 footprints · Dual `GND` pours · ~484 `GND` stitching vias |
 | **ERC Status** | **0 errors** · 50 warnings (`46 lib_symbol_issues`, `4 lib_symbol_mismatch`) |
 | **Standards Referenced** | `IPC-2221B` · `IPC-2141A` · `IPC-2152` · `TIA/EIA-485-A` · `IEC 61000-4-2` · `IEC 61000-4-5` |
@@ -15,14 +15,15 @@
 
 ## 1. Changes Applied on `main` in This Review
 
-- **RS-485 120 Ω Differential Impedance Reroute (Option A — kept `THVD1552`):**
-  - Widened `RS485_TRANS_RX_P/N`, `RS485_TRANS_TX_P/N`, `RS485_CON_RX_P/N`, and `RS485_CON_TX_P/N` from `0.20–0.25 mm` (`Z_diff ≈ 145–149 Ω`) to **`w = 0.50 mm`, edge gap `s = 0.20 mm`** (`Z_diff ≈ 121–123 Ω` on PCB Power 2-layer 1.6 mm FR-4).
-  - Routed `TRANS_RX_P/N` cleanly through `U2`'s 3.1 mm pad-free center channel with exact `0.700 mm` perpendicular center-to-center spacing (`0.200 mm` gap) on straight and 45° segments (`0` vias).
+- **RS-485 120 Ω Differential Impedance Reroute (Option A — PCB Power `Core-1.50` / `1.575 mm`):**
+  - Corrected from the earlier simple approximation (`0.50 mm`) to **Kirschning–Jansen (1984)** for PCB Power's official buildup (`h = 1.50 mm`, `0.018 mm` base → `t_fin ≈ 0.0375 mm` plated, `Total = 1.575 mm`): **`w = 0.30 mm`, edge gap `s = 0.20 mm`** (`0.50 mm` c-t-c — matches `U2` pitch!) → **`124.2 Ω` bare / `~120.4 Ω` with soldermask**.
+  - Routed `TRANS_RX_P/N` cleanly through `U2`'s 3.1 mm pad-free center channel with exact `0.500 mm` perpendicular center-to-center spacing (`0.200 mm` gap) on straight and 45° segments (`0` vias).
   - Removed the unnecessary via/crossing on `RS485_CON_RX_N` at `(236.57, 93.04)`; routed `GDT1.1 → J7.2` through-hole to through-hole on `B.Cu` (**0 vias, 0 `F.Cu` crossings**).
-  - Removed 4 conflicting free `GND` stitching vias inside the widened RS-485 corridor (`(193.72, 59.23)`, `(195.17, 60.72)`, `(195.30, 61.58)`, `(237.95, 67.98)`); board retains ~484 `GND` vias.
+  - **Widened intermediate RS-485 surge-path nets (`Net-(CR*)`, `Net-(F*)`)** from `0.20 mm` to **`0.80 mm`** (32 segments) and **`0.60 mm`** (1 tight segment), increasing 4 kV/12 Ω single-pulse `I²t` margin from **`1.8×` → `29.4×`**.
+  - Removed 4 conflicting free `GND` stitching vias inside the RS-485 corridor (~484 `GND` vias retained).
   - Programmatic pad/via/track clearance check: **`0` issues** (verify full KiCad GUI DRC with zone refill before fab).
 - **Netclasses Restored in `THROUGH_HOLE_SLAVE.kicad_pro`:**
-  - Added `RS485_DIFF` (`0.50 mm` / `0.20 mm` gap / `0.18 mm` clearance), `POWER_5V` (`1.00 mm` / `0.15 mm`), and `POWER_HV` (`0.80 mm` / `0.20 mm`) + `netclass_patterns`, activating the previously dead `rs485_coplanar_gnd_gap` rule in `THROUGH_HOLE_SLAVE.kicad_dru`.
+  - Added `RS485_DIFF` (**`0.30 mm` / `0.20 mm` gap** / `0.18 mm` clearance), `POWER_5V` (`1.00 mm` / `0.15 mm`), and `POWER_HV` (`0.80 mm` / `0.20 mm`) + `netclass_patterns`, activating `rs485_coplanar_gnd_gap` in `THROUGH_HOLE_SLAVE.kicad_dru`.
 - **Professional `F.SilkS` Legends Added:**
   - `J1`: `24V DC IN`, `CENTER (+)`, `TVS` (near `D1`).
   - `J12` / `J19`: `POLE 1 (R / A / G1 / G2 / +24V)` and `POLE 2 (R / A / G1 / G2 / +24V)`.
@@ -32,17 +33,21 @@
 
 ---
 
-## 2. RS-485 Impedance Analysis (PCB Power 2-Layer 1.6 mm FR-4)
+## 2. RS-485 Impedance Analysis — PCB Power `Core-1.50 (0.018/0.018)` / `1.575 mm`
 
-**Why impedance matters here:** `U2` is `THVD1552DGSR.A` — a **50 Mbps** transceiver with **`t_r = 2 ns` typ / `1 ns` min** (not slew-rate limited). On FR-4 (`ε_eff ≈ 3.0`, `v ≈ 173 mm/ns`), the 1/6 critical length is **`58 mm` (typ) / `29 mm` (min)**. Total on-board path is **`~100 mm` (RX)** and **`~65 mm` (TX)** — electrically in the transmission-line regime.
+Using **Kirschning–Jansen (1984)** coupled microstrip equations (`h = 1.50 mm`, `t_fin ≈ 0.0375 mm`, soldermask `≈ −3%`):
 
-| Trace Width (`w`) | Edge Gap (`s`) | `Z₀` (SE) | `Z_diff` (`ε_r=4.3`) | `Z_diff` (`ε_r=4.5`) | Note |
-|---:|---:|---:|---:|---:|:---|
-| `0.25 mm` | `0.18–0.20 mm` | `127–129 Ω` | `148–149 Ω` | `145–146 Ω` | Previous routing (too narrow) |
-| `0.40 mm` | `0.20 mm` | `112–114 Ω` | `132 Ω` | `129 Ω` | Still ~8–10% high |
-| **`0.50 mm`** | **`0.20 mm`** | **`105–107 Ω`** | **`123 Ω`** | **`121 Ω`** | **New target routing (~120 Ω)** |
+| Width (`w`) | Edge Gap (`s`) | Bare `Z_diff` (`ε_r=4.2 / 4.4 / 4.6`) | With Soldermask (~−3%) | Note |
+|---:|---:|:---:|---:|:---|
+| `0.25 mm` | `0.18 mm` | `128.7 / 126.3 / 124.1 Ω` | `122.5 Ω` | Original rule |
+| `0.28 mm` | `0.20 mm` | `128.7 / 126.3 / 124.1 Ω` | `122.5 Ω` | Slightly high |
+| **`0.30 mm`** | **`0.20 mm`** | **`126.5 / 124.2 / 122.0 Ω`** | **`120.4 Ω`** | **Applied (`0.50 mm` pitch)** |
+| `0.35 mm` | `0.20 mm` | `121.7 / 119.5 / 117.4 Ω` | `115.9 Ω` | Slightly low |
+| `0.50 mm` | `0.20 mm` | `111.2 / 109.1 / 107.2 Ω` | `105.8 Ω` | Previous pass (replaced) |
 
-*Tip:* Formal TDR-tested controlled-impedance coupons are **not** required on PCB Power 2-layer 1.6 mm FR-4 if you keep this geometry over continuous `B.Cu` `GND`. Alternatively, if field baud rate ≤ 1 Mbps, migrating `U2` to a slew-rate-limited transceiver (`t_r ≥ 100 ns`) gives large extra EMI/reflection margin.
+**Length matching?** Not required at RS-485 speeds: at `ε_eff ≈ 2.72` (`5.5 ps/mm`), even the worst skew (`12.46 mm` on `TRANS_RX_P/N`) is only **`68.5 ps`** — **`0.0008%`** of a bit at `115.2 kbps`, **`0.007%`** at `1 Mbps`, and **`0.34%`** even at `50 Mbps`.
+
+*Note:* Actual `Z_diff` varies ±10–15% with plating thickness, etch trapezoid, soldermask `ε_r`, and glass weave. Paid controlled-impedance coupons are not needed for RS-485; moving `R9`/`R10` (`120 Ω`) to the cable side has ~3× bigger impact on signal integrity.
 
 ---
 
@@ -87,7 +92,7 @@
 | **C-01** | `[OPEN]` | `C5`, `C6`, `C7` (`100 µF`) | Assigned **`C_0805_2012Metric`** footprints, while BOM specifies **`ESH107M100AH4AA`** (radial electrolytic 100 µF / 100 V). Cannot assemble, and `LM2574` requires electrolytic ESR for loop stability. | Update footprints to radial electrolytic matching `ESH107M100AH4AA` (or validated electrolytic/tantalum with `0.1–3 Ω` ESR). | Datasheet / IPC-7351 |
 | **C-02** | `[OPEN]` | `XTAL1` (16 MHz), `XTAL2` (32.768 kHz), `C19–C22` | **Load caps swapped/cross-routed:** `C19` (`47 pF`) is on `XTAL1` (`y=78.2`) but placed at `y=90.8` (**13.4 mm away**); `C22` (`4 pF`) is on `XTAL2` (`y=90.5`) but placed at `y=77.3` (**13.9 mm away**). Also `ABL-16.000MHZ-B2` has **`C_L = 18 pF`** → needs **`27–30 pF`**, not `47 pF`. | Swap `C19` & `C22` placement right beside their respective crystals (`< 3 mm`); change `C19`/`C21` from `47 pF` to `27–30 pF`. | Crystal datasheet / EMC |
 | **C-03** | `[OPEN]` | `U1` SW node `Net-(U1-OUT)` (also `Net-(U1-VIN)`, `+5V_SWITCHED`) | Buck 52 kHz switching node poured as **`90.0 mm²` on both `F.Cu` AND `B.Cu` with 38 vias**, cutting the `B.Cu` GND plane and radiating EMI. `Net-(U1-VIN)` (19 vias) and `+5V_SWITCHED` (33 vias) also duplicate onto `B.Cu`. | Keep `Net-(U1-OUT)` strictly on **`F.Cu` only**, shrink copper to minimum connecting `U1.7 → CR1.1 → L1.1`, restore solid `B.Cu` `GND` underneath. | EMC / LM2574 layout guide |
-| **C-04** | `[OPEN]` | `GDT1`, `GDT2`, `F1–F4`, `R5–R8`, `Net-(CR*/F*)` | Surge traces are **`0.20 mm`** wide (`1.8×` margin at 4 kV); `R5–R8` (`10 Ω`) between TBU & TVS are **`0805`** (low pulse rating); **`GDT1`/`GDT2` pin 3 drains straight into logic `GND`**. | Widen surge-path traces to **`≥ 0.80–1.0 mm`**; upgrade `R5–R8` to pulse-rated resistors (e.g., MELF/DIN0411); isolate GDT earth/chassis return from MCU `GND` (or star-tie near connector edge). | IEC 61000-4-5 / IPC-2152 |
+| **C-04** | `[PARTIAL]` | `GDT1`, `GDT2`, `F1–F4`, `R5–R8`, `Net-(CR*/F*)` | Surge traces **widened to `0.80 mm` (32 segs) / `0.60 mm` (1 seg)** (`29.4×` margin at 4 kV!). **Still open:** `R5–R8` (`10 Ω`) are **`0805`** (low pulse rating), and **`GDT1`/`GDT2` pin 3 drains straight into logic `GND`**. | Upgrade `R5–R8` to pulse-rated resistors (MELF/DIN0411); isolate GDT earth/chassis return from MCU `GND`. | IEC 61000-4-5 / IPC-2152 |
 | **C-05** | `[OPEN]` | `CR7+CR10`, `CR11+CR12`, `CR13+CR15`, `CR9+CR14` (`SA15CA`) | Two **bidirectional `SA15CA`** TVS diodes (`V_C = 24.4 V` each) stacked **in series** give **`~±48.8 V` clamp**, far exceeding `THVD1552` abs max **`-18 V to +18 V`**. | Replace each series pair with a single low-clamp bidirectional TVS (`SMBJ12CA` / `SMAJ12CA` or dedicated RS-485 ESD array like `SM712`) to clamp safely within transceiver stress limits. | IEC 61000-4-5 / THVD1552 DS |
 | **C-06** | `[OPEN]` | `J1`, `D1` (`SMA6J26CA`), `U1` (`LM2574-5.0YN`) | `D1` clamps at **`42.1 V`** > standard `LM2574-5.0YN` max recommended **`40.0 V`**. Also **no input fuse / PTC** between `J1` and `D1` to interrupt sustained overvoltage faults. | Add an input fuse/PTC ahead of `D1`, and either upgrade `U1` to **`LM2574HV-5.0YN`** (`60 V` max) or select a lower-clamping TVS. | IPC-2221B / Safety |
 
