@@ -118,8 +118,76 @@
 
 ---
 
-## 6. Model Assumptions & Limitations
+## 6. I²C Pull-Up Rise Time (`R70`/`R71` = `4.7 kΩ` to `+5V`)
+
+Formula: `t_r ≈ 0.8473 · R_p · C_bus`
+
+| `C_bus` (`pF`) | `t_r` (`ns`) | `100 kHz` (`≤ 1000 ns`) | `400 kHz` (`≤ 300 ns`) |
+|---:|---:|:---:|:---:|
+| `50` | `199` | OK | OK |
+| `100` | `398` | OK | **FAIL** |
+| `200` | `796` | OK | **FAIL** |
+| `400` | `1,593` | **FAIL** | **FAIL** |
+
+---
+
+## 7. Pole Readback Divider Corner Sweep (`R_pu = 10 kΩ`, `R_ser = 47 kΩ`, `R_bot = 10 kΩ`)
+
+| `V_in` (`V`) | Open-Collector `V_RB` (`V`) | Strong Lamp Pull-Up `V_RB` (`V`) | vs `5 V` CMOS (`V_IH ≈ 4.0 V`, `VDD = 5.0 V`) |
+|---:|---:|---:|:---|
+| `18` | `2.69` | `3.16` | **LOW** |
+| `21` | `3.13` | `3.68` | **MARGINAL** |
+| `24` | `3.58` | `4.21` | Open-col marginal; lamp OK |
+| `28` | `4.18` | `4.91` | OK |
+| `30` | `4.48` | **`5.26`** | **Exceeds `5.0 V` `VDD` — needs clamp / divider review** |
+
+---
+
+## 8. `ULQ2803A` (`U3`/`U5`) Thermal Estimate (4 Lamps ON Simultaneously, `R_θJA ≈ 65°C/W`, `T_a = 50°C`)
+
+*(2 paralleled channels per lamp; linear fit `V_CE(sat) ≈ 0.90 + 0.80 · I_ch`; **estimate only — confirm actual lamp current & package `R_θJA`**.)*
+
+| `I_lamp` (`mA`) | `I_ch` (`mA`) | `V_sat` (`V`) | `P_pkg` (`W`) | Est. `T_j` @ `50°C` | Note |
+|---:|---:|---:|---:|---:|:---|
+| `50` | `25` | `0.92` | `0.18` | `62°C` | Safe |
+| `100` | `50` | `0.94` | `0.38` | `74°C` | Safe |
+| `200` | `100` | `0.98` | `0.78` | `101°C` | Moderate margin |
+| `300` | `150` | `1.02` | `1.22` | **`130°C`** | **HOT — derate or add MOSFET driver** |
+| `400` | `200` | `1.06` | `1.70` | **`160°C`** | **Over-temp risk** |
+| `500` | `250` | `1.10` | `2.20` | **`193°C`** | **Exceeds max `T_j`** |
+
+---
+
+## 9. `XTAL1` (`16 MHz`, `C_L = 18 pF`) Load Capacitance
+
+Formula: `C_eff = (C_1 · C_2) / (C_1 + C_2) + C_stray` (`C_stray ≈ 4 pF`)
+
+| `C1 = C2` (`pF`) | `C_eff` (`pF`) | Error vs `18 pF` | Note |
+|---:|---:|---:|:---|
+| `22` | `15.0` | `-3.0` | Low |
+| **`27`** | **`17.5`** | **`-0.5`** | **Recommended** |
+| **`30`** | **`19.0`** | **`+1.0`** | **Recommended** |
+| `33` | `20.5` | `+2.5` | Slightly high |
+| **`47`** | **`27.5`** | **`+9.5`** | **Actual (`C19`/`C21`) — oversized (`MCU-001`)** |
+
+---
+
+## 10. `+5V` `B.Cu` `0.50 mm` Trace (`26.1 mm`, `1 oz` Cu) & `LM2574-5.0YN` Efficiency
+
+- **`+5V` `0.50 mm` segment:** `R = 25.7 mΩ` · `ΔV = 2.6 mV @ 0.10 A`, `6.4 mV @ 0.25 A`, `12.8 mV @ 0.50 A` (`P = 6.4 mW`). Still widen to `1.00 mm` for `POWER_5V` netclass compliance (`PWR-004`).
+- **`LM2574-5.0YN` efficiency & loss estimate** (`V_in = 24 V`, `V_out = 5 V`, `V_sat ≈ 1.0 V`, `V_f = 0.5 V`, `DCR ≈ 0.6 Ω`, `I_q ≈ 5 mA`, `R_θJA ≈ 90°C/W` DIP-8, `T_a = 50°C`):
+  | `I_out` (`A`) | `P_out` (`W`) | `P_IC` (`W`) | `P_diode` (`W`) | `P_L` (`W`) | Est. Eff | Est. `IC T_j` @ `50°C` |
+  |---:|---:|---:|---:|---:|---:|---:|
+  | `0.05` | `0.25` | `0.13` | `0.02` | `0.00` | `62.1%` | `62°C` |
+  | `0.10` | `0.50` | `0.14` | `0.04` | `0.01` | `72.7%` | `63°C` |
+  | `0.20` | `1.00` | `0.17` | `0.08` | `0.02` | `78.9%` | `65°C` |
+  | `0.35` | `1.75` | `0.20` | `0.13` | `0.07` | `81.0%` | `68°C` |
+  | `0.50` | `2.50` | `0.24` | `0.19` | `0.15` | `81.2%` | `71°C` |
+
+---
+
+## 11. Model Assumptions & Limitations
 
 - Calculations use **analytical equations, 1D FDTD, and a 2 mm 2D DC resistor mesh** in pure NumPy.
 - No vendor **IBIS** model for `THVD1552`, no **SPICE** model for `GDT` spark-over or `TBU` trip delay, and no **3D full-wave EM** extraction were run.
-- `C-01`–`C-06` and `M-01` should be validated on the first prototype bench bring-up (oscilloscope edge/overshoot check on RS-485 bus, buck ripple & thermal check under full load, and IEC surge/ESD compliance test if required for deployment).
+- `C-01`–`C-06`, `PWR-001`–`PWR-004`, `BUS-001`, `SCH-001`/`002`, and `M-01` should be validated on the first prototype bench bring-up (oscilloscope edge/overshoot check on RS-485 bus, buck ripple & thermal check under full load, `ULQ2803A` soak test at real lamp current, and IEC surge/ESD compliance test if required for deployment).
