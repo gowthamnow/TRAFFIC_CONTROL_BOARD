@@ -3579,6 +3579,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "POWER INTERFACE"
 		(exclude_from_sim no)
@@ -3604,6 +3719,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05e0351e-c589-4b89-8dc3-ed07d601bc3b")
+	)
+	(junction
+		(at 59.69 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "061cd342-d91e-45a4-a386-3085718ccd04")
 	)
 	(junction
 		(at 232.41 67.31)
@@ -3648,12 +3769,6 @@
 		(uuid "5a9c16fa-e71f-4f3f-9c66-22daa0624772")
 	)
 	(junction
-		(at 59.69 69.85)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "79485b12-0a68-41c5-9d97-d070d8e41062")
-	)
-	(junction
 		(at 245.11 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3664,6 +3779,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7cca30fd-76bb-4a94-92e4-a8e36dfc08f4")
+	)
+	(junction
+		(at 114.3 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7d1e85b5-0221-4179-99c4-571ffbadd876")
 	)
 	(junction
 		(at 162.56 76.2)
@@ -3694,6 +3815,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9567c14a-338d-42ee-8a22-e92b8172bcaa")
+	)
+	(junction
+		(at 57.15 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9b3a2d81-9ff4-4692-b352-9b51fef52ceb")
 	)
 	(junction
 		(at 219.71 67.31)
@@ -3742,12 +3869,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c653d25f-44ec-496b-a00e-d346c3899a31")
-	)
-	(junction
-		(at 57.15 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9ade606-85d2-4beb-a9b1-6231d9d4b35d")
 	)
 	(junction
 		(at 186.69 67.31)
@@ -3803,7 +3924,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 62.23) (xy 119.38 62.23)
+			(xy 110.49 62.23) (xy 114.3 62.23)
 		)
 		(stroke
 			(width 0)
@@ -3913,6 +4034,16 @@
 	)
 	(wire
 		(pts
+			(xy 114.3 59.69) (xy 114.3 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2505e5c0-1151-4027-8601-f6de108714a7")
+	)
+	(wire
+		(pts
 			(xy 119.38 62.23) (xy 119.38 66.04)
 		)
 		(stroke
@@ -3983,16 +4114,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 69.85) (xy 69.85 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38f00fc7-4fb0-415b-8d39-4b7020558b33")
-	)
-	(wire
-		(pts
 			(xy 232.41 67.31) (xy 232.41 71.12)
 		)
 		(stroke
@@ -4023,7 +4144,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 127) (xy 265.43 134.62)
+			(xy 276.86 106.68) (xy 276.86 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4043,16 +4164,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 69.85) (xy 69.85 69.85)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41844f14-7ba8-4d9b-8ccb-47116bcb6628")
-	)
-	(wire
-		(pts
 			(xy 219.71 54.61) (xy 219.71 67.31)
 		)
 		(stroke
@@ -4060,6 +4171,16 @@
 			(type default)
 		)
 		(uuid "421e2b24-580b-41b9-ab72-d912e13a11cf")
+	)
+	(wire
+		(pts
+			(xy 57.15 69.85) (xy 69.85 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c0ba7ed-d9f6-4d55-b1a7-55acca72360d")
 	)
 	(wire
 		(pts
@@ -4103,6 +4224,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 74.93) (xy 69.85 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5318ecf3-4913-418f-bb55-04a865353cad")
+	)
+	(wire
+		(pts
 			(xy 162.56 76.2) (xy 162.56 72.39)
 		)
 		(stroke
@@ -4110,16 +4241,6 @@
 			(type default)
 		)
 		(uuid "5333f3b9-271f-4b2e-bed3-4009e9b677db")
-	)
-	(wire
-		(pts
-			(xy 59.69 69.85) (xy 59.69 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5609b2ab-8895-4b76-b508-a0c1cfbdfd3e")
 	)
 	(wire
 		(pts
@@ -4193,6 +4314,16 @@
 	)
 	(wire
 		(pts
+			(xy 57.15 81.28) (xy 57.15 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cca3c8c-40a5-4402-96ca-0b4d2ed9a629")
+	)
+	(wire
+		(pts
 			(xy 110.49 66.04) (xy 110.49 62.23)
 		)
 		(stroke
@@ -4223,6 +4354,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 74.93) (xy 59.69 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "90e284e0-4119-4298-bae9-0f9823206153")
+	)
+	(wire
+		(pts
 			(xy 165.1 76.2) (xy 165.1 72.39)
 		)
 		(stroke
@@ -4243,13 +4384,23 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 74.93) (xy 69.85 74.93)
+			(xy 53.34 74.93) (xy 59.69 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "97e7a443-5de1-4e5e-9b93-9df9fa2ab0c1")
+	)
+	(wire
+		(pts
+			(xy 114.3 62.23) (xy 119.38 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ebfd096-1d90-46f7-b3db-38d05223dfbd")
 	)
 	(wire
 		(pts
@@ -4283,16 +4434,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 74.93) (xy 57.15 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a59ffbd4-978c-4214-8eb3-b61396af602f")
-	)
-	(wire
-		(pts
 			(xy 219.71 87.63) (xy 186.69 87.63)
 		)
 		(stroke
@@ -4313,7 +4454,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 113.03) (xy 265.43 119.38)
+			(xy 276.86 92.71) (xy 276.86 99.06)
 		)
 		(stroke
 			(width 0)
@@ -4330,6 +4471,16 @@
 			(type default)
 		)
 		(uuid "abf00cd1-238a-4c66-8026-a963aecf97fb")
+	)
+	(wire
+		(pts
+			(xy 69.85 55.88) (xy 69.85 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae874995-ac3e-4888-aa5e-f1f2ca925dbd")
 	)
 	(wire
 		(pts
@@ -4393,7 +4544,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 95.25) (xy 265.43 107.95)
+			(xy 276.86 67.31) (xy 276.86 87.63)
 		)
 		(stroke
 			(width 0)
@@ -4420,26 +4571,6 @@
 			(type default)
 		)
 		(uuid "da2b4b2e-318c-4006-b374-538e37938ad0")
-	)
-	(wire
-		(pts
-			(xy 265.43 95.25) (xy 276.86 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc1889de-6d22-419d-be74-bdf32410b40a")
-	)
-	(wire
-		(pts
-			(xy 53.34 74.93) (xy 57.15 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dff816a3-70c4-488d-b497-fb8d717ea262")
 	)
 	(wire
 		(pts
@@ -4493,16 +4624,6 @@
 	)
 	(wire
 		(pts
-			(xy 276.86 95.25) (xy 276.86 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea6778e0-4539-4c94-bc5c-a86dd4d48748")
-	)
-	(wire
-		(pts
 			(xy 276.86 67.31) (xy 265.43 67.31)
 		)
 		(stroke
@@ -4513,7 +4634,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 69.85) (xy 59.69 69.85)
+			(xy 54.61 69.85) (xy 57.15 69.85)
 		)
 		(stroke
 			(width 0)
@@ -4690,7 +4811,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 265.43 134.62 0)
+		(at 276.86 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4701,7 +4822,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d15b80a-e0a3-4ff9-a6d6-259d2de3af74")
 		(property "Reference" "#PWR04"
-			(at 265.43 140.97 0)
+			(at 276.86 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4712,7 +4833,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 265.43 139.7 0)
+			(at 276.86 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4722,7 +4843,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 265.43 134.62 0)
+			(at 276.86 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4733,7 +4854,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 134.62 0)
+			(at 276.86 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4744,7 +4865,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 134.62 0)
+			(at 276.86 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,7 +4900,7 @@
 		(fields_autoplaced yes)
 		(uuid "1d964c20-6ddb-48a6-9d46-330079d7620e")
 		(property "Reference" "J1"
-			(at 33.02 58.42 0)
+			(at 33.02 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4798,7 +4919,7 @@
 				)
 			)
 		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:PJ-102AH_CUD"
+		(property "Footprint" "DEVA:PJ-102AH_CUD"
 			(at 53.34 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4823,6 +4944,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 53.34 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/same-sky-formerly-cui-devices/PJ-102AH/408448?s=N4IgTCBcDaIAoCkC0BGADGAggCRAXQF8g"
 			(at 53.34 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4919,6 +5051,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 119.38 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 119.38 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5031,6 +5174,17 @@
 				)
 			)
 		)
+		(property "Purchase link" ""
+			(at 83.82 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "99c7a57e-63c2-40bf-9ae6-5407d633a506")
 		)
@@ -5124,6 +5278,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
+			(at 137.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5571a2f4-03eb-41ae-b458-d94c5e9473b5")
 		)
@@ -5141,7 +5306,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 265.43 123.19 90)
+		(at 276.86 102.87 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5152,7 +5317,7 @@
 		(fields_autoplaced yes)
 		(uuid "30ea21a9-1b49-4d34-9e66-b15f1381b539")
 		(property "Reference" "D2"
-			(at 269.24 123.5074 90)
+			(at 280.67 103.1874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5163,7 +5328,7 @@
 			)
 		)
 		(property "Value" "LED"
-			(at 269.24 126.0474 90)
+			(at 280.67 105.7274 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5174,7 +5339,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 265.43 123.19 0)
+			(at 276.86 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5185,7 +5350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 123.19 0)
+			(at 276.86 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5196,7 +5361,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 123.19 0)
+			(at 276.86 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5207,7 +5372,18 @@
 			)
 		)
 		(property "Manufacturer part no" "LG R971-KN-1-0-20-R18"
-			(at 265.43 123.19 90)
+			(at 276.86 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/ams-osram-ag/LG-R971-KN-1-0-20-R18/1227925?s=N4IgTCBcDaIDIHEAEAlAnAdgIwFoDSAcjrgAw5hkpYAcIAugL5A"
+			(at 276.86 102.87 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5300,6 +5476,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 128.27 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 128.27 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -5524,6 +5711,17 @@
 				(justify left bottom)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/SMA6J26CA/10511996?s=N4IgTCBcDaIMoFkCCA2AUmFBhJIC6AvkA"
+			(at 80.01 81.28 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9013a49b-5dd4-4001-bd48-61b492690abc")
 		)
@@ -5695,6 +5893,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
+			(at 265.43 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9991493-35a8-4d9c-9953-f4d31273238f")
 		)
@@ -5778,6 +5987,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 256.54 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 256.54 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -5998,6 +6218,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 265.43 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -6301,6 +6532,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 245.11 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77f5b78e-d934-47a1-ba38-1274ba1ed12c")
 		)
@@ -6384,6 +6626,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/SRR1280-331K/1970010?s=N4IgTCBcDaIMoCUEEYwA4AMBaAzD5A0iALoC%2BQA"
+			(at 214.63 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "45ea7151-1f28-40f3-befc-00af80121c2a")
 		)
@@ -6455,6 +6708,17 @@
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
 			(at 57.15 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" ""
+			(at 57.15 86.36 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6562,7 +6826,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 265.43 110.49 180)
+		(at 276.86 90.17 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6573,7 +6837,7 @@
 		(fields_autoplaced yes)
 		(uuid "b6de3ccc-d30e-49d4-9b7f-908602f1eeb4")
 		(property "Reference" "R1"
-			(at 267.1936 109.2199 0)
+			(at 278.6236 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6584,7 +6848,7 @@
 			)
 		)
 		(property "Value" "1K"
-			(at 267.1936 111.7599 0)
+			(at 278.6236 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6595,7 +6859,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 265.43 110.49 0)
+			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6606,7 +6870,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 265.43 110.49 0)
+			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6617,7 +6881,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 265.43 110.49 0)
+			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6628,7 +6892,18 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
-			(at 265.43 110.49 0)
+			(at 276.86 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 276.86 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6852,6 +7127,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 219.71 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9b3beb33-b3c3-40d8-ab11-325a77c6cd5c")
 		)
@@ -6862,6 +7148,84 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a82d7bee-36c8-49a0-8fe0-dad2f34d4aff"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 114.3 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ddc7aea6-d73b-4594-90ea-9585cd6c6111")
+		(property "Reference" "#FLG01"
+			(at 114.3 57.785 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 114.3 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 114.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 114.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 114.3 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "998a33a5-38e6-47ea-9b91-77c2b10853e7")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a82d7bee-36c8-49a0-8fe0-dad2f34d4aff"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -7066,6 +7430,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/kemet/ESH107M100AH4AA/13176695?s=N4IgTCBcDaIKIGUASBGADAdgLLrQQSQBY88QBdAXyA"
+			(at 232.41 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e82ab97d-9183-4477-a5d9-087987ac418c")
 		)
@@ -7138,6 +7513,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 162.56 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/microchip-technology/LM2574-5-0YN/1027624?s=N4IgTCBcDaIDIFkwFYDsAWAtMgdABgE0A5EAXQF8g"
 			(at 162.56 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7380,6 +7766,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/XG8T-0231/1829453?s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 95.25 55.88 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46553ebf-75a5-46a5-b093-12e3b6a797ce")
 		)
@@ -7455,6 +7852,17 @@
 		)
 		(property "Description" ""
 			(at 186.69 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/smc-diode-solutions/11DQ05/12142357?s=N4IgTCBcDaIIxwCIEUAMBWEBdAvkA"
+			(at 186.69 81.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7547,6 +7955,17 @@
 			)
 		)
 		(property "Manufacturer part no" "GRM21BR61H106KE43L"
+			(at 110.49 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 110.49 68.58 0)
 			(hide yes)
 			(show_name no)

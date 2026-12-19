@@ -2238,6 +2238,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(text "MASTER BOARD(RS485) INTERFACE"
 		(exclude_from_sim no)
@@ -2253,16 +2368,10 @@
 		(uuid "42afdcc3-33a6-423c-8d67-7f586e954eb4")
 	)
 	(junction
-		(at 146.05 87.63)
+		(at 172.72 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0798a7d5-dc19-4520-97d3-fc8616b3ff88")
-	)
-	(junction
-		(at 201.93 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "14e9c996-7b5d-4030-9cc9-720eb373cf4f")
 	)
 	(junction
 		(at 59.69 96.52)
@@ -2283,43 +2392,43 @@
 		(uuid "34d50caa-95e3-4d20-b527-ef5fb094f3a7")
 	)
 	(junction
-		(at 146.05 100.33)
+		(at 180.34 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3bdba67d-abac-4c2d-8091-83b3fdbcd5ab")
 	)
 	(junction
-		(at 200.66 119.38)
+		(at 234.95 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3ce090cf-6164-4172-9e10-8eecfcf7534c")
 	)
 	(junction
-		(at 185.42 87.63)
+		(at 233.68 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "411bb0fc-d5ec-4c99-86c4-235844830626")
+		(uuid "40085335-b08a-4146-94c5-c5af856b7978")
 	)
 	(junction
-		(at 201.93 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "428e5837-45a1-42c6-b94a-f2f78dccc277")
-	)
-	(junction
-		(at 158.75 119.38)
+		(at 193.04 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48e07bdf-f567-49be-b503-0e2eb61067b6")
 	)
 	(junction
-		(at 185.42 100.33)
+		(at 124.46 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4bff69c7-7b56-4055-b906-123e2e0aa275")
+	)
+	(junction
+		(at 219.71 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "515be0fb-6180-4456-b5cd-0c228979df57")
 	)
 	(junction
-		(at 158.75 68.58)
+		(at 185.42 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "532ffd1e-0773-4979-8062-c51ba57265c8")
@@ -2343,22 +2452,28 @@
 		(uuid "72b00f98-9bbc-4fc7-8f2a-b7ea6a3eb622")
 	)
 	(junction
-		(at 152.4 25.4)
+		(at 135.89 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "813d44f8-9358-40c3-bd05-3d46814f9402")
+	)
+	(junction
+		(at 179.07 25.4)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8800d910-8586-43b4-8a2e-898982ad78b7")
 	)
 	(junction
-		(at 203.2 119.38)
+		(at 186.69 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "93c0f190-e8fa-48e0-8010-23d82f6abac0")
+		(uuid "939e783a-7ea1-4da4-b261-6e7ac96ef0e8")
 	)
 	(junction
-		(at 152.4 163.83)
+		(at 48.26 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "9cab7cfb-ebc6-46cb-bbdb-209b3b0effa8")
+		(uuid "94e86e21-3107-4cae-b608-1314e99c23d3")
 	)
 	(junction
 		(at 71.12 48.26)
@@ -2367,26 +2482,40 @@
 		(uuid "a6af6802-d0c7-441d-9eee-d0003fb61c79")
 	)
 	(junction
-		(at 203.2 100.33)
+		(at 135.89 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "be52482e-40bd-4791-a767-908000438987")
+		(uuid "b3daa9dc-8630-4433-b6e7-f6e5e2386ab5")
+	)
+	(junction
+		(at 215.9 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba2a2d90-9c4a-43ab-a8fd-9d2a32becbdf")
+	)
+	(junction
+		(at 135.89 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ec7fa209-bed1-41a6-b38b-0bf1c2208450")
+	)
+	(junction
+		(at 135.89 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f29bafa2-d710-4f83-82ab-7c0bd80c2dd6")
+	)
+	(junction
+		(at 71.12 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f50bdfb5-5388-439f-b617-adbbccea8d99")
 	)
 	(junction
 		(at 71.12 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f7200ca4-d3f6-4fa8-8fd7-0db40fad7ad1")
-	)
-	(wire
-		(pts
-			(xy 124.46 101.6) (xy 124.46 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "00f7d61a-06d6-4730-b3ef-06ccf475ee72")
+		(uuid "f84ca009-3456-43f8-9455-0bbedf133468")
 	)
 	(wire
 		(pts
@@ -2400,7 +2529,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 146.05) (xy 158.75 142.24)
+			(xy 193.04 144.78) (xy 193.04 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2410,7 +2539,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 25.4) (xy 146.05 33.02)
+			(xy 172.72 25.4) (xy 172.72 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2440,16 +2569,6 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 77.47) (xy 213.36 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "100fbfc6-daa1-4741-92f9-3f738fcd9a71")
-	)
-	(wire
-		(pts
 			(xy 59.69 73.66) (xy 59.69 68.58)
 		)
 		(stroke
@@ -2460,7 +2579,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 43.18) (xy 146.05 46.99)
+			(xy 172.72 43.18) (xy 172.72 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2480,16 +2599,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 119.38) (xy 203.2 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1663569d-515a-46ef-b61d-12bbc1c6fbde")
-	)
-	(wire
-		(pts
 			(xy 243.84 134.62) (xy 243.84 147.32)
 		)
 		(stroke
@@ -2500,7 +2609,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 100.33) (xy 151.13 100.33)
+			(xy 180.34 99.06) (xy 185.42 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2510,7 +2619,17 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 57.15) (xy 146.05 87.63)
+			(xy 233.68 68.58) (xy 245.11 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b47d38a-8aa2-4a14-9b82-4452da3bb7f5")
+	)
+	(wire
+		(pts
+			(xy 172.72 57.15) (xy 172.72 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2520,17 +2639,7 @@
 	)
 	(wire
 		(pts
-			(xy 208.28 109.22) (xy 203.2 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e5493fd-2bd6-45a2-bcd1-e8d6393b2345")
-	)
-	(wire
-		(pts
-			(xy 193.04 128.27) (xy 193.04 127)
+			(xy 227.33 127) (xy 227.33 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2590,7 +2699,17 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 119.38) (xy 138.43 119.38)
+			(xy 135.89 86.36) (xy 135.89 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "233a6651-153e-40ff-bb5b-a2a32c6de043")
+	)
+	(wire
+		(pts
+			(xy 124.46 118.11) (xy 172.72 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2600,13 +2719,13 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 86.36) (xy 201.93 87.63)
+			(xy 48.26 48.26) (xy 71.12 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25ebf71b-14f3-4d24-85c4-338ac8250b25")
+		(uuid "27013330-ca7a-42ed-ba6f-67f6285e1712")
 	)
 	(wire
 		(pts
@@ -2620,7 +2739,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 25.4) (xy 158.75 33.02)
+			(xy 185.42 25.4) (xy 185.42 33.02)
 		)
 		(stroke
 			(width 0)
@@ -2630,17 +2749,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 100.33) (xy 203.2 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3397864a-4d0e-4f08-8b36-36694ec0f93b")
-	)
-	(wire
-		(pts
-			(xy 203.2 119.38) (xy 218.44 119.38)
+			(xy 213.36 118.11) (xy 252.73 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2660,7 +2769,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 25.4) (xy 152.4 25.4)
+			(xy 172.72 25.4) (xy 179.07 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2670,7 +2779,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 87.63) (xy 218.44 87.63)
+			(xy 215.9 87.63) (xy 246.38 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2680,7 +2789,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 146.05) (xy 146.05 142.24)
+			(xy 180.34 144.78) (xy 180.34 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2690,13 +2799,33 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 139.7) (xy 185.42 100.33)
+			(xy 219.71 138.43) (xy 219.71 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3ccb7aa7-bb7d-4595-bab6-fb73540f56ab")
+	)
+	(wire
+		(pts
+			(xy 191.77 68.58) (xy 200.66 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d6aa39c-a1ce-4b37-8679-c8fe398fc847")
+	)
+	(wire
+		(pts
+			(xy 48.26 73.66) (xy 48.26 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3de858c3-1afc-4e6a-a9df-e8754c23fce9")
 	)
 	(wire
 		(pts
@@ -2720,7 +2849,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 68.58) (xy 138.43 68.58)
+			(xy 121.92 68.58) (xy 165.1 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2760,7 +2889,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 57.15) (xy 158.75 68.58)
+			(xy 185.42 57.15) (xy 185.42 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2777,16 +2906,6 @@
 			(type default)
 		)
 		(uuid "4f032114-e737-459c-94a0-1696cc49230a")
-	)
-	(wire
-		(pts
-			(xy 201.93 50.8) (xy 201.93 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "51562e90-2849-42c6-a9dc-76c8d41a0489")
 	)
 	(wire
 		(pts
@@ -2810,7 +2929,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 100.33) (xy 146.05 100.33)
+			(xy 177.8 99.06) (xy 180.34 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2830,7 +2949,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 68.58) (xy 201.93 68.58)
+			(xy 208.28 68.58) (xy 233.68 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2850,7 +2969,17 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 50.8) (xy 201.93 50.8)
+			(xy 48.26 101.6) (xy 82.55 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c2ac253-3078-4e77-976b-d8b1ebd328b4")
+	)
+	(wire
+		(pts
+			(xy 231.14 50.8) (xy 233.68 50.8)
 		)
 		(stroke
 			(width 0)
@@ -2860,7 +2989,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 163.83) (xy 158.75 163.83)
+			(xy 186.69 162.56) (xy 193.04 162.56)
 		)
 		(stroke
 			(width 0)
@@ -2880,13 +3009,13 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 74.93) (xy 201.93 74.93)
+			(xy 135.89 74.93) (xy 135.89 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "742f8db9-c8fa-4e9d-962f-8bd7663b99bd")
+		(uuid "779c975c-34fc-46dc-ad51-7a0a13f26f96")
 	)
 	(wire
 		(pts
@@ -2900,6 +3029,16 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 50.8) (xy 233.68 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8087f2d7-db24-4e29-a738-7e0d375379db")
+	)
+	(wire
+		(pts
 			(xy 245.11 39.37) (xy 259.08 39.37)
 		)
 		(stroke
@@ -2910,7 +3049,17 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 101.6) (xy 82.55 101.6)
+			(xy 135.89 107.95) (xy 147.32 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85abbd36-e7f4-490d-b34e-a0a10370bbf8")
+	)
+	(wire
+		(pts
+			(xy 35.56 101.6) (xy 48.26 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2920,7 +3069,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 87.63) (xy 166.37 87.63)
+			(xy 182.88 87.63) (xy 196.85 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2930,7 +3079,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 29.21) (xy 152.4 25.4)
+			(xy 179.07 29.21) (xy 179.07 25.4)
 		)
 		(stroke
 			(width 0)
@@ -2940,17 +3089,7 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 81.28) (xy 201.93 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8b1420f7-2b80-482f-80da-6bebe98381bc")
-	)
-	(wire
-		(pts
-			(xy 173.99 87.63) (xy 185.42 87.63)
+			(xy 204.47 87.63) (xy 215.9 87.63)
 		)
 		(stroke
 			(width 0)
@@ -2960,7 +3099,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 36.83) (xy 71.12 48.26)
+			(xy 71.12 36.83) (xy 71.12 45.72)
 		)
 		(stroke
 			(width 0)
@@ -2980,23 +3119,13 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 68.58) (xy 151.13 68.58)
+			(xy 170.18 68.58) (xy 186.69 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "92e19a4e-919f-4da0-b177-0d4fe540fdd7")
-	)
-	(wire
-		(pts
-			(xy 203.2 109.22) (xy 203.2 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "96f8cc1b-37da-4184-b6d9-9efc305fb447")
 	)
 	(wire
 		(pts
@@ -3010,23 +3139,23 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 43.18) (xy 158.75 46.99)
+			(xy 48.26 78.74) (xy 48.26 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99e5d852-f3d9-4014-9379-7e100f6a86b2")
+	)
+	(wire
+		(pts
+			(xy 185.42 43.18) (xy 185.42 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "99e8fdd5-1cfc-4c0e-b91b-fecf93bbbbf4")
-	)
-	(wire
-		(pts
-			(xy 201.93 74.93) (xy 201.93 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a108f0b-8c81-486d-9228-2e10ba0cc58f")
 	)
 	(wire
 		(pts
@@ -3040,7 +3169,7 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 163.83) (xy 158.75 156.21)
+			(xy 193.04 162.56) (xy 193.04 154.94)
 		)
 		(stroke
 			(width 0)
@@ -3050,13 +3179,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 68.58) (xy 158.75 68.58)
+			(xy 124.46 118.11) (xy 124.46 121.92)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9cdb7601-b462-4ce8-bd2c-2c0465f79ee0")
+		(uuid "9d8ea485-87da-4897-910c-dd20ee241851")
 	)
 	(wire
 		(pts
@@ -3080,7 +3209,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 119.38) (xy 151.13 119.38)
+			(xy 177.8 118.11) (xy 195.58 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3090,7 +3219,17 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 119.38) (xy 200.66 139.7)
+			(xy 135.89 111.76) (xy 135.89 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa3cdc97-b8c3-402d-9ebc-6bb6da2621bf")
+	)
+	(wire
+		(pts
+			(xy 234.95 118.11) (xy 234.95 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3100,23 +3239,13 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 100.33) (xy 166.37 100.33)
+			(xy 190.5 99.06) (xy 200.66 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b205a398-0c00-4d7d-9793-0856eed36aca")
-	)
-	(wire
-		(pts
-			(xy 152.4 163.83) (xy 152.4 167.64)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b22c05c9-add1-4b32-883d-3e9371692fb4")
 	)
 	(wire
 		(pts
@@ -3130,7 +3259,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 100.33) (xy 138.43 100.33)
+			(xy 128.27 99.06) (xy 172.72 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3140,13 +3269,23 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 96.52) (xy 128.27 100.33)
+			(xy 128.27 96.52) (xy 128.27 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ba47a4bb-e437-44c3-a73c-ece8105f8a02")
+	)
+	(wire
+		(pts
+			(xy 135.89 116.84) (xy 135.89 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd4108a2-efe1-4e47-8328-01513d0bcab1")
 	)
 	(wire
 		(pts
@@ -3157,6 +3296,16 @@
 			(type default)
 		)
 		(uuid "bd750a74-1f72-4d13-be7c-d336cc268736")
+	)
+	(wire
+		(pts
+			(xy 135.89 77.47) (xy 147.32 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd8277d8-88bf-44de-a5cb-24060e93fe13")
 	)
 	(wire
 		(pts
@@ -3180,16 +3329,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 100.33) (xy 203.2 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c1fd4636-cdeb-41be-b204-221a5bced392")
-	)
-	(wire
-		(pts
 			(xy 59.69 110.49) (xy 59.69 115.57)
 		)
 		(stroke
@@ -3197,16 +3336,6 @@
 			(type default)
 		)
 		(uuid "c25adda2-6183-486a-a3ce-2d8d811778f2")
-	)
-	(wire
-		(pts
-			(xy 203.2 106.68) (xy 208.28 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c41eb6a7-026c-488c-8524-a9955ff7b69b")
 	)
 	(wire
 		(pts
@@ -3220,6 +3349,16 @@
 	)
 	(wire
 		(pts
+			(xy 71.12 45.72) (xy 71.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c43a69f1-1e8d-4827-a409-c7fa1214d43a")
+	)
+	(wire
+		(pts
 			(xy 59.69 68.58) (xy 71.12 68.58)
 		)
 		(stroke
@@ -3230,7 +3369,17 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 119.38) (xy 166.37 119.38)
+			(xy 135.89 105.41) (xy 135.89 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb14c03a-c098-4854-a2b5-3462c469b0d4")
+	)
+	(wire
+		(pts
+			(xy 200.66 118.11) (xy 205.74 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3240,7 +3389,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 132.08) (xy 146.05 100.33)
+			(xy 180.34 130.81) (xy 180.34 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3250,7 +3399,17 @@
 	)
 	(wire
 		(pts
-			(xy 35.56 91.44) (xy 71.12 91.44)
+			(xy 124.46 101.6) (xy 124.46 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4483782-0a50-4897-8231-456c79cdd674")
+	)
+	(wire
+		(pts
+			(xy 19.05 91.44) (xy 71.12 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3270,7 +3429,7 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 50.8) (xy 185.42 87.63)
+			(xy 215.9 50.8) (xy 215.9 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3290,7 +3449,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 163.83) (xy 152.4 163.83)
+			(xy 180.34 162.56) (xy 186.69 162.56)
 		)
 		(stroke
 			(width 0)
@@ -3310,7 +3469,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 87.63) (xy 151.13 87.63)
+			(xy 170.18 87.63) (xy 177.8 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3330,23 +3489,23 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 68.58) (xy 166.37 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e392aa91-dbab-4778-85f8-ccaca6ec9452")
-	)
-	(wire
-		(pts
-			(xy 146.05 163.83) (xy 146.05 156.21)
+			(xy 180.34 162.56) (xy 180.34 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e449e1d5-12cb-4f9e-9af3-7041d25ee30b")
+	)
+	(wire
+		(pts
+			(xy 147.32 74.93) (xy 135.89 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e50288f2-209d-4f78-b279-4098995cbafd")
 	)
 	(wire
 		(pts
@@ -3370,7 +3529,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 25.4) (xy 158.75 25.4)
+			(xy 135.89 81.28) (xy 135.89 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb267983-bdac-4284-a970-acadb0f9f946")
+	)
+	(wire
+		(pts
+			(xy 179.07 25.4) (xy 185.42 25.4)
 		)
 		(stroke
 			(width 0)
@@ -3400,7 +3569,17 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 119.38) (xy 158.75 132.08)
+			(xy 62.23 45.72) (xy 71.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef7788cd-eb49-4be3-a428-efbe0d979c35")
+	)
+	(wire
+		(pts
+			(xy 193.04 118.11) (xy 193.04 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3410,17 +3589,17 @@
 	)
 	(wire
 		(pts
-			(xy 201.93 68.58) (xy 217.17 68.58)
+			(xy 147.32 105.41) (xy 135.89 105.41)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f855a392-5eb5-44ee-835e-d74df8544ec9")
+		(uuid "fb1e6e8e-a22e-46f9-a427-9d658410d26a")
 	)
 	(wire
 		(pts
-			(xy 203.2 100.33) (xy 218.44 100.33)
+			(xy 208.28 99.06) (xy 252.73 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3430,17 +3609,7 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 116.84) (xy 203.2 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb74a6b8-741a-4e73-b7e4-98963212b392")
-	)
-	(wire
-		(pts
-			(xy 124.46 87.63) (xy 138.43 87.63)
+			(xy 124.46 87.63) (xy 165.1 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3449,7 +3618,7 @@
 		(uuid "ffd58d43-2232-438c-8f93-357f71dd7317")
 	)
 	(label "RS485_CON_RX_N"
-		(at 218.44 87.63 0)
+		(at 246.38 87.63 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3469,7 +3638,7 @@
 		(uuid "106de405-c318-40d4-9aa9-ddbb8ffab320")
 	)
 	(label "RS485_TRANS_TX_P"
-		(at 124.46 105.41 0)
+		(at 124.46 121.92 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3479,7 +3648,7 @@
 		(uuid "158b1fd9-d51b-48c3-b7ef-4018b7a54f74")
 	)
 	(label "RS485_CON_RX_P"
-		(at 217.17 68.58 0)
+		(at 245.11 68.58 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3509,7 +3678,7 @@
 		(uuid "4482e6a0-db57-4646-b06d-3ddc1763221d")
 	)
 	(label "RS485_CON_TX_N"
-		(at 218.44 100.33 0)
+		(at 252.73 99.06 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3559,7 +3728,7 @@
 		(uuid "7fc61b66-0596-4f43-a961-a1b7ca5906ac")
 	)
 	(label "RS485_CON_TX_P"
-		(at 218.44 119.38 0)
+		(at 252.73 118.11 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3589,7 +3758,7 @@
 		(uuid "c756abc0-4503-4ef7-ba3c-3c19bf6a5a5c")
 	)
 	(label "RS485_TRANS_RE_N"
-		(at 35.56 91.44 0)
+		(at 19.05 91.44 0)
 		(effects
 			(font
 				(size 1 1)
@@ -3653,7 +3822,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 62.23 0)
+		(at 223.52 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3664,7 +3833,7 @@
 		(fields_autoplaced yes)
 		(uuid "01f5c918-5045-42a3-a3f7-55f8e9dce526")
 		(property "Reference" "#PWR052"
-			(at 193.04 68.58 0)
+			(at 223.52 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3675,7 +3844,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 67.31 0)
+			(at 223.52 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3685,7 +3854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 62.23 0)
+			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3696,7 +3865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 62.23 0)
+			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3707,7 +3876,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 62.23 0)
+			(at 223.52 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3731,7 +3900,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 146.05 146.05 270)
+		(at 180.34 144.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3741,7 +3910,7 @@
 		(dnp no)
 		(uuid "057f674d-24d8-42ec-9dec-8da7b2f15989")
 		(property "Reference" "CR9"
-			(at 135.128 153.924 90)
+			(at 169.418 152.654 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3751,8 +3920,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 135.128 156.718 90)
+		(property "Value" "SA15CA"
+			(at 169.418 155.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3762,8 +3931,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 146.05 146.05 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 180.34 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3774,8 +3943,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 146.05 146.05 0)
+		(property "Datasheet" "SA15CA"
+			(at 180.34 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3787,7 +3956,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 146.05 0)
+			(at 180.34 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3797,8 +3966,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 146.05 146.05 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 180.34 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 180.34 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3825,7 +4005,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 140.97 68.58 90)
+		(at 167.64 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3836,7 +4016,7 @@
 		(fields_autoplaced yes)
 		(uuid "05af8492-abd5-47c7-900c-180332c50f78")
 		(property "Reference" "R50"
-			(at 140.97 62.23 90)
+			(at 167.64 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3846,7 +4026,7 @@
 			)
 		)
 		(property "Value" "22 E"
-			(at 140.97 64.77 90)
+			(at 167.64 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3856,7 +4036,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
-			(at 140.97 68.58 0)
+			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3867,7 +4047,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 68.58 0)
+			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3878,7 +4058,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 68.58 0)
+			(at 167.64 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3889,7 +4069,18 @@
 			)
 		)
 		(property "Manufacture Part no" "WR404140A2209G4100"
-			(at 140.97 68.58 90)
+			(at 167.64 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 167.64 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3916,7 +4107,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 140.97 100.33 90)
+		(at 175.26 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3927,7 +4118,7 @@
 		(fields_autoplaced yes)
 		(uuid "06c84851-3872-43b0-a2ec-d2e2ed88c694")
 		(property "Reference" "R51"
-			(at 140.97 93.98 90)
+			(at 175.26 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3937,7 +4128,7 @@
 			)
 		)
 		(property "Value" "22 E"
-			(at 140.97 96.52 90)
+			(at 175.26 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3947,7 +4138,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
-			(at 140.97 100.33 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,7 +4149,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 100.33 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3969,7 +4160,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 100.33 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3980,7 +4171,18 @@
 			)
 		)
 		(property "Manufacture Part no" "WR404140A2209G4100"
-			(at 140.97 100.33 90)
+			(at 175.26 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 175.26 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4006,8 +4208,337 @@
 		)
 	)
 	(symbol
+		(lib_id "XG8T-0231:XG8T-0231")
+		(at 147.32 74.93 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0b85bec5-0a64-408d-b54c-48e85544ff00")
+		(property "Reference" "J4"
+			(at 163.83 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XG8T-0231"
+			(at 163.83 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DOWNLOADED_FOOTPRINT:XG8T-0231"
+			(at 147.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reference_1" "J"
+			(at 163.83 77.4699 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacture Part no" "XG8T-0231"
+			(at 163.83 80.0099 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint_1" "HDRV2W70P254_1X2_500X250X680P"
+			(at 163.83 169.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet_1" "https://componentsearchengine.com/Datasheets/1/XG8T-0231.pdf"
+			(at 163.83 269.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Height" "6.8"
+			(at 163.83 469.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "OMRON Electronics"
+			(at 163.83 569.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "XG8T-0231"
+			(at 163.83 669.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "653-XG8T-0231"
+			(at 163.83 769.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/XG8T-0231?qs=zPELyVczQCNnh0JxvEIqwg%3D%3D"
+			(at 163.83 869.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "XG8T-0231"
+			(at 163.83 969.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/xg8t-0231/omron.html?utm_currency=USD&region=nac"
+			(at 163.83 1069.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 147.32 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e5d99d9a-d5cf-4596-99a5-ee3ac8e645a9")
+		)
+		(pin "2"
+			(uuid "254c1998-a1e5-4761-a79b-9bdcde7dbe1b")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 48.26 76.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "17cee9ba-f2f2-4d52-b638-4ef78aa50db0")
+		(property "Reference" "R65"
+			(at 50.8 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "10k"
+			(at 50.8 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture Part no" "RMCF0805FT10K0"
+			(at 48.26 76.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 48.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "492badda-b3ee-4c87-9302-ecd4ef430479")
+		)
+		(pin "2"
+			(uuid "e6058c58-97a5-44b4-a943-cc6d748a1d51")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 158.75 142.24 90)
+		(at 193.04 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4017,7 +4548,7 @@
 		(dnp no)
 		(uuid "2c857c00-018f-4828-b81c-3ae5377f6e70")
 		(property "Reference" "CR15"
-			(at 160.782 140.716 90)
+			(at 195.072 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4027,8 +4558,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 161.036 143.764 90)
+		(property "Value" "SA15CA"
+			(at 195.326 142.494 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4038,8 +4569,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 158.75 142.24 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 193.04 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4050,8 +4581,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 158.75 142.24 0)
+		(property "Datasheet" "SA15CA"
+			(at 193.04 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,7 +4594,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 142.24 0)
+			(at 193.04 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4073,8 +4604,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 158.75 142.24 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 193.04 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 193.04 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4172,6 +4714,231 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "XG8T-0231:XG8T-0231")
+		(at 147.32 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "373ff4fc-edb8-4e87-b4f9-59d7a5b40ec7")
+		(property "Reference" "J5"
+			(at 163.83 102.8699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XG8T-0231"
+			(at 163.83 105.4099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "DOWNLOADED_FOOTPRINT:XG8T-0231"
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Reference_1" "J"
+			(at 163.83 107.9499 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacture Part no" "XG8T-0231"
+			(at 163.83 110.4899 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint_1" "HDRV2W70P254_1X2_500X250X680P"
+			(at 163.83 200.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet_1" "https://componentsearchengine.com/Datasheets/1/XG8T-0231.pdf"
+			(at 163.83 300.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Height" "6.8"
+			(at 163.83 500.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "OMRON Electronics"
+			(at 163.83 600.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "XG8T-0231"
+			(at 163.83 700.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "653-XG8T-0231"
+			(at 163.83 800.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/XG8T-0231?qs=zPELyVczQCNnh0JxvEIqwg%3D%3D"
+			(at 163.83 900.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "XG8T-0231"
+			(at 163.83 1000.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/xg8t-0231/omron.html?utm_currency=USD&region=nac"
+			(at 163.83 1100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 147.32 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "970ed5fa-743a-478e-b812-f54cd1172c3e")
+		)
+		(pin "2"
+			(uuid "7163f20f-685e-42d9-b241-7de16191dce1")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -4334,101 +5101,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 203.2 114.3 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "429bf4d6-bcf4-419b-a783-8568207d57bb")
-		(property "Reference" "R10"
-			(at 204.9636 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "120"
-			(at 204.9636 115.5699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture Part no" "RC0805FR-07120RL"
-			(at 203.2 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1b15cb24-3075-4125-bac6-128f87a4c935")
-		)
-		(pin "2"
-			(uuid "858a18eb-1792-407a-9077-f809c677d316")
-		)
-		(instances
-			(project "THROUGH_HOLE_SLAVE"
-				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
-					(reference "R10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "deva_lib:2036-15-BLF")
-		(at 193.04 50.8 0)
+		(at 223.52 50.8 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4439,7 +5113,7 @@
 		(fields_autoplaced yes)
 		(uuid "4c4efa96-b24c-4c64-9f63-7dc07f1eafaa")
 		(property "Reference" "GDT1"
-			(at 193.04 43.18 0)
+			(at 223.52 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4449,7 +5123,7 @@
 			)
 		)
 		(property "Value" "2036-15-BLF"
-			(at 193.04 45.72 0)
+			(at 223.52 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4458,8 +5132,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Bourns_2036:2036-XX-B"
-			(at 192.278 41.148 0)
+		(property "Footprint" "deva_lib:203615B2LF"
+			(at 222.758 41.148 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4470,7 +5144,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/2036.pdf"
-			(at 189.23 43.18 0)
+			(at 219.71 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4481,7 +5155,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 50.8 0)
+			(at 223.52 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/2036-15-BLF/1219704?s=N4IgTCBcDa4AwGYBsBaAjAVhQIQDIDEQBdAXyA"
+			(at 223.52 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4511,7 +5196,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 152.4 29.21 0)
+		(at 179.07 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4522,7 +5207,7 @@
 		(fields_autoplaced yes)
 		(uuid "4ecc9490-e08f-4654-9c8c-04c6b6ab45a9")
 		(property "Reference" "#PWR09"
-			(at 152.4 35.56 0)
+			(at 179.07 35.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4533,7 +5218,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 152.4 34.29 0)
+			(at 179.07 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4543,7 +5228,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 29.21 0)
+			(at 179.07 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4554,7 +5239,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 29.21 0)
+			(at 179.07 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4565,7 +5250,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 29.21 0)
+			(at 179.07 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4582,99 +5267,6 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
 					(reference "#PWR09")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small_US")
-		(at 201.93 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4fca41fd-fbd3-4b37-b54f-cc8177e593e5")
-		(property "Reference" "R9"
-			(at 203.6936 82.5499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "120"
-			(at 203.6936 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacture Part no" "RC0805FR-07120RL"
-			(at 201.93 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "02381381-d8e0-4977-8cfe-8cafe5126337")
-		)
-		(pin "2"
-			(uuid "5f73189e-42f5-4a56-b7a7-93617ea79f2f")
-		)
-		(instances
-			(project "THROUGH_HOLE_SLAVE"
-				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
-					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -4749,6 +5341,17 @@
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
 			(at 71.12 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 71.12 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4853,7 +5456,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 140.97 87.63 90)
+		(at 167.64 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4864,7 +5467,7 @@
 		(fields_autoplaced yes)
 		(uuid "5fca10bf-c531-456c-80ca-d343bfad7246")
 		(property "Reference" "R49"
-			(at 140.97 81.28 90)
+			(at 167.64 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4874,7 +5477,7 @@
 			)
 		)
 		(property "Value" "22 E"
-			(at 140.97 83.82 90)
+			(at 167.64 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4884,7 +5487,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
-			(at 140.97 87.63 0)
+			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4895,7 +5498,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 87.63 0)
+			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4906,7 +5509,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 87.63 0)
+			(at 167.64 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4917,7 +5520,18 @@
 			)
 		)
 		(property "Manufacture Part no" "WR404140A2209G4100"
-			(at 140.97 87.63 90)
+			(at 167.64 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 167.64 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4944,7 +5558,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 87.63 90)
+		(at 180.34 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4955,7 +5569,7 @@
 		(fields_autoplaced yes)
 		(uuid "679ab06a-c6a1-4074-9e1a-e52cb51ea099")
 		(property "Reference" "R7"
-			(at 153.67 81.036 90)
+			(at 180.34 81.036 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4965,7 +5579,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.67 83.576 90)
+			(at 180.34 83.576 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4975,7 +5589,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 87.63 0)
+			(at 180.34 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4986,7 +5600,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 87.63 0)
+			(at 180.34 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4997,7 +5611,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 87.63 0)
+			(at 180.34 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5008,7 +5622,18 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 87.63 90)
+			(at 180.34 87.63 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 180.34 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5035,7 +5660,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 68.58 90)
+		(at 189.23 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5045,7 +5670,7 @@
 		(dnp no)
 		(uuid "6a4f11be-e9ae-4bc9-8028-17aff0daa8bb")
 		(property "Reference" "R6"
-			(at 153.416 63.754 90)
+			(at 188.976 63.754 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5055,7 +5680,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.416 66.04 90)
+			(at 188.976 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5065,7 +5690,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 68.58 0)
+			(at 189.23 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5076,7 +5701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 68.58 0)
+			(at 189.23 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5087,7 +5712,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 68.58 0)
+			(at 189.23 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5098,7 +5723,18 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 68.58 90)
+			(at 189.23 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 189.23 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5125,7 +5761,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 152.4 167.64 0)
+		(at 186.69 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5136,7 +5772,7 @@
 		(fields_autoplaced yes)
 		(uuid "7289cf7d-55a7-4fe9-97d5-aed5717cedf3")
 		(property "Reference" "#PWR010"
-			(at 152.4 173.99 0)
+			(at 186.69 168.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5147,7 +5783,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 168.9099 0)
+			(at 189.23 163.8299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5158,7 +5794,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 152.4 167.64 0)
+			(at 186.69 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5169,7 +5805,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 152.4 167.64 0)
+			(at 186.69 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5180,7 +5816,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 152.4 167.64 0)
+			(at 186.69 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5203,222 +5839,8 @@
 		)
 	)
 	(symbol
-		(lib_id "XG8T-0231:XG8T-0231")
-		(at 213.36 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7dbb8238-06d2-4106-a8eb-c16c800be082")
-		(property "Reference" "J4"
-			(at 229.87 72.3899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "XG8T-0231"
-			(at 229.87 74.9299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:XG8T-0231"
-			(at 213.36 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 213.36 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" "J"
-			(at 229.87 77.4699 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacture Part no" "XG8T-0231"
-			(at 229.87 80.0099 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint_1" "HDRV2W70P254_1X2_500X250X680P"
-			(at 229.87 169.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet_1" "https://componentsearchengine.com/Datasheets/1/XG8T-0231.pdf"
-			(at 229.87 269.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Height" "6.8"
-			(at 229.87 469.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "OMRON Electronics"
-			(at 229.87 569.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "XG8T-0231"
-			(at 229.87 669.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "653-XG8T-0231"
-			(at 229.87 769.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/XG8T-0231?qs=zPELyVczQCNnh0JxvEIqwg%3D%3D"
-			(at 229.87 869.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "XG8T-0231"
-			(at 229.87 969.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/xg8t-0231/omron.html?utm_currency=USD&region=nac"
-			(at 229.87 1069.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "7c991e36-d947-4cd4-b8b5-a8b2fff53394")
-		)
-		(pin "2"
-			(uuid "9c767b32-db1e-4d98-b9d0-cf7e351f9049")
-		)
-		(instances
-			(project "THROUGH_HOLE_SLAVE"
-				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
-					(reference "J4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "deva_lib:2036-15-BLF")
-		(at 193.04 139.7 180)
+		(at 227.33 138.43 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5429,7 +5851,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f431173-0299-4160-9c7b-cc2f1f049f0d")
 		(property "Reference" "GDT2"
-			(at 193.04 144.78 0)
+			(at 227.33 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5439,7 +5861,7 @@
 			)
 		)
 		(property "Value" "2036-15-BLF"
-			(at 193.04 147.32 0)
+			(at 227.33 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5448,8 +5870,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Bourns_2036:2036-XX-B"
-			(at 193.802 149.352 0)
+		(property "Footprint" "deva_lib:203615B2LF"
+			(at 228.092 148.082 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5460,7 +5882,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/2036.pdf"
-			(at 196.85 147.32 0)
+			(at 231.14 146.05 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5471,7 +5893,18 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 139.7 0)
+			(at 227.33 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/2036-15-BLF/1219704?s=N4IgTCBcDa4AwGYBsBaAjAVhQIQDIDEQBdAXyA"
+			(at 227.33 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5494,6 +5927,110 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
 					(reference "GDT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 135.89 83.82 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ae1efb9-b5a1-4090-8ed9-4b60ae838225")
+		(property "Reference" "R9"
+			(at 137.6536 82.5499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120"
+			(at 137.6536 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture Part no" "RC0805FR-07120RL"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/RC0805FR-07120RL/727575?s=N4IgTCBcDaIEoGEAMAOJBWAYnAtEg7AIxhJwAyIAugL5A"
+			(at 135.89 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6087f744-15ab-4e1d-ac1f-3e5e35a5f274")
+		)
+		(pin "2"
+			(uuid "3150ec92-62bf-4378-ba02-89cfc0069c65")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -5565,6 +6102,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/texas-instruments/THVD1552DGSR/8038000?s=N4IgTCBcDaIC4AsBuATAjAVg2FBzAzgE4gC6AvkA"
+			(at 100.33 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9f274d67-d8ae-47be-8402-d55caf596636")
 		)
@@ -5606,7 +6154,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 146.05 142.24 90)
+		(at 180.34 140.97 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5616,7 +6164,7 @@
 		(dnp no)
 		(uuid "900f5cad-b441-4c3a-b481-e39882d044af")
 		(property "Reference" "CR14"
-			(at 134.62 140.208 90)
+			(at 168.91 138.938 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5626,8 +6174,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 134.62 143.002 90)
+		(property "Value" "SA15CA"
+			(at 168.91 141.732 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5637,8 +6185,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 146.05 142.24 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 180.34 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5649,8 +6197,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 146.05 142.24 0)
+		(property "Datasheet" "SA15CA"
+			(at 180.34 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5662,7 +6210,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 142.24 0)
+			(at 180.34 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5672,8 +6220,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 146.05 142.24 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 180.34 140.97 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 180.34 140.97 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5700,7 +6259,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 193.04 127 180)
+		(at 227.33 125.73 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5711,7 +6270,7 @@
 		(fields_autoplaced yes)
 		(uuid "91c69d48-8fc5-47a4-bb6d-0253fd65d1f3")
 		(property "Reference" "#PWR053"
-			(at 193.04 120.65 0)
+			(at 227.33 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5722,7 +6281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 193.04 121.92 0)
+			(at 227.33 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5732,7 +6291,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 193.04 127 0)
+			(at 227.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5743,7 +6302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 193.04 127 0)
+			(at 227.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +6313,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 193.04 127 0)
+			(at 227.33 125.73 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5854,6 +6413,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 59.69 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "46dd19f8-3d57-4220-9c18-027082f93d70")
 		)
@@ -5871,7 +6441,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 140.97 119.38 90)
+		(at 175.26 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5882,7 +6452,7 @@
 		(fields_autoplaced yes)
 		(uuid "93369b93-31c8-4fc4-9269-b447ff5685ef")
 		(property "Reference" "R52"
-			(at 140.97 113.03 90)
+			(at 175.26 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5892,7 +6462,7 @@
 			)
 		)
 		(property "Value" "22 E"
-			(at 140.97 115.57 90)
+			(at 175.26 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5902,7 +6472,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
-			(at 140.97 119.38 0)
+			(at 175.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5913,7 +6483,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 119.38 0)
+			(at 175.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5924,7 +6494,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 140.97 119.38 0)
+			(at 175.26 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5935,7 +6505,18 @@
 			)
 		)
 		(property "Manufacture Part no" "WR404140A2209G4100"
-			(at 140.97 119.38 90)
+			(at 175.26 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-beyschlag-draloric-bc-components/WR404140A2209G4100/21708512?s=N4IgTCBcDaIOoCUAsAGJBGVBBMYUE4BxDFFEAXQF8g"
+			(at 175.26 118.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6038,6 +6619,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 59.69 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5419cbe9-014c-4c67-903a-c0384ce23456")
 		)
@@ -6055,7 +6647,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 146.05 43.18 90)
+		(at 172.72 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6065,7 +6657,7 @@
 		(dnp no)
 		(uuid "9d582535-cade-4caa-bd70-c2cc7433b8a4")
 		(property "Reference" "CR11"
-			(at 135.89 37.084 90)
+			(at 162.56 37.084 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6075,8 +6667,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 134.112 39.624 90)
+		(property "Value" "SA15CA"
+			(at 160.782 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6086,8 +6678,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 146.05 43.18 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6098,8 +6690,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 146.05 43.18 0)
+		(property "Datasheet" "SA15CA"
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6111,7 +6703,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 43.18 0)
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6121,8 +6713,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 146.05 43.18 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 172.72 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 172.72 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6149,7 +6752,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 158.75 46.99 270)
+		(at 185.42 46.99 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6159,7 +6762,7 @@
 		(dnp no)
 		(uuid "9e2ba93e-06c5-407f-b122-321818a9fecf")
 		(property "Reference" "CR7"
-			(at 160.528 55.626 90)
+			(at 187.198 55.626 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6169,8 +6772,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 160.02 58.674 90)
+		(property "Value" "SA15CA"
+			(at 186.69 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6180,8 +6783,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 158.75 46.99 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 185.42 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6192,8 +6795,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 158.75 46.99 0)
+		(property "Datasheet" "SA15CA"
+			(at 185.42 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6205,7 +6808,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 46.99 0)
+			(at 185.42 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6215,8 +6818,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 158.75 46.99 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 185.42 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 185.42 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6320,6 +6934,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/phoenix-contact/1935190/568617?s=N4IgTCBcDaIIwE4DMBWRAGEBdAvkA"
+			(at 260.35 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "eaaf212d-9015-4184-9616-49b51b9e0e8e")
 		)
@@ -6346,7 +6971,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 100.33 90)
+		(at 204.47 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6357,7 +6982,7 @@
 		(fields_autoplaced yes)
 		(uuid "b2cee3e9-61cb-47a3-abee-f94cf7176614")
 		(property "Reference" "F3"
-			(at 170.18 93.98 90)
+			(at 204.47 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6367,7 +6992,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 96.52 90)
+			(at 204.47 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6377,7 +7002,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 99.06 0)
+			(at 209.55 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6389,7 +7014,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 100.33 0)
+			(at 204.47 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6400,7 +7025,18 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 100.33 0)
+			(at 204.47 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 204.47 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6430,7 +7066,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 68.58 90)
+		(at 204.47 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6441,7 +7077,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfaef4f2-f124-4a38-977e-c273783e7965")
 		(property "Reference" "F1"
-			(at 170.18 62.23 90)
+			(at 204.47 62.23 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6451,7 +7087,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 64.77 90)
+			(at 204.47 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6461,7 +7097,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 67.31 0)
+			(at 209.55 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6473,7 +7109,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 68.58 0)
+			(at 204.47 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6484,7 +7120,18 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 68.58 0)
+			(at 204.47 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 204.47 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6592,7 +7239,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 146.05 46.99 270)
+		(at 172.72 46.99 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6602,7 +7249,7 @@
 		(dnp no)
 		(uuid "c8764faf-95b0-4271-ae2d-68a347e29d77")
 		(property "Reference" "CR12"
-			(at 136.652 55.626 90)
+			(at 163.322 55.626 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6612,8 +7259,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 135.89 58.674 90)
+		(property "Value" "SA15CA"
+			(at 162.56 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6623,8 +7270,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 146.05 46.99 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 172.72 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6635,8 +7282,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 146.05 46.99 0)
+		(property "Datasheet" "SA15CA"
+			(at 172.72 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6648,7 +7295,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 146.05 46.99 0)
+			(at 172.72 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6658,8 +7305,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 146.05 46.99 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 172.72 46.99 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 172.72 46.99 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6686,7 +7344,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 100.33 90)
+		(at 187.96 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6697,7 +7355,7 @@
 		(fields_autoplaced yes)
 		(uuid "cb6203a7-e2b6-4a00-849b-3af3f113935c")
 		(property "Reference" "R8"
-			(at 153.67 93.736 90)
+			(at 187.96 92.466 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6707,7 +7365,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.67 96.276 90)
+			(at 187.96 95.006 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6717,7 +7375,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 100.33 0)
+			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6728,7 +7386,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 100.33 0)
+			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6739,7 +7397,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 100.33 0)
+			(at 187.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6750,7 +7408,18 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 100.33 90)
+			(at 187.96 99.06 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 187.96 99.06 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6776,8 +7445,112 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small_US")
+		(at 135.89 114.3 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d129c591-3fe1-45d2-9d7e-822114b75abe")
+		(property "Reference" "R10"
+			(at 137.6536 113.0299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "120"
+			(at 137.6536 115.5699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 135.89 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 135.89 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 135.89 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacture Part no" "RC0805FR-07120RL"
+			(at 135.89 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/RC0805FR-07120RL/727575?s=N4IgTCBcDaIEoGEAMAOJBWAYnAtEg7AIxhJwAyIAugL5A"
+			(at 135.89 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc32d7d7-659a-40e2-be9a-83ad7c2e6d11")
+		)
+		(pin "2"
+			(uuid "143213e1-af06-4719-b429-91bd63f8c43d")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "R10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 158.75 43.18 90)
+		(at 185.42 43.18 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6788,7 +7561,7 @@
 		(fields_autoplaced yes)
 		(uuid "d3fb2e81-a28e-4d09-9c85-2f7f7256bcf8")
 		(property "Reference" "CR10"
-			(at 162.56 36.8299 90)
+			(at 189.23 36.8299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6798,8 +7571,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 162.56 39.3699 90)
+		(property "Value" "SA15CA"
+			(at 189.23 39.3699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6809,8 +7582,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 158.75 43.18 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 185.42 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6821,8 +7594,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 158.75 43.18 0)
+		(property "Datasheet" "SA15CA"
+			(at 185.42 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6834,7 +7607,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 43.18 0)
+			(at 185.42 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6844,8 +7617,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 158.75 43.18 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 185.42 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SAC12/1835295?https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 185.42 43.18 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6872,7 +7656,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 87.63 90)
+		(at 200.66 87.63 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6883,7 +7667,7 @@
 		(fields_autoplaced yes)
 		(uuid "e516e92a-5902-4105-b03e-9d7e3c865a27")
 		(property "Reference" "F2"
-			(at 170.18 81.28 90)
+			(at 200.66 81.28 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6893,7 +7677,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 83.82 90)
+			(at 200.66 83.82 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6903,7 +7687,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 86.36 0)
+			(at 205.74 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6915,7 +7699,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 87.63 0)
+			(at 200.66 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6926,7 +7710,18 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 87.63 0)
+			(at 200.66 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 200.66 87.63 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6956,7 +7751,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small_US")
-		(at 153.67 119.38 90)
+		(at 198.12 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6967,7 +7762,7 @@
 		(fields_autoplaced yes)
 		(uuid "e545ae94-f13f-40a1-80e1-f0ae09e2bce0")
 		(property "Reference" "R5"
-			(at 153.67 112.786 90)
+			(at 198.12 111.516 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6977,7 +7772,7 @@
 			)
 		)
 		(property "Value" "10"
-			(at 153.67 115.326 90)
+			(at 198.12 114.056 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6987,7 +7782,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 153.67 119.38 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6998,7 +7793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 119.38 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7009,7 +7804,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 119.38 0)
+			(at 198.12 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7020,7 +7815,18 @@
 			)
 		)
 		(property "Manufacture Part no" "CRGP0805F100R"
-			(at 153.67 119.38 90)
+			(at 198.12 118.11 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/te-connectivity-passive-product/CRGP0805F100R/8577067?s=N4IgTCBcDaIMICUDiAFADADjQVgGIEY00EQBdAXyA"
+			(at 198.12 118.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7047,7 +7853,7 @@
 	)
 	(symbol
 		(lib_id "1.5KE11A-B:1.5KE11A-B")
-		(at 158.75 146.05 270)
+		(at 193.04 144.78 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7057,7 +7863,7 @@
 		(dnp no)
 		(uuid "e8ad04cf-63c9-4611-91a0-d168942bc5f3")
 		(property "Reference" "CR13"
-			(at 160.782 154.432 90)
+			(at 195.072 153.162 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7067,8 +7873,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SAC12"
-			(at 161.036 157.48 90)
+		(property "Value" "SA15CA"
+			(at 195.326 156.21 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7078,8 +7884,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
-			(at 158.75 146.05 0)
+		(property "Footprint" "deva_lib:DIOAD1300W80L670D310"
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7090,8 +7896,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "SAC12"
-			(at 158.75 146.05 0)
+		(property "Datasheet" "SA15CA"
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7103,7 +7909,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 158.75 146.05 0)
+			(at 193.04 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7113,8 +7919,19 @@
 				)
 			)
 		)
-		(property "Manufacturer Part no" " SAC12"
-			(at 158.75 146.05 90)
+		(property "Manufacturer Part no" "SA15CA"
+			(at 193.04 144.78 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/littelfuse-inc/SA15CA/407646?s=N4IgTCBcDaIMoEECMBWAwgkBdAvkA"
+			(at 193.04 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7134,6 +7951,84 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
 					(reference "CR13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 62.23 45.72 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e9612704-6fea-4057-a01c-b50dfbba8ee5")
+		(property "Reference" "#FLG02"
+			(at 62.23 43.815 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 62.23 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 62.23 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbf1e4a0-edf8-4f2f-9d50-de90e400186b")
+		)
+		(instances
+			(project "THROUGH_HOLE_SLAVE"
+				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -7296,6 +8191,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/phoenix-contact/1935190/568617?s=N4IgTCBcDaIIwE4DMBWRAGEBdAvkA"
+			(at 259.08 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0f56d19b-6421-443a-8e5a-f76a8338c96f")
 		)
@@ -7322,7 +8228,7 @@
 	)
 	(symbol
 		(lib_id "Power_Protection:TBU-CA065-200-WH")
-		(at 170.18 119.38 90)
+		(at 209.55 118.11 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7333,7 +8239,7 @@
 		(fields_autoplaced yes)
 		(uuid "f43b52b7-0cd0-4482-be7c-f76e443a9229")
 		(property "Reference" "F4"
-			(at 170.18 113.03 90)
+			(at 209.55 111.76 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7343,7 +8249,7 @@
 			)
 		)
 		(property "Value" "TBU-CA065-200-WH"
-			(at 170.18 115.57 90)
+			(at 209.55 114.3 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7353,7 +8259,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_Bourns_TBU-CA"
-			(at 175.26 118.11 0)
+			(at 214.63 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7365,7 +8271,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 119.38 0)
+			(at 209.55 118.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7376,7 +8282,18 @@
 			)
 		)
 		(property "Description" "low capacitance single bidirectional high-speed protection, 650V 200mA 8.6ohm, https://www.bourns.com/data/global/pdfs/TBU-CA.pdf"
-			(at 170.18 119.38 0)
+			(at 209.55 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/bourns-inc/TBU-CA065-200-WH/2407259?s=N4IgTCBcDaICoCECqBaAwgQQAwDYCsKYWWKA6gBIgC6AvkA"
+			(at 209.55 118.11 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7482,6 +8399,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
+			(at 90.17 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "171fd75c-9ffe-4fb6-b214-c48abc5249f3")
 		)
@@ -7575,6 +8503,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 78.74 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1930b352-8f46-4eb2-9b8a-61394517a070")
 		)
@@ -7585,220 +8524,6 @@
 			(project "THROUGH_HOLE_SLAVE"
 				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
 					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "XG8T-0231:XG8T-0231")
-		(at 208.28 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fcc99dc2-af89-4ac7-b8cb-bb9bead35d6c")
-		(property "Reference" "J5"
-			(at 224.79 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "XG8T-0231"
-			(at 224.79 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "DOWNLOADED_FOOTPRINT:XG8T-0231"
-			(at 208.28 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 208.28 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Reference_1" "J"
-			(at 224.79 109.2199 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Manufacture Part no" "XG8T-0231"
-			(at 224.79 111.7599 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint_1" "HDRV2W70P254_1X2_500X250X680P"
-			(at 224.79 201.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet_1" "https://componentsearchengine.com/Datasheets/1/XG8T-0231.pdf"
-			(at 224.79 301.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Height" "6.8"
-			(at 224.79 501.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "OMRON Electronics"
-			(at 224.79 601.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "XG8T-0231"
-			(at 224.79 701.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "653-XG8T-0231"
-			(at 224.79 801.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Omron-Electronics/XG8T-0231?qs=zPELyVczQCNnh0JxvEIqwg%3D%3D"
-			(at 224.79 901.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "XG8T-0231"
-			(at 224.79 1001.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/xg8t-0231/omron.html?utm_currency=USD&region=nac"
-			(at 224.79 1101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "d3d8f364-3333-43d6-8520-e1d732cc78ef")
-		)
-		(pin "2"
-			(uuid "59ef57cc-5022-4473-8057-64e858a85261")
-		)
-		(instances
-			(project "THROUGH_HOLE_SLAVE"
-				(path "/3cabee44-f35a-4ea9-a55c-577032c145c9/a613e831-9a00-482b-9d13-62402d80865c"
-					(reference "J5")
 					(unit 1)
 				)
 			)

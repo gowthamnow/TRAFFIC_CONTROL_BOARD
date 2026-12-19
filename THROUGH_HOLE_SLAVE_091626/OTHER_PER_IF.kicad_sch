@@ -4553,6 +4553,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 175.26 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be37b863-9ccb-4981-904c-0749f9eb1bf2")
 		)
@@ -4712,6 +4723,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "TSW-107-14-T-D"
+			(at 104.14 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/samtec-inc/TSW-107-14-T-D/1102767?s=N4IgTCBcDaICoGUDqBaAjABgOzoCwrhQBEQBdAXyA"
 			(at 104.14 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -5006,6 +5028,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 69.85 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d6796b30-d434-49c1-8a8f-7d0f2aa6e786")
 		)
@@ -5177,6 +5210,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/panasonic-industry/ERJ-6RBD1003V/7668834?s=N4IgTCBcDaIKICUBSBaAbAgQgEQIwAZ8BmANRAF0BfIA"
+			(at 48.26 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2abe096d-281f-4d38-b88b-2bf9f2423c97")
 		)
@@ -5251,6 +5295,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 179.07 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825?s=N4IgTCBcDaIGwEYDMAGFSGbAkBdAvkA"
 			(at 179.07 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5356,6 +5411,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 78.74 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3b716eaa-431d-4357-8f06-8d76229a5bc5")
 		)
@@ -5449,6 +5515,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 130.81 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2d0cd795-ed23-481d-889d-77e53e12eacc")
 		)
@@ -5521,6 +5598,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 177.8 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/e-switch/TL1105BF250Q/16757?s=N4IgTCBcDaICoBkCMSAMBWAQgMTO1AiiALoC%2BQA"
 			(at 177.8 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5620,6 +5708,17 @@
 			)
 		)
 		(property "Manufacture Part no" "CRCW08051K00FKEA"
+			(at 175.26 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
 			(at 175.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5919,6 +6018,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "s=N4IgTCBcDaIBoHEAcAVAtABjAZgIwgF0BfIA"
+			(at 245.11 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f86287b9-6e99-40d0-a575-da53fd360873")
 		)
@@ -6090,6 +6200,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 121.92 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5678f6da-c046-413e-9fc2-19ae36dd0108")
 		)
@@ -6251,6 +6372,17 @@
 			)
 		)
 		(property "Manufacture Part no" "GRM21BR61H106KE43L"
+			(at 271.78 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
 			(at 271.78 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -6509,6 +6641,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://in.element14.com/murata/grm21br61h106ke43l/cap-10uf-50v-mlcc-0805/dp/3790440"
+			(at 81.28 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e51a0158-db7a-4128-9769-93a4d7b61016")
 		)
@@ -6591,6 +6734,17 @@
 			)
 		)
 		(property "Manufacturer Part no" "CL21B104KBCNNWC"
+			(at 121.92 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNWC/3888103?s=N4IgTCBcDaIMIBkwEYBCyAMAWA0quAcgQOpwgC6AvkA"
 			(at 121.92 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6753,6 +6907,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 68.58 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/61300311121/4846825?s=N4IgTCBcDaIGwEYDMAGFSGbAkBdAvkA"
 			(at 68.58 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -7053,6 +7218,17 @@
 				(justify left top)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/sullins-connector-solutions/SFH11-PBPC-D05-RA-BK/1990095?s=N4IgTCBcDaIMoDEASBGFBaACgIUwYXQBEAGAVnQCUBBdbAaRAF0BfIA"
+			(at 227.33 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b8b99000-967b-43ad-82e2-fc685309a2d5")
 		)
@@ -7159,6 +7335,17 @@
 		)
 		(property "Manufacture Part no" "ERJ-6RBD2201V"
 			(at 55.88 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/panasonic-industry/ERJ-6RBD2201V/7668933?s=N4IgTCBcDaIKICUBSBaAbAgQgETGADAIwBqIAugL5A"
+			(at 55.88 57.15 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7329,6 +7516,17 @@
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
 			(at 39.37 142.24 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
+			(at 39.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7741,6 +7939,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/yageo/CC0805KRX7R8BB104/302875?s=N4IgTCBcDaIMJwAwA5EFYDSAlAGgdi2QCEiBGRAFhAF0BfIA"
+			(at 260.35 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "663480d9-8217-4782-a0c4-95c864be51fa")
 		)
@@ -7822,6 +8031,17 @@
 			)
 		)
 		(property "Manufacture Part no" "RMCF0805FT10K0"
+			(at 142.24 90.17 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0805FT10K0/1760676?s=N4IgTCBcDaIEoFkDCAxADADjQVhQFQEY0BpNEAXQF8g"
 			(at 142.24 90.17 90)
 			(hide yes)
 			(show_name no)
@@ -7925,6 +8145,17 @@
 				)
 			)
 		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/vishay-dale/CRCW08051K00FKEA/1175637?s=N4IgTCBcDaIMICU4HUAMAOVBWAjAaVVQDE8BRAQRAF0BfIA"
+			(at 86.36 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d4f28ffd-d3e9-42ef-92d1-fd309a4ac819")
 		)
@@ -7996,6 +8227,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 53.34 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Purchase link" "https://www.digikey.in/en/products/detail/texas-instruments/SN74LVC1G126DCKR/385723?s=N4IgTCBcDaIMoDkDsAWAMgNQMIEYDiOYAbACJYDSASiALoC%2BQA"
 			(at 53.34 132.08 0)
 			(hide yes)
 			(show_name no)
