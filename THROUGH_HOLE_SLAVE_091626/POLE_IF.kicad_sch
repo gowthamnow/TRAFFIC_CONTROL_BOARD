@@ -4844,7 +4844,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47k"
 			(at 87.63 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5126,7 +5126,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47k"
 			(at 85.09 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5228,7 +5228,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47k"
 			(at 176.53 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,7 +6680,7 @@
 				)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "47k"
 			(at 181.61 135.89 90)
 			(show_name no)
 			(do_not_autoplace no)
