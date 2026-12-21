@@ -1,25 +1,37 @@
 # KiCad lock files
 ~*.lck
+*.lck
 
-# KiCad autosave files
+# KiCad autosave and backup files
 _autosave-*
-
-# KiCad backup directories
 *-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-cache.lib
 
 # KiCad footprint cache
 fp-info-cache
 
-# Backup files
-*.bak
-
-# VS Code local history
-.history/
-
-# Netlist files (can be regenerated)
+# KiCad autorouter / netlist / export files
 *.net
-
-# Generated exports (regenerate from source)
+*.xml
+*.dsn
+*.ses
 *.gbr
 *.drl
 *.pos
+*.rpt
+*.drc
+
+# Office / Excel temp lock files
+~$*
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# VS Code / editor local history
+.history/
