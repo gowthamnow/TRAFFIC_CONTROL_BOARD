@@ -1,0 +1,1053 @@
+(ftf
+  (header
+    (version 2.0)
+    (unit DBUNIT)
+  )
+  (TechnologyContainer
+    (technology SamacSys_Footprint
+      (footprintLayer
+        (layer Top (type CONDUCTIVE))
+        (layer Inner (type CONDUCTIVE))
+        (layer Bottom (type CONDUCTIVE))
+        (layer Silk-Top (type SYMBOLMARK))
+        (layer Silk-Bottom (type SYMBOLMARK))
+        (layer Resist-Top (type SOLDERRESIST))
+        (layer Resist-Bottom (type SOLDERRESIST))
+        (layer MetalMask-Top (type METALMASK))
+        (layer MetalMask-Bottom (type METALMASK))
+        (layer CompArea-Top (type COMPAREA))
+        (layer CompArea-Bottom (type COMPAREA))
+        (layer Top_Assembly (type SYMBOLMARK))
+        (layer Bottom_Assembly (type SYMBOLMARK))
+        (layer Hole (type HOLE))
+      )
+    )
+  )
+  (footprintContainer
+    (commonParameters
+      (dimensionParameters
+        (arrowLength 100000)
+        (arrowAngle 15.000000)
+        (dotDiameter 100000)
+        (textFrameOffset 100000)
+        (arrowOffset 100000)
+        (dimAssistOffset 100000)
+        (dimLineWidth 10000)
+        (drawTextFrame NO)
+        (textFrameRange ALL)
+        (textClip YES)
+        (standard JIS)
+      )
+    )
+    (padstackGroups
+      (padstackGroup default)
+    )
+    (pads
+      (pad r147.5_45
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (photo FLASH)
+        (panelUse NO)
+        (propertyI padShape 5)
+        (propertyI angle 0)
+        (propertyI width 45000)
+        (propertyI height 147500)
+        (propertyI originXOffset 0)
+        (propertyI originYOffset 0)
+      )
+    ); End of pads
+    (padstacks
+      (padstack r147.5_45
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (ctime 2017-06-16-12:00:00)
+        (utime 2017-06-16-12:00:00)
+        (type NONPLATED)
+        (throughMode NONTHROUGH)
+        (panelUse NO)
+        (padSet (footLayer Top)
+          (connect (pad r147.5_45))
+          (noconnect (pad r147.5_45))
+        )
+        (padSet (footLayer MetalMask-Top)
+          (connect (pad r147.5_45))
+        )
+        (padSet (footLayer Resist-Top)
+          (connect (pad r147.5_45))
+        )
+      )
+    ); End of padstacks
+    (footprints
+      (footprint "QFP65P1400X1400X160-64N"
+        (polarity YES)
+        (cuser "SamacSys")
+        (uuser "SamacSys")
+        (utime 2023-10-24-19:30:28)
+        (panelUse NO)
+        (heelprint
+          (layout
+            (layer (footLayer CompArea-Top)
+              (area
+                (geometry
+                  (surface
+                    (outlineWidth 0)
+                    (fillWidth 0)
+                    (fillAngle 0.000000)
+                    (vertex
+                    (pt 772500 772500)
+                    (pt 772500 -772500)
+                    (pt -772500 -772500)
+                    (pt -772500 772500)
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -600000 600000
+                        (width 10000)
+                      )
+                      (pt 600000 600000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 600000 600000
+                        (width 10000)
+                      )
+                      (pt 600000 -600000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 600000 -600000
+                        (width 10000)
+                      )
+                      (pt -600000 -600000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -600000 -600000
+                        (width 10000)
+                      )
+                      (pt -600000 600000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Top_Assembly)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -600000 535000
+                        (width 10000)
+                      )
+                      (pt -535000 600000
+                        (width 10000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -565000 565000
+                        (width 20000)
+                      )
+                      (pt 565000 565000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 565000 565000
+                        (width 20000)
+                      )
+                      (pt 565000 -565000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt 565000 -565000
+                        (width 20000)
+                      )
+                      (pt -565000 -565000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (pt -565000 -565000
+                        (width 20000)
+                      )
+                      (pt -565000 565000
+                        (width 20000)
+                      )
+                    )
+                  )
+                )
+              )
+            )
+            (layer (footLayer Silk-Top)
+              (line
+                (geometry
+                  (line
+                    (vertex
+                      (arc CW
+                        (r 16250)
+                        (begin
+                          (pt -714950 601250
+                            (width 32500)
+                          )
+                        )
+                        (center 0 0)
+                        (end
+                          (pt -714950 601250
+                            (width 32500)
+                          )
+                        )
+                      )
+                    )
+                  )
+                )
+              )
+            )
+           ); End of layout
+         ); End of heelprint
+         (toeprint
+          (pin 1
+            (pt -673800 487500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 487500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 2
+            (pt -673800 422500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 422500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 3
+            (pt -673800 357500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 357500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 4
+            (pt -673800 292500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 292500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 5
+            (pt -673800 227500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 227500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 6
+            (pt -673800 162500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 162500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 7
+            (pt -673800 97500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 97500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 8
+            (pt -673800 32500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 32500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 9
+            (pt -673800 -32500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -32500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 10
+            (pt -673800 -97500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -97500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 11
+            (pt -673800 -162500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -162500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 12
+            (pt -673800 -227500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -227500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 13
+            (pt -673800 -292500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -292500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 14
+            (pt -673800 -357500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -357500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 15
+            (pt -673800 -422500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -422500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 16
+            (pt -673800 -487500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -673800 -487500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 17
+            (pt -487500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -487500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 18
+            (pt -422500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -422500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 19
+            (pt -357500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -357500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 20
+            (pt -292500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -292500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 21
+            (pt -227500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -227500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 22
+            (pt -162500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -162500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 23
+            (pt -97500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -97500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 24
+            (pt -32500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -32500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 25
+            (pt 32500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 32500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 26
+            (pt 97500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 97500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 27
+            (pt 162500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 162500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 28
+            (pt 227500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 227500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 29
+            (pt 292500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 292500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 30
+            (pt 357500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 357500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 31
+            (pt 422500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 422500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 32
+            (pt 487500 -673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 487500 -673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 33
+            (pt 673800 -487500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -487500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 34
+            (pt 673800 -422500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -422500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 35
+            (pt 673800 -357500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -357500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 36
+            (pt 673800 -292500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -292500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 37
+            (pt 673800 -227500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -227500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 38
+            (pt 673800 -162500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -162500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 39
+            (pt 673800 -97500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -97500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 40
+            (pt 673800 -32500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 -32500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 41
+            (pt 673800 32500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 32500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 42
+            (pt 673800 97500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 97500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 43
+            (pt 673800 162500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 162500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 44
+            (pt 673800 227500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 227500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 45
+            (pt 673800 292500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 292500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 46
+            (pt 673800 357500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 357500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 47
+            (pt 673800 422500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 422500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 48
+            (pt 673800 487500)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 673800 487500)
+                  (angle 90)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 49
+            (pt 487500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 487500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 50
+            (pt 422500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 422500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 51
+            (pt 357500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 357500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 52
+            (pt 292500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 292500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 53
+            (pt 227500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 227500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 54
+            (pt 162500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 162500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 55
+            (pt 97500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 97500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 56
+            (pt 32500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt 32500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 57
+            (pt -32500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -32500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 58
+            (pt -97500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -97500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 59
+            (pt -162500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -162500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 60
+            (pt -227500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -227500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 61
+            (pt -292500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -292500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 62
+            (pt -357500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -357500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 63
+            (pt -422500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -422500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+          (pin 64
+            (pt -487500 673800)
+            (layout
+              (layer (FPADSTACK)
+                (fpadstack
+                  (pt -487500 673800)
+                  (angle 0)
+                  (padstackGroup default (padstack r147.5_45))
+                )
+              )
+            )
+          )
+        ); End of toeprint
+        (propertyS accurateShape R7F100GLF2DFA#HA0.stp)
+      ); End of footprint
+    ); End of footprints
+  );  End of footprintContainer
+); End of ftf
+

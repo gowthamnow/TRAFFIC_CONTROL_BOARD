@@ -1,0 +1,384 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "11111111-2222-4333-8444-555555550000")
+	(paper "A3")
+	(title_block
+		(title "TRAFFIC CONTROL SLAVE - METHOD 2 COMPLETE REVIEW (REV 0V2)")
+		(date "2026-12-28")
+		(rev "0V2-REVIEW")
+		(company "LUMINELLE INFRATECH")
+	)
+	(lib_symbols)
+	(text "METHOD-2 COMPLETE SCHEMATIC REVIEW PACKAGE (8 PAGES) — CLIENT CHANGES APPLIED\n1) MCU upgraded: R7F100GJN3CFA#BA0 (52-QFP) -> R7F100GLK2DFA#BA0 (64-LQFP, RL78/G23)\n2) Lamp drivers expanded: 8 ch (2x ULQ2803A) -> 20 ch (3x ULQ2803A, 4 spare NC)\n3) 2x 16-bit I2C IO Expanders added on DEDICATED I2C bus (EXP_SCL / EXP_SDA, separate from MIKROBUS I2C)\n   - U10 (0x20): 16x Lamp Readbacks (POLE1..POLE4)   |   U11 (0x21): 4x Readbacks (POLE5) + 4x POLE-SW + 2x Mode-SW\n   - Placeholder MPN: TCA9555PWR (TSSOP-24) — pending client confirmation of exact part number\n4) Unchanged sheets included for full review: Power, RS485_IF, OTHER_PER_IF, and MIKROBUS (WI-SUN)."
+		(exclude_from_sim no)
+		(at 24 38 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "11111111-2222-4333-8444-555555552001")
+	)
+	(sheet
+		(at 26 70)
+		(size 78 46)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 245 225 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552005")
+		(property "Sheetname" "Power"
+			(at 26 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../THROUGH_HOLE_SLAVE_091626/Power.kicad_sch"
+			(at 26 118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 120 70)
+		(size 78 46)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 224 247 250 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552006")
+		(property "Sheetname" "RS485_IF"
+			(at 120 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../THROUGH_HOLE_SLAVE_091626/RS485_IF.kicad_sch"
+			(at 120 118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 214 70)
+		(size 78 46)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 237 233 254 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552007")
+		(property "Sheetname" "OTHER_PER_IF"
+			(at 214 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../THROUGH_HOLE_SLAVE_091626/OTHER_PER_IF.kicad_sch"
+			(at 214 118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 308 70)
+		(size 78 46)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 228 230 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552008")
+		(property "Sheetname" "MIKROBUS (WI-SUN)"
+			(at 308 68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "../THROUGH_HOLE_SLAVE_091626/WI-SUN.kicad_sch"
+			(at 308 118 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.2 1.2)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 26 138)
+		(size 108 52)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 230 242 255 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552010")
+		(property "Sheetname" "MCU_METHOD2 [NEW 64-LQFP]"
+			(at 26 136 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_METHOD2.kicad_sch"
+			(at 26 192 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.3 1.3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152 138)
+		(size 108 52)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 248 235 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552011")
+		(property "Sheetname" "POLE_DRIVERS_20CH [NEW 3x ULQ2803A]"
+			(at 152 136 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "POLE_DRIVERS_20CH.kicad_sch"
+			(at 152 192 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.3 1.3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 278 138)
+		(size 108 52)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 244 224 0.6)
+		)
+		(uuid "11111111-2222-4333-8444-555555552012")
+		(property "Sheetname" "IO_EXPANDERS [NEW 2x TCA9555PWR]"
+			(at 278 136 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.8 1.8)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO_EXPANDERS.kicad_sch"
+			(at 278 192 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.3 1.3)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SLAVE_METHOD2"
+				(path "/11111111-2222-4333-8444-555555550000"
+					(page "6")
+				)
+			)
+		)
+	)
+	(rectangle
+		(start 26 208)
+		(end 386 260)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "11111111-2222-4333-8444-555555552020")
+	)
+	(text "OPEN REVIEW ITEMS FOR CLIENT SIGN-OFF BEFORE PCB LAYOUT:\n  [1] Confirm exact 16-bit I2C IO expander MPN (current placeholder: TCA9555PWR, TSSOP-24).\n  [2] Confirm whether EXP1_INTn / EXP2_INTn interrupt lines should connect to MCU or poll over I2C.\n  [3] Confirm RS-485 DE/RE control (keep THVD1552DGSR +1 TX_ENABLE pin, or auto-direction transceiver).\n  [4] Confirm 20-lamp field terminal block grouping (e.g., 5 poles x 4 lamps) & max current per lamp for +24V/+5V budget.\n  [5] Confirm which 3 of PWM/INT/RST/AN are used on MIKROBUS1 (and confirm keeping RS232_DEBUG / VISON)."
+		(exclude_from_sim no)
+		(at 36 234 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+			)
+			(justify left)
+		)
+		(uuid "11111111-2222-4333-8444-555555552021")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

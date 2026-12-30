@@ -13,7 +13,7 @@
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 198.12 95.25) (xy 220.98 95.25)
+			(xy 193.04 80.01) (xy 215.9 80.01)
 		)
 		(stroke
 			(width 0)
@@ -23,7 +23,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 102.87) (xy 220.98 102.87)
+			(xy 193.04 87.63) (xy 215.9 87.63)
 		)
 		(stroke
 			(width 0)
@@ -33,7 +33,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 147.32) (xy 219.71 147.32)
+			(xy 193.04 132.08) (xy 214.63 132.08)
 		)
 		(stroke
 			(width 0)
@@ -43,7 +43,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 101.6) (xy 109.22 101.6)
+			(xy 74.93 86.36) (xy 104.14 86.36)
 		)
 		(stroke
 			(width 0)
@@ -53,7 +53,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 97.79) (xy 109.22 97.79)
+			(xy 74.93 82.55) (xy 104.14 82.55)
 		)
 		(stroke
 			(width 0)
@@ -63,7 +63,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 123.19) (xy 219.71 123.19)
+			(xy 171.45 107.95) (xy 214.63 107.95)
 		)
 		(stroke
 			(width 0)
@@ -73,7 +73,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 119.38) (xy 219.71 119.38)
+			(xy 171.45 104.14) (xy 214.63 104.14)
 		)
 		(stroke
 			(width 0)
@@ -83,7 +83,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 125.73) (xy 109.22 125.73)
+			(xy 74.93 110.49) (xy 104.14 110.49)
 		)
 		(stroke
 			(width 0)
@@ -93,7 +93,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 130.81) (xy 219.71 130.81)
+			(xy 171.45 115.57) (xy 214.63 115.57)
 		)
 		(stroke
 			(width 0)
@@ -103,7 +103,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 76.2) (xy 220.98 76.2)
+			(xy 171.45 60.96) (xy 215.9 60.96)
 		)
 		(stroke
 			(width 0)
@@ -113,7 +113,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 105.41) (xy 109.22 105.41)
+			(xy 74.93 90.17) (xy 104.14 90.17)
 		)
 		(stroke
 			(width 0)
@@ -123,7 +123,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 137.16) (xy 109.22 137.16)
+			(xy 74.93 121.92) (xy 104.14 121.92)
 		)
 		(stroke
 			(width 0)
@@ -133,7 +133,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 134.62) (xy 109.22 134.62)
+			(xy 74.93 119.38) (xy 104.14 119.38)
 		)
 		(stroke
 			(width 0)
@@ -143,7 +143,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 123.19) (xy 109.22 123.19)
+			(xy 74.93 107.95) (xy 104.14 107.95)
 		)
 		(stroke
 			(width 0)
@@ -153,7 +153,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 149.86) (xy 109.22 149.86)
+			(xy 74.93 134.62) (xy 104.14 134.62)
 		)
 		(stroke
 			(width 0)
@@ -163,7 +163,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 132.08) (xy 109.22 132.08)
+			(xy 74.93 116.84) (xy 104.14 116.84)
 		)
 		(stroke
 			(width 0)
@@ -173,7 +173,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 127) (xy 219.71 127)
+			(xy 171.45 111.76) (xy 214.63 111.76)
 		)
 		(stroke
 			(width 0)
@@ -183,7 +183,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 80.01) (xy 220.98 80.01)
+			(xy 171.45 64.77) (xy 215.9 64.77)
 		)
 		(stroke
 			(width 0)
@@ -193,7 +193,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 83.82) (xy 220.98 83.82)
+			(xy 171.45 68.58) (xy 215.9 68.58)
 		)
 		(stroke
 			(width 0)
@@ -203,7 +203,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 152.4) (xy 109.22 152.4)
+			(xy 74.93 137.16) (xy 104.14 137.16)
 		)
 		(stroke
 			(width 0)
@@ -213,7 +213,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 151.13) (xy 219.71 151.13)
+			(xy 193.04 135.89) (xy 214.63 135.89)
 		)
 		(stroke
 			(width 0)
@@ -223,7 +223,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 139.7) (xy 109.22 139.7)
+			(xy 74.93 124.46) (xy 104.14 124.46)
 		)
 		(stroke
 			(width 0)
@@ -233,7 +233,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 147.32) (xy 109.22 147.32)
+			(xy 74.93 132.08) (xy 104.14 132.08)
 		)
 		(stroke
 			(width 0)
@@ -243,7 +243,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 99.06) (xy 220.98 99.06)
+			(xy 193.04 83.82) (xy 215.9 83.82)
 		)
 		(stroke
 			(width 0)
@@ -253,7 +253,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 144.78) (xy 109.22 144.78)
+			(xy 74.93 129.54) (xy 104.14 129.54)
 		)
 		(stroke
 			(width 0)
@@ -263,7 +263,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 143.51) (xy 219.71 143.51)
+			(xy 193.04 128.27) (xy 214.63 128.27)
 		)
 		(stroke
 			(width 0)
@@ -273,7 +273,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 36.83) (xy 220.98 36.83)
+			(xy 171.45 21.59) (xy 215.9 21.59)
 		)
 		(stroke
 			(width 0)
@@ -283,7 +283,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 139.7) (xy 219.71 139.7)
+			(xy 193.04 124.46) (xy 214.63 124.46)
 		)
 		(stroke
 			(width 0)
@@ -293,7 +293,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 40.64) (xy 220.98 40.64)
+			(xy 171.45 25.4) (xy 215.9 25.4)
 		)
 		(stroke
 			(width 0)
@@ -303,7 +303,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 142.24) (xy 109.22 142.24)
+			(xy 74.93 127) (xy 104.14 127)
 		)
 		(stroke
 			(width 0)
@@ -313,7 +313,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 72.39) (xy 220.98 72.39)
+			(xy 171.45 57.15) (xy 215.9 57.15)
 		)
 		(stroke
 			(width 0)
@@ -323,7 +323,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 91.44) (xy 220.98 91.44)
+			(xy 193.04 76.2) (xy 215.9 76.2)
 		)
 		(stroke
 			(width 0)
@@ -333,7 +333,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 45.72) (xy 220.98 45.72)
+			(xy 171.45 30.48) (xy 215.9 30.48)
 		)
 		(stroke
 			(width 0)
@@ -343,7 +343,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 109.22) (xy 109.22 109.22)
+			(xy 74.93 93.98) (xy 104.14 93.98)
 		)
 		(stroke
 			(width 0)
@@ -353,7 +353,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 129.54) (xy 109.22 129.54)
+			(xy 74.93 114.3) (xy 104.14 114.3)
 		)
 		(stroke
 			(width 0)
@@ -361,8 +361,88 @@
 		)
 		(uuid "ffad42c4-771d-43a7-b4cc-da4a59583e95")
 	)
+	(label "MCU_POLE_RED_RB_2"
+		(at 193.04 76.2 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663021")
+	)
+	(label "MCU_POLE_AMBER_RB_2"
+		(at 193.04 80.01 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663022")
+	)
+	(label "MCU_POLE_GREEN1_RB_2"
+		(at 193.04 83.82 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663023")
+	)
+	(label "MCU_POLE_GREEN2_RB_2"
+		(at 193.04 87.63 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663024")
+	)
+	(label "MCU_POLE_RED_RB_1"
+		(at 193.04 124.46 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663025")
+	)
+	(label "MCU_POLE_AMBER_RB_1"
+		(at 193.04 128.27 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663026")
+	)
+	(label "MCU_POLE_GREEN1_RB_1"
+		(at 193.04 132.08 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663027")
+	)
+	(label "MCU_POLE_GREEN2_RB_1"
+		(at 193.04 135.89 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663028")
+	)
 	(sheet
-		(at 43.18 118.11)
+		(at 38.1 102.87)
 		(size 36.83 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -378,7 +458,7 @@
 		)
 		(uuid "0572a95a-6d97-43b3-b100-753bb833a89f")
 		(property "Sheetname" "MIKROBUS"
-			(at 43.18 117.3984 0)
+			(at 38.1 102.1584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -389,7 +469,7 @@
 			)
 		)
 		(property "Sheetfile" "WI-SUN.kicad_sch"
-			(at 43.18 163.1446 0)
+			(at 38.1 147.9046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -400,7 +480,7 @@
 			)
 		)
 		(pin "RXDx" input
-			(at 80.01 129.54 0)
+			(at 74.93 114.3 0)
 			(uuid "3b35e70a-1939-49ba-922e-9068b1ed920c")
 			(effects
 				(font
@@ -410,7 +490,7 @@
 			)
 		)
 		(pin "SPI_ATTN" input
-			(at 80.01 134.62 0)
+			(at 74.93 119.38 0)
 			(uuid "14476adc-1ed1-498f-a173-96fea1ca2f76")
 			(effects
 				(font
@@ -420,7 +500,7 @@
 			)
 		)
 		(pin "SPI_CLK" input
-			(at 80.01 137.16 0)
+			(at 74.93 121.92 0)
 			(uuid "066208aa-17a4-43e9-abf5-648f4f766921")
 			(effects
 				(font
@@ -430,7 +510,7 @@
 			)
 		)
 		(pin "SPI_MISO" input
-			(at 80.01 139.7 0)
+			(at 74.93 124.46 0)
 			(uuid "2dc69705-4474-43d1-8c6b-18e1e38e14cd")
 			(effects
 				(font
@@ -440,7 +520,7 @@
 			)
 		)
 		(pin "SPI_MOSI" input
-			(at 80.01 142.24 0)
+			(at 74.93 127 0)
 			(uuid "d6bf8b08-88b3-4c2d-93cf-46e126a3c927")
 			(effects
 				(font
@@ -450,7 +530,7 @@
 			)
 		)
 		(pin "SPI_SEL" output
-			(at 80.01 144.78 0)
+			(at 74.93 129.54 0)
 			(uuid "1fbc840f-b2d3-47ad-8466-94a165305ed6")
 			(effects
 				(font
@@ -460,7 +540,7 @@
 			)
 		)
 		(pin "TXDx" input
-			(at 80.01 147.32 0)
+			(at 74.93 132.08 0)
 			(uuid "199f1bbc-cb03-4e99-9bd0-68eff0a796cc")
 			(effects
 				(font
@@ -470,7 +550,7 @@
 			)
 		)
 		(pin "MIKROBUS_AN" input
-			(at 80.01 123.19 0)
+			(at 74.93 107.95 0)
 			(uuid "31869cb0-9259-4029-86db-c0c36b38e489")
 			(effects
 				(font
@@ -480,7 +560,7 @@
 			)
 		)
 		(pin "MIKROBUS_SCL" input
-			(at 80.01 149.86 0)
+			(at 74.93 134.62 0)
 			(uuid "91f36d89-ede4-4eeb-9ef2-21259da52660")
 			(effects
 				(font
@@ -490,7 +570,7 @@
 			)
 		)
 		(pin "MIKROBUS_SDA" input
-			(at 80.01 152.4 0)
+			(at 74.93 137.16 0)
 			(uuid "dc2a8320-c640-4b5f-acb4-9ebe33798a5d")
 			(effects
 				(font
@@ -500,7 +580,7 @@
 			)
 		)
 		(pin "MIKROBUS_PWM" input
-			(at 80.01 132.08 0)
+			(at 74.93 116.84 0)
 			(uuid "660d053d-6746-48b0-be8f-c2f26b0f9d61")
 			(effects
 				(font
@@ -510,7 +590,7 @@
 			)
 		)
 		(pin "MIKROBUS_RST" input
-			(at 80.01 125.73 0)
+			(at 74.93 110.49 0)
 			(uuid "85c1c9de-dd8b-43ac-93f9-336e37239562")
 			(effects
 				(font
@@ -528,7 +608,7 @@
 		)
 	)
 	(sheet
-		(at 220.98 67.31)
+		(at 215.9 52.07)
 		(size 33.02 39.37)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -544,7 +624,7 @@
 		)
 		(uuid "4e9636bc-5208-4572-be41-2ac75de2fde4")
 		(property "Sheetname" "POLE_IF_2"
-			(at 220.98 66.5984 0)
+			(at 215.9 51.3584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -555,7 +635,7 @@
 			)
 		)
 		(property "Sheetfile" "POLE_IF_2.kicad_sch"
-			(at 220.98 107.2646 0)
+			(at 215.9 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -566,7 +646,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_2" input
-			(at 220.98 76.2 180)
+			(at 215.9 60.96 180)
 			(uuid "952ca8d7-9031-49ab-843e-83befd894d5e")
 			(effects
 				(font
@@ -576,7 +656,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_RB_2" output
-			(at 220.98 95.25 180)
+			(at 215.9 80.01 180)
 			(uuid "1a3b8293-2990-4442-ac9c-fefbf9bb70d8")
 			(effects
 				(font
@@ -586,7 +666,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_2" input
-			(at 220.98 80.01 180)
+			(at 215.9 64.77 180)
 			(uuid "87bdbec8-f2c2-45ac-bb10-9196149af816")
 			(effects
 				(font
@@ -596,7 +676,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_RB_2" output
-			(at 220.98 99.06 180)
+			(at 215.9 83.82 180)
 			(uuid "6a27b6bb-fc3e-4c39-bf7c-e4af87ed489c")
 			(effects
 				(font
@@ -606,7 +686,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_2" input
-			(at 220.98 83.82 180)
+			(at 215.9 68.58 180)
 			(uuid "e70c2ff6-aeff-48cb-8cbb-de58894a080e")
 			(effects
 				(font
@@ -616,7 +696,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_RB_2" output
-			(at 220.98 102.87 180)
+			(at 215.9 87.63 180)
 			(uuid "f67ebfe9-4824-4826-ae54-ce7aa0d6f763")
 			(effects
 				(font
@@ -626,7 +706,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_2" input
-			(at 220.98 72.39 180)
+			(at 215.9 57.15 180)
 			(uuid "3afe6bb6-cc35-4684-90d5-d04ec3c2214a")
 			(effects
 				(font
@@ -636,7 +716,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_RB_2" output
-			(at 220.98 91.44 180)
+			(at 215.9 76.2 180)
 			(uuid "d77ce2e7-4ebe-4329-8e03-05cfa6164b9f")
 			(effects
 				(font
@@ -654,7 +734,7 @@
 		)
 	)
 	(sheet
-		(at 109.22 34.29)
+		(at 104.14 19.05)
 		(size 67.31 125.73)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -670,7 +750,7 @@
 		)
 		(uuid "75ba1abc-3d49-40dc-b20a-dccf91df4cc8")
 		(property "Sheetname" "MCU"
-			(at 109.22 33.5784 0)
+			(at 104.14 18.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -681,7 +761,7 @@
 			)
 		)
 		(property "Sheetfile" "MCU_64PIN.kicad_sch"
-			(at 109.22 160.6046 0)
+			(at 104.14 145.3646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -692,7 +772,7 @@
 			)
 		)
 		(pin "RS485_MCU_TX_ENABLE" output
-			(at 176.53 45.72 0)
+			(at 171.45 30.48 0)
 			(uuid "a6d2a282-f1cb-44d3-98dc-64157fe49cb7")
 			(effects
 				(font
@@ -702,7 +782,7 @@
 			)
 		)
 		(pin "RS485_MCU_TX" output
-			(at 176.53 40.64 0)
+			(at 171.45 25.4 0)
 			(uuid "43bf7eff-c3f0-49db-8b99-b044043812b7")
 			(effects
 				(font
@@ -712,7 +792,7 @@
 			)
 		)
 		(pin "RS485_MCU_RX" input
-			(at 176.53 36.83 0)
+			(at 171.45 21.59 0)
 			(uuid "4d64c4d6-f649-4b5d-9b19-213571ae34f9")
 			(effects
 				(font
@@ -722,7 +802,7 @@
 			)
 		)
 		(pin "RS232_DEBUG_RX" input
-			(at 109.22 97.79 180)
+			(at 104.14 82.55 180)
 			(uuid "655f51a8-09fe-484f-90d0-f83e4163531e")
 			(effects
 				(font
@@ -732,7 +812,7 @@
 			)
 		)
 		(pin "RS232_DEBUG_TX" output
-			(at 109.22 101.6 180)
+			(at 104.14 86.36 180)
 			(uuid "76742407-4cbd-47ab-bbaa-b73d1d5895ad")
 			(effects
 				(font
@@ -742,7 +822,7 @@
 			)
 		)
 		(pin "TOOL0" bidirectional
-			(at 109.22 105.41 180)
+			(at 104.14 90.17 180)
 			(uuid "11a82c6b-ddfa-4139-b489-1384d3968312")
 			(effects
 				(font
@@ -752,7 +832,7 @@
 			)
 		)
 		(pin "RESETn" input
-			(at 109.22 109.22 180)
+			(at 104.14 93.98 180)
 			(uuid "b1504c31-afa7-4146-a51f-00aa42404c41")
 			(effects
 				(font
@@ -762,7 +842,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_1" output
-			(at 176.53 123.19 0)
+			(at 171.45 107.95 0)
 			(uuid "39195935-5091-4579-9688-6db194bd16c8")
 			(effects
 				(font
@@ -772,7 +852,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_1" output
-			(at 176.53 127 0)
+			(at 171.45 111.76 0)
 			(uuid "895ee09a-b88f-485a-85cc-5b43e885a8ee")
 			(effects
 				(font
@@ -782,7 +862,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_1" output
-			(at 176.53 130.81 0)
+			(at 171.45 115.57 0)
 			(uuid "0dab9616-3a8c-41c3-b7a5-6edb0c86260c")
 			(effects
 				(font
@@ -792,7 +872,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_1" output
-			(at 176.53 119.38 0)
+			(at 171.45 104.14 0)
 			(uuid "e3ec3bd8-2880-4cbd-ba4d-0cb787f438be")
 			(effects
 				(font
@@ -802,7 +882,7 @@
 			)
 		)
 		(pin "RXDx" output
-			(at 109.22 129.54 180)
+			(at 104.14 114.3 180)
 			(uuid "cc900c6e-d69c-41d7-a02e-cec98aaf33ce")
 			(effects
 				(font
@@ -812,7 +892,7 @@
 			)
 		)
 		(pin "SPI_ATTN" output
-			(at 109.22 134.62 180)
+			(at 104.14 119.38 180)
 			(uuid "20752631-1fae-4ae7-b571-ce151f5fba25")
 			(effects
 				(font
@@ -822,7 +902,7 @@
 			)
 		)
 		(pin "SPI_CLK" output
-			(at 109.22 137.16 180)
+			(at 104.14 121.92 180)
 			(uuid "88300db2-021b-4a26-a017-81091b4b8b7d")
 			(effects
 				(font
@@ -832,7 +912,7 @@
 			)
 		)
 		(pin "SPI_MISO" output
-			(at 109.22 139.7 180)
+			(at 104.14 124.46 180)
 			(uuid "b4f45a1a-356d-4ba2-a691-1b71bac03d2f")
 			(effects
 				(font
@@ -842,7 +922,7 @@
 			)
 		)
 		(pin "SPI_MOSI" output
-			(at 109.22 142.24 180)
+			(at 104.14 127 180)
 			(uuid "50d89536-0124-46e5-ad22-21a36fbd27c5")
 			(effects
 				(font
@@ -852,7 +932,7 @@
 			)
 		)
 		(pin "SPI_SEL" output
-			(at 109.22 144.78 180)
+			(at 104.14 129.54 180)
 			(uuid "907d52e9-d1e0-43fc-b005-b883e58e6356")
 			(effects
 				(font
@@ -862,7 +942,7 @@
 			)
 		)
 		(pin "TXDx" input
-			(at 109.22 147.32 180)
+			(at 104.14 132.08 180)
 			(uuid "3b9d30cd-9e5c-42e6-9129-4087667fafd7")
 			(effects
 				(font
@@ -872,27 +952,47 @@
 			)
 		)
 		(pin "EXP_SCL" output
-			(at 109.22 72.39 180)
+			(at 104.14 57.15 180)
 			(uuid "99990003-0001-4000-8000-000000000001")
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(pin "EXP_SDA" bidirectional
-			(at 109.22 76.2 180)
+			(at 104.14 60.96 180)
 			(uuid "99990003-0001-4000-8000-000000000002")
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(pin "EXP1_INTn" input
-			(at 109.22 80.01 180)
+			(at 104.14 64.77 180)
 			(uuid "99990003-0001-4000-8000-000000000003")
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(pin "EXP2_INTn" input
-			(at 109.22 83.82 180)
+			(at 104.14 68.58 180)
 			(uuid "99990003-0001-4000-8000-000000000004")
-			(effects (font (size 1.27 1.27)) (justify left))
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
 		)
 		(pin "MCU_POLE_AMBER_2" output
-			(at 176.53 76.2 0)
+			(at 171.45 60.96 0)
 			(uuid "4af0e237-5cc2-4807-a1d9-23a85a6bbf11")
 			(effects
 				(font
@@ -901,8 +1001,8 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_POLE_GREEN1_2" input
-			(at 176.53 80.01 0)
+		(pin "MCU_POLE_GREEN1_2" output
+			(at 171.45 64.77 0)
 			(uuid "5a5acc7f-a12c-4770-9346-ce71ae879639")
 			(effects
 				(font
@@ -911,8 +1011,8 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_POLE_GREEN2_2" input
-			(at 176.53 83.82 0)
+		(pin "MCU_POLE_GREEN2_2" output
+			(at 171.45 68.58 0)
 			(uuid "3e85d87c-16e0-4861-a10d-97b65f79487a")
 			(effects
 				(font
@@ -921,8 +1021,8 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_POLE_RED_2" input
-			(at 176.53 72.39 0)
+		(pin "MCU_POLE_RED_2" output
+			(at 171.45 57.15 0)
 			(uuid "9c67bb3d-25e7-41ef-bfc1-922619fcea3b")
 			(effects
 				(font
@@ -932,7 +1032,7 @@
 			)
 		)
 		(pin "MIKROBUS_AN" output
-			(at 109.22 123.19 180)
+			(at 104.14 107.95 180)
 			(uuid "16cd1720-617d-422e-8327-3555fda9e00a")
 			(effects
 				(font
@@ -942,7 +1042,7 @@
 			)
 		)
 		(pin "MIKROBUS_PWM" output
-			(at 109.22 132.08 180)
+			(at 104.14 116.84 180)
 			(uuid "4030e562-e873-47e9-81d4-b6a4a522e27d")
 			(effects
 				(font
@@ -952,7 +1052,7 @@
 			)
 		)
 		(pin "MIKROBUS_RST" output
-			(at 109.22 125.73 180)
+			(at 104.14 110.49 180)
 			(uuid "4e3e1e3d-852c-4f1f-b0a7-ef37c3051036")
 			(effects
 				(font
@@ -962,7 +1062,7 @@
 			)
 		)
 		(pin "MIKROBUS_SCL" input
-			(at 109.22 149.86 180)
+			(at 104.14 134.62 180)
 			(uuid "0b19aa50-82cb-4ce9-968a-2c8ea92ccc2f")
 			(effects
 				(font
@@ -972,7 +1072,7 @@
 			)
 		)
 		(pin "MIKROBUS_SDA" input
-			(at 109.22 152.4 180)
+			(at 104.14 137.16 180)
 			(uuid "cc3322e7-38f0-48d9-bfe5-b2111e293857")
 			(effects
 				(font
@@ -990,7 +1090,7 @@
 		)
 	)
 	(sheet
-		(at 219.71 113.03)
+		(at 214.63 97.79)
 		(size 35.56 44.45)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1006,7 +1106,7 @@
 		)
 		(uuid "93d5f5e0-1a24-4f84-8c28-6546d0322964")
 		(property "Sheetname" "POLE_IF"
-			(at 219.71 112.3184 0)
+			(at 214.63 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1017,7 +1117,7 @@
 			)
 		)
 		(property "Sheetfile" "POLE_IF.kicad_sch"
-			(at 219.71 158.0646 0)
+			(at 214.63 142.8246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1028,7 +1128,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_1" input
-			(at 219.71 123.19 180)
+			(at 214.63 107.95 180)
 			(uuid "b1e216e0-caf9-41a9-943a-2af30fe30499")
 			(effects
 				(font
@@ -1038,7 +1138,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_RB_1" output
-			(at 219.71 143.51 180)
+			(at 214.63 128.27 180)
 			(uuid "9c54d816-d70d-4654-9f32-06b80ee6ad6f")
 			(effects
 				(font
@@ -1048,7 +1148,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_1" input
-			(at 219.71 127 180)
+			(at 214.63 111.76 180)
 			(uuid "830dae32-687f-49a1-8786-11f31c4dfe54")
 			(effects
 				(font
@@ -1058,7 +1158,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_RB_1" output
-			(at 219.71 147.32 180)
+			(at 214.63 132.08 180)
 			(uuid "35fdc95a-b1e3-4fc6-863e-96dc38ddfc2f")
 			(effects
 				(font
@@ -1068,7 +1168,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_1" input
-			(at 219.71 130.81 180)
+			(at 214.63 115.57 180)
 			(uuid "bcc6e176-3cea-4414-96e2-d3a4d18de493")
 			(effects
 				(font
@@ -1078,7 +1178,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_RB_1" output
-			(at 219.71 151.13 180)
+			(at 214.63 135.89 180)
 			(uuid "2c483ffc-00f9-464e-85d6-c2f6f65810be")
 			(effects
 				(font
@@ -1088,7 +1188,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_1" input
-			(at 219.71 119.38 180)
+			(at 214.63 104.14 180)
 			(uuid "d2f633dd-0a5b-4afe-8bc2-62dde707e06c")
 			(effects
 				(font
@@ -1098,7 +1198,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_RB_1" output
-			(at 219.71 139.7 180)
+			(at 214.63 124.46 180)
 			(uuid "2140d0cb-3ddf-4474-bf6d-23898fd0bf93")
 			(effects
 				(font
@@ -1116,7 +1216,7 @@
 		)
 	)
 	(sheet
-		(at 220.98 33.02)
+		(at 215.9 17.78)
 		(size 31.75 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1132,7 +1232,7 @@
 		)
 		(uuid "a613e831-9a00-482b-9d13-62402d80865c")
 		(property "Sheetname" "RS485_IF"
-			(at 220.98 32.3084 0)
+			(at 215.9 17.0684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1143,7 +1243,7 @@
 			)
 		)
 		(property "Sheetfile" "RS485_IF.kicad_sch"
-			(at 220.98 62.8146 0)
+			(at 215.9 47.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1154,7 +1254,7 @@
 			)
 		)
 		(pin "RS485_MCU_RX" output
-			(at 220.98 36.83 180)
+			(at 215.9 21.59 180)
 			(uuid "14a49d3b-a59b-4079-a5ba-b1b83b0643f0")
 			(effects
 				(font
@@ -1164,7 +1264,7 @@
 			)
 		)
 		(pin "RS485_MCU_TX" input
-			(at 220.98 40.64 180)
+			(at 215.9 25.4 180)
 			(uuid "d251fba5-b79c-41e6-9313-a738137f62eb")
 			(effects
 				(font
@@ -1174,7 +1274,7 @@
 			)
 		)
 		(pin "RS485_MCU_TX_ENABLE" input
-			(at 220.98 45.72 180)
+			(at 215.9 30.48 180)
 			(uuid "eb5e9772-9b79-45c4-b0a7-8f01de7388ac")
 			(effects
 				(font
@@ -1192,7 +1292,7 @@
 		)
 	)
 	(sheet
-		(at 43.18 34.29)
+		(at 38.1 19.05)
 		(size 31.75 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1208,7 +1308,7 @@
 		)
 		(uuid "a82d7bee-36c8-49a0-8fe0-dad2f34d4aff")
 		(property "Sheetname" "Power"
-			(at 43.18 33.5784 0)
+			(at 38.1 18.3384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1219,7 +1319,7 @@
 			)
 		)
 		(property "Sheetfile" "Power.kicad_sch"
-			(at 43.18 62.8146 0)
+			(at 38.1 47.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1238,7 +1338,7 @@
 		)
 	)
 	(sheet
-		(at 43.18 86.36)
+		(at 38.1 71.12)
 		(size 36.83 25.4)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1254,7 +1354,7 @@
 		)
 		(uuid "ed36a23e-3845-4305-9949-ceaffe72fbe6")
 		(property "Sheetname" "OTHER_PER_IF"
-			(at 43.18 85.6484 0)
+			(at 38.1 70.4084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1265,7 +1365,7 @@
 			)
 		)
 		(property "Sheetfile" "OTHER_PER_IF.kicad_sch"
-			(at 43.18 112.3446 0)
+			(at 38.1 97.1046 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1276,7 +1376,7 @@
 			)
 		)
 		(pin "TOOL0" bidirectional
-			(at 80.01 105.41 0)
+			(at 74.93 90.17 0)
 			(uuid "ce4b76f7-7ade-4e87-a75c-41725fd197af")
 			(effects
 				(font
@@ -1286,7 +1386,7 @@
 			)
 		)
 		(pin "RS232_DEBUG_RX" output
-			(at 80.01 97.79 0)
+			(at 74.93 82.55 0)
 			(uuid "528e0882-ee2b-4e9e-91bc-59aa1638158a")
 			(effects
 				(font
@@ -1296,7 +1396,7 @@
 			)
 		)
 		(pin "RS232_DEBUG_TX" input
-			(at 80.01 101.6 0)
+			(at 74.93 86.36 0)
 			(uuid "0ee0dfa4-4a25-41f9-aa33-438718dcb396")
 			(effects
 				(font
@@ -1306,7 +1406,7 @@
 			)
 		)
 		(pin "RESETn" output
-			(at 80.01 109.22 0)
+			(at 74.93 93.98 0)
 			(uuid "c4e35c17-407c-4a27-95c5-e7e329543c92")
 			(effects
 				(font
@@ -1323,8 +1423,88 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 91.44 57.15) (xy 104.14 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99990003-0002-4000-8000-000000000001")
+	)
+	(wire
+		(pts
+			(xy 91.44 60.96) (xy 104.14 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99990003-0002-4000-8000-000000000002")
+	)
+	(wire
+		(pts
+			(xy 91.44 64.77) (xy 104.14 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99990003-0002-4000-8000-000000000003")
+	)
+	(wire
+		(pts
+			(xy 91.44 68.58) (xy 104.14 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99990003-0002-4000-8000-000000000004")
+	)
+	(label "EXP_SCL"
+		(at 91.44 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99990003-0003-4000-8000-000000000001")
+	)
+	(label "EXP_SDA"
+		(at 91.44 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99990003-0003-4000-8000-000000000002")
+	)
+	(label "EXP1_INTn"
+		(at 91.44 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99990003-0003-4000-8000-000000000003")
+	)
+	(label "EXP2_INTn"
+		(at 91.44 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "99990003-0003-4000-8000-000000000004")
+	)
 	(sheet
-		(at 68.58 167.64)
+		(at 63.5 152.4)
 		(size 52.07 26.67)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -1340,7 +1520,7 @@
 		)
 		(uuid "22222222-3333-4444-8555-666666660099")
 		(property "Sheetname" "IO_EXPANDERS"
-			(at 68.58 166.9284 0)
+			(at 63.5 151.6884 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1351,7 +1531,7 @@
 			)
 		)
 		(property "Sheetfile" "IO_EXPANDERS.kicad_sch"
-			(at 68.58 194.8946 0)
+			(at 63.5 179.6546 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1362,7 +1542,7 @@
 			)
 		)
 		(pin "EXP_SCL" input
-			(at 68.58 172.72 180)
+			(at 63.5 157.48 180)
 			(uuid "22222222-3333-4444-8555-666666661001")
 			(effects
 				(font
@@ -1372,7 +1552,7 @@
 			)
 		)
 		(pin "EXP_SDA" bidirectional
-			(at 68.58 176.53 180)
+			(at 63.5 161.29 180)
 			(uuid "22222222-3333-4444-8555-666666661002")
 			(effects
 				(font
@@ -1382,7 +1562,7 @@
 			)
 		)
 		(pin "EXP1_INTn" output
-			(at 68.58 181.61 180)
+			(at 63.5 166.37 180)
 			(uuid "22222222-3333-4444-8555-666666661003")
 			(effects
 				(font
@@ -1392,7 +1572,7 @@
 			)
 		)
 		(pin "EXP2_INTn" output
-			(at 68.58 185.42 180)
+			(at 63.5 170.18 180)
 			(uuid "22222222-3333-4444-8555-666666661004")
 			(effects
 				(font
@@ -1402,7 +1582,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_RB_1" input
-			(at 120.65 170.18 0)
+			(at 115.57 154.94 0)
 			(uuid "22222222-3333-4444-8555-666666661011")
 			(effects
 				(font
@@ -1412,7 +1592,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_RB_1" input
-			(at 120.65 172.72 0)
+			(at 115.57 157.48 0)
 			(uuid "22222222-3333-4444-8555-666666661012")
 			(effects
 				(font
@@ -1422,7 +1602,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_RB_1" input
-			(at 120.65 175.26 0)
+			(at 115.57 160.02 0)
 			(uuid "22222222-3333-4444-8555-666666661013")
 			(effects
 				(font
@@ -1432,7 +1612,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_RB_1" input
-			(at 120.65 177.8 0)
+			(at 115.57 162.56 0)
 			(uuid "22222222-3333-4444-8555-666666661014")
 			(effects
 				(font
@@ -1442,7 +1622,7 @@
 			)
 		)
 		(pin "MCU_POLE_RED_RB_2" input
-			(at 120.65 181.61 0)
+			(at 115.57 166.37 0)
 			(uuid "22222222-3333-4444-8555-666666661015")
 			(effects
 				(font
@@ -1452,7 +1632,7 @@
 			)
 		)
 		(pin "MCU_POLE_AMBER_RB_2" input
-			(at 120.65 184.15 0)
+			(at 115.57 168.91 0)
 			(uuid "22222222-3333-4444-8555-666666661016")
 			(effects
 				(font
@@ -1462,7 +1642,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN1_RB_2" input
-			(at 120.65 186.69 0)
+			(at 115.57 171.45 0)
 			(uuid "22222222-3333-4444-8555-666666661017")
 			(effects
 				(font
@@ -1472,7 +1652,7 @@
 			)
 		)
 		(pin "MCU_POLE_GREEN2_RB_2" input
-			(at 120.65 189.23 0)
+			(at 115.57 173.99 0)
 			(uuid "22222222-3333-4444-8555-666666661018")
 			(effects
 				(font
@@ -1489,46 +1669,246 @@
 			)
 		)
 	)
-	(wire (pts (xy 55.88 172.72) (xy 68.58 172.72)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662001"))
-	(wire (pts (xy 55.88 176.53) (xy 68.58 176.53)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662002"))
-	(wire (pts (xy 55.88 181.61) (xy 68.58 181.61)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662003"))
-	(wire (pts (xy 55.88 185.42) (xy 68.58 185.42)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662004"))
-	(label "EXP_SCL" (at 55.88 172.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22222222-3333-4444-8555-666666663001"))
-	(label "EXP_SDA" (at 55.88 176.53 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22222222-3333-4444-8555-666666663002"))
-	(label "EXP1_INTn" (at 55.88 181.61 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22222222-3333-4444-8555-666666663003"))
-	(label "EXP2_INTn" (at 55.88 185.42 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "22222222-3333-4444-8555-666666663004"))
-	(wire (pts (xy 120.65 170.18) (xy 134.62 170.18)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662011"))
-	(wire (pts (xy 120.65 172.72) (xy 134.62 172.72)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662012"))
-	(wire (pts (xy 120.65 175.26) (xy 134.62 175.26)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662013"))
-	(wire (pts (xy 120.65 177.8) (xy 134.62 177.8)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662014"))
-	(wire (pts (xy 120.65 181.61) (xy 134.62 181.61)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662015"))
-	(wire (pts (xy 120.65 184.15) (xy 134.62 184.15)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662016"))
-	(wire (pts (xy 120.65 186.69) (xy 134.62 186.69)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662017"))
-	(wire (pts (xy 120.65 189.23) (xy 134.62 189.23)) (stroke (width 0) (type default)) (uuid "22222222-3333-4444-8555-666666662018"))
-	(label "MCU_POLE_RED_RB_1" (at 134.62 170.18 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663011"))
-	(label "MCU_POLE_AMBER_RB_1" (at 134.62 172.72 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663012"))
-	(label "MCU_POLE_GREEN1_RB_1" (at 134.62 175.26 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663013"))
-	(label "MCU_POLE_GREEN2_RB_1" (at 134.62 177.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663014"))
-	(label "MCU_POLE_RED_RB_2" (at 134.62 181.61 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663015"))
-	(label "MCU_POLE_AMBER_RB_2" (at 134.62 184.15 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663016"))
-	(label "MCU_POLE_GREEN1_RB_2" (at 134.62 186.69 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663017"))
-	(label "MCU_POLE_GREEN2_RB_2" (at 134.62 189.23 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663018"))
-	(label "MCU_POLE_RED_RB_2" (at 198.12 91.44 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663021"))
-	(label "MCU_POLE_AMBER_RB_2" (at 198.12 95.25 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663022"))
-	(label "MCU_POLE_GREEN1_RB_2" (at 198.12 99.06 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663023"))
-	(label "MCU_POLE_GREEN2_RB_2" (at 198.12 102.87 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663024"))
-	(label "MCU_POLE_RED_RB_1" (at 198.12 139.7 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663025"))
-	(label "MCU_POLE_AMBER_RB_1" (at 198.12 143.51 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663026"))
-	(label "MCU_POLE_GREEN1_RB_1" (at 198.12 147.32 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663027"))
-	(label "MCU_POLE_GREEN2_RB_1" (at 198.12 151.13 0) (effects (font (size 1.0 1.0)) (justify left bottom)) (uuid "22222222-3333-4444-8555-666666663028"))
-	(wire (pts (xy 96.52 72.39) (xy 109.22 72.39)) (stroke (width 0) (type default)) (uuid "99990003-0002-4000-8000-000000000001"))
-	(wire (pts (xy 96.52 76.2) (xy 109.22 76.2)) (stroke (width 0) (type default)) (uuid "99990003-0002-4000-8000-000000000002"))
-	(wire (pts (xy 96.52 80.01) (xy 109.22 80.01)) (stroke (width 0) (type default)) (uuid "99990003-0002-4000-8000-000000000003"))
-	(wire (pts (xy 96.52 83.82) (xy 109.22 83.82)) (stroke (width 0) (type default)) (uuid "99990003-0002-4000-8000-000000000004"))
-	(label "EXP_SCL" (at 96.52 72.39 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "99990003-0003-4000-8000-000000000001"))
-	(label "EXP_SDA" (at 96.52 76.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "99990003-0003-4000-8000-000000000002"))
-	(label "EXP1_INTn" (at 96.52 80.01 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "99990003-0003-4000-8000-000000000003"))
-	(label "EXP2_INTn" (at 96.52 83.82 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "99990003-0003-4000-8000-000000000004"))
+	(wire
+		(pts
+			(xy 50.8 157.48) (xy 63.5 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662001")
+	)
+	(wire
+		(pts
+			(xy 50.8 161.29) (xy 63.5 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662002")
+	)
+	(wire
+		(pts
+			(xy 50.8 166.37) (xy 63.5 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662003")
+	)
+	(wire
+		(pts
+			(xy 50.8 170.18) (xy 63.5 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662004")
+	)
+	(label "EXP_SCL"
+		(at 50.8 157.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663001")
+	)
+	(label "EXP_SDA"
+		(at 50.8 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663002")
+	)
+	(label "EXP1_INTn"
+		(at 50.8 166.37 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663003")
+	)
+	(label "EXP2_INTn"
+		(at 50.8 170.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663004")
+	)
+	(wire
+		(pts
+			(xy 115.57 154.94) (xy 129.54 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662011")
+	)
+	(wire
+		(pts
+			(xy 115.57 157.48) (xy 129.54 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662012")
+	)
+	(wire
+		(pts
+			(xy 115.57 160.02) (xy 129.54 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662013")
+	)
+	(wire
+		(pts
+			(xy 115.57 162.56) (xy 129.54 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662014")
+	)
+	(wire
+		(pts
+			(xy 115.57 166.37) (xy 129.54 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662015")
+	)
+	(wire
+		(pts
+			(xy 115.57 168.91) (xy 129.54 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662016")
+	)
+	(wire
+		(pts
+			(xy 115.57 171.45) (xy 129.54 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662017")
+	)
+	(wire
+		(pts
+			(xy 115.57 173.99) (xy 129.54 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22222222-3333-4444-8555-666666662018")
+	)
+	(label "MCU_POLE_RED_RB_1"
+		(at 129.54 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663011")
+	)
+	(label "MCU_POLE_AMBER_RB_1"
+		(at 129.54 157.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663012")
+	)
+	(label "MCU_POLE_GREEN1_RB_1"
+		(at 129.54 160.02 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663013")
+	)
+	(label "MCU_POLE_GREEN2_RB_1"
+		(at 129.54 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663014")
+	)
+	(label "MCU_POLE_RED_RB_2"
+		(at 129.54 166.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663015")
+	)
+	(label "MCU_POLE_AMBER_RB_2"
+		(at 129.54 168.91 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663016")
+	)
+	(label "MCU_POLE_GREEN1_RB_2"
+		(at 129.54 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663017")
+	)
+	(label "MCU_POLE_GREEN2_RB_2"
+		(at 129.54 173.99 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "22222222-3333-4444-8555-666666663018")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -1,0 +1,611 @@
+;Proteus Design Interchange Format
+(PDIF
+ (vendor "SamacSys Limited")
+ (version 1 0)
+ (library
+  (part "R7F100GLF2DFA#HA0"
+   (description "The RL78/G23 microcontroller group is a new generation of the RL78 family of microcontrollers, with 41uA/MHz CPU operation. The RL78/G23 group has the industrys lowest power consumption with 210nA at stop (4KB SRAM retention), and a snooze mode sequencer which significantly reduces power consumption during intermittent operation. The RL78/G23 group features a wide operating voltage range of 1.6V to 5.5V at up to 32MHz, a broad range of package pin counts from 30 pins to 128 pins, and up to 768KB of flash m")
+   (family "ANA")
+   (package "QFP65P1400X1400X160-64N")
+   (attribute "Datasheet Link" "https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rl78g23-new-generation-rl78-general-purpose-microcontrollers-further-refined-low-power-performance-and")
+   (attribute "Geometry.Height" "1.6mm")
+   (attribute "Manufacturer_Name" "Renesas Electronics")
+   (attribute "Manufacturer_Part_Number" "R7F100GLF2DFA#HA0")
+   (attribute "Mouser Part Number" "")
+   (attribute "Mouser Price/Stock" "")
+   (attribute "Arrow Part Number" "")
+   (attribute "Arrow Price/Stock" "")
+   (gate
+    (symbol "R7F100GLF2DFA#HA0")
+    (pin "P120/ANI19/IVCMP1/EI120" 1 PS)
+    (pin "P43/CLKA1" 2 PS)
+    (pin "P42/TXDA1/TI04/TO04" 3 PS)
+    (pin "P41/RXDA1/TI07/TO07" 4 PS)
+    (pin "P40/TOOL0" 5 PS)
+    (pin "$RESET$" 6 PS)
+    (pin "P124/XT2/EXCLKS" 7 PS)
+    (pin "P123/XT1" 8 PS)
+    (pin "P137/EI137/INTP0" 9 PS)
+    (pin "P122/X2/EXCLK/EI122" 10 PS)
+    (pin "P121/X1/VBAT/EI121" 11 PS)
+    (pin "REGC" 12 PS)
+    (pin "VSS" 13 PS)
+    (pin "EVSS0" 14 PS)
+    (pin "VDD" 15 PS)
+    (pin "EVDD0" 16 PS)
+    (pin "P60/EO60/CCD04/SCLA0" 17 PS)
+    (pin "P61/EO61/CCD05/SDAA0" 18 PS)
+    (pin "P62/CCD06/SCLA1" 19 PS)
+    (pin "P63/CCD07/SDAA1" 20 PS)
+    (pin "P31/TS01/EI31/TI03/TO03/INTP4/(PCLBUZ0)" 21 PS)
+    (pin "P77/TS09/KR7/INTP11/(TXD2)" 22 PS)
+    (pin "P76/TS08/KR6/INTP10/(RXD2)" 23 PS)
+    (pin "P75/TS07/KR5/INTP9/SCK01/SCL01" 24 PS)
+    (pin "P74/TS06/KR4/INTP8/SI01/SDA01" 25 PS)
+    (pin "P73/TS05/KR3/SO01" 26 PS)
+    (pin "P72/TS04/KR2/SO21/TXDA0" 27 PS)
+    (pin "P71/TS03/KR1/SI21/SDA21/RXDA0" 28 PS)
+    (pin "P70/TS02/RIN0/KR0/SCK21/SCL21" 29 PS)
+    (pin "P06/TS11/TI06/TO06/CLKA0" 30 PS)
+    (pin "P05/TS10/TI05/TO05" 31 PS)
+    (pin "P30/VCOUT0/TSCAP/EI30/INTP3/RTC1HZ/SCK11/SCL11" 32 PS)
+    (pin "P147/ANI18/IVCMP0/EI147" 48 PS)
+    (pin "P146" 47 PS)
+    (pin "P10/EI10/EO10/SCK00/SCL00/(TI07)/(TO07)" 46 PS)
+    (pin "P11/EI11/EO11/SI00/RXD0/TOOLRXD/SDA00/(TI06)/(TO06)" 45 PS)
+    (pin "P12/EI12/EO12/SO00/TXD0/TOOLTXD/(INTP5)/(TI05)/(TO05)" 44 PS)
+    (pin "P13/IVREF1/EO13/TXD2/SO20/(SDAA0)/(TI04)/(TO04)" 43 PS)
+    (pin "P14/VCOUT1/EO14/RXD2/SI20/SDA20/(SCLA0)/(TI03)/(TO03)" 42 PS)
+    (pin "P15/EO15/SCK20/SCL20/(TI02)/(TO02)" 41 PS)
+    (pin "P16/EO16/CCD00/TI01/TO01/INTP5/(SI00)/(RXD0)" 40 PS)
+    (pin "P17/EO17/CCD01/TI02/TO02/(SO00)/(TXD0)" 39 PS)
+    (pin "P55/(PCLBUZ1)/(SCK00)" 38 PS)
+    (pin "P54" 37 PS)
+    (pin "P53/(INTP11)" 36 PS)
+    (pin "P52/(INTP10)" 35 PS)
+    (pin "P51/EI51/EO51/CCD02/INTP2/SO11" 34 PS)
+    (pin "P50/TS00/EI50/EO50/CCD03/INTP1/SI11/SDA11" 33 PS)
+    (pin "P140/PCLBUZ0/INTP6" 64 PS)
+    (pin "P141/PCLBUZ1/INTP7" 63 PS)
+    (pin "P00/TS26/EI00/TI00" 62 PS)
+    (pin "P01/TS27/EI01/EO01/TO00" 61 PS)
+    (pin "P02/ANI17/TS28/SO10/TXD1" 60 PS)
+    (pin "P03/ANI16/TS29/SI10/RXD1/SDA10" 59 PS)
+    (pin "P04/SCK10/SCL10" 58 PS)
+    (pin "P130" 57 PS)
+    (pin "P20/ANI0/AVREFP/EI20" 56 PS)
+    (pin "P21/ANI1/AVREFM/EI21" 55 PS)
+    (pin "P22/ANI2/ANO0/TS20/EI22" 54 PS)
+    (pin "P23/ANI3/ANO1/IVREF0/TS21/EI23" 53 PS)
+    (pin "P24/ANI4/TS22" 52 PS)
+    (pin "P25/ANI5/TS23" 51 PS)
+    (pin "P26/ANI6/TS24" 50 PS)
+    (pin "P27/ANI7/TS25" 49 PS)
+   )
+  )
+  (symbol "R7F100GLF2DFA#HA0"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 200 1700) (pt 4300 1700) (pt 4300 -4000) (pt 200 -4000) (pt 200 1700) (closed))
+   )
+   (terminal
+    (body (symbol "PIN") (pt 0 0) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -600) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -700) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -800) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -900) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1000) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1100) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1200) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1300) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1400) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 0 -1500) (rot 0) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1600 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1700 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1800 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1900 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2000 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2100 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2200 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2300 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2400 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2500 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2600 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2700 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2800 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2900 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 3000 -4200) (rot 90) (mir 0) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 0) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -600) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -700) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -800) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -900) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1000) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1100) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1200) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1300) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1400) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 4500 -1500) (rot 0) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1500 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1600 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1700 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1800 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 1900 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2000 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2100 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2200 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2300 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2400 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2500 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2600 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2700 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2800 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 2900 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+   (terminal
+    (body (symbol "PIN") (pt 3000 1900) (rot 90) (mir X) (visible true))
+    (name (pt 230 0) (rot 0) (just MIDDLE LEFT) (visible true))
+    (number (pt 140 20) (rot 0) (just BOTTOM RIGHT) (visible true)))
+  )
+  (symbol "PIN"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 200 0))))
+  (symbol "PINSHORT"
+   (units THOU)
+   (origin (pt 0 0))
+   (graphic
+    (stroke 10)
+    (path (pt 0 0) (pt 100 0))))
+  (package "QFP65P1400X1400X160-64N"
+   (units MM)
+   (layer OCCA
+    (graphic
+     (stroke 0.05)
+     (path
+      (closed true)
+      (pt -7.725 7.725)
+      (pt 7.725 7.725)
+      (pt 7.725 -7.725)
+      (pt -7.725 -7.725)
+      (pt -7.725 7.725))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed true)
+      (pt -6 6)
+      (pt 6 6)
+      (pt 6 -6)
+      (pt -6 -6)
+      (pt -6 6))))
+   (layer TASM
+    (graphic
+     (stroke 0.1)
+     (path
+      (closed false)
+      (pt -6 5.35)
+      (pt -5.35 6))))
+   (layer TSLK
+    (graphic
+     (stroke 0.2)
+     (path
+      (closed true)
+      (pt -5.65 5.65)
+      (pt 5.65 5.65)
+      (pt 5.65 -5.65)
+      (pt -5.65 -5.65)
+      (pt -5.65 5.65))))
+   (layer TSLK
+    (graphic
+     (stroke 0.325)
+     (circle
+      (pt -7.312 5.85) (pt -6.987 5.85)
+     )
+    )
+   )
+   (leg 1 (pt -6.738 4.875) (padstack 1))
+   (leg 2 (pt -6.738 4.225) (padstack 2))
+   (leg 3 (pt -6.738 3.575) (padstack 3))
+   (leg 4 (pt -6.738 2.925) (padstack 4))
+   (leg 5 (pt -6.738 2.275) (padstack 5))
+   (leg 6 (pt -6.738 1.625) (padstack 6))
+   (leg 7 (pt -6.738 0.975) (padstack 7))
+   (leg 8 (pt -6.738 0.325) (padstack 8))
+   (leg 9 (pt -6.738 -0.325) (padstack 9))
+   (leg 10 (pt -6.738 -0.975) (padstack 10))
+   (leg 11 (pt -6.738 -1.625) (padstack 11))
+   (leg 12 (pt -6.738 -2.275) (padstack 12))
+   (leg 13 (pt -6.738 -2.925) (padstack 13))
+   (leg 14 (pt -6.738 -3.575) (padstack 14))
+   (leg 15 (pt -6.738 -4.225) (padstack 15))
+   (leg 16 (pt -6.738 -4.875) (padstack 16))
+   (leg 17 (pt -4.875 -6.738) (padstack 0))
+   (leg 18 (pt -4.225 -6.738) (padstack 0))
+   (leg 19 (pt -3.575 -6.738) (padstack 0))
+   (leg 20 (pt -2.925 -6.738) (padstack 0))
+   (leg 21 (pt -2.275 -6.738) (padstack 0))
+   (leg 22 (pt -1.625 -6.738) (padstack 0))
+   (leg 23 (pt -0.975 -6.738) (padstack 0))
+   (leg 24 (pt -0.325 -6.738) (padstack 0))
+   (leg 25 (pt 0.325 -6.738) (padstack 0))
+   (leg 26 (pt 0.975 -6.738) (padstack 0))
+   (leg 27 (pt 1.625 -6.738) (padstack 0))
+   (leg 28 (pt 2.275 -6.738) (padstack 0))
+   (leg 29 (pt 2.925 -6.738) (padstack 0))
+   (leg 30 (pt 3.575 -6.738) (padstack 0))
+   (leg 31 (pt 4.225 -6.738) (padstack 0))
+   (leg 32 (pt 4.875 -6.738) (padstack 0))
+   (leg 33 (pt 6.738 -4.875) (padstack 33))
+   (leg 34 (pt 6.738 -4.225) (padstack 34))
+   (leg 35 (pt 6.738 -3.575) (padstack 35))
+   (leg 36 (pt 6.738 -2.925) (padstack 36))
+   (leg 37 (pt 6.738 -2.275) (padstack 37))
+   (leg 38 (pt 6.738 -1.625) (padstack 38))
+   (leg 39 (pt 6.738 -0.975) (padstack 39))
+   (leg 40 (pt 6.738 -0.325) (padstack 40))
+   (leg 41 (pt 6.738 0.325) (padstack 41))
+   (leg 42 (pt 6.738 0.975) (padstack 42))
+   (leg 43 (pt 6.738 1.625) (padstack 43))
+   (leg 44 (pt 6.738 2.275) (padstack 44))
+   (leg 45 (pt 6.738 2.925) (padstack 45))
+   (leg 46 (pt 6.738 3.575) (padstack 46))
+   (leg 47 (pt 6.738 4.225) (padstack 47))
+   (leg 48 (pt 6.738 4.875) (padstack 48))
+   (leg 49 (pt 4.875 6.738) (padstack 0))
+   (leg 50 (pt 4.225 6.738) (padstack 0))
+   (leg 51 (pt 3.575 6.738) (padstack 0))
+   (leg 52 (pt 2.925 6.738) (padstack 0))
+   (leg 53 (pt 2.275 6.738) (padstack 0))
+   (leg 54 (pt 1.625 6.738) (padstack 0))
+   (leg 55 (pt 0.975 6.738) (padstack 0))
+   (leg 56 (pt 0.325 6.738) (padstack 0))
+   (leg 57 (pt -0.325 6.738) (padstack 0))
+   (leg 58 (pt -0.975 6.738) (padstack 0))
+   (leg 59 (pt -1.625 6.738) (padstack 0))
+   (leg 60 (pt -2.275 6.738) (padstack 0))
+   (leg 61 (pt -2.925 6.738) (padstack 0))
+   (leg 62 (pt -3.575 6.738) (padstack 0))
+   (leg 63 (pt -4.225 6.738) (padstack 0))
+   (leg 64 (pt -4.875 6.738) (padstack 0))
+   (padstack 0
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 90))
+   )
+   (padstack 1
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 2
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 3
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 4
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 5
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 6
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 7
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 8
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 9
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 10
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 11
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 12
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 13
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 14
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 15
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 16
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 33
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 34
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 35
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 36
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 37
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 38
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 39
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 40
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 41
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 42
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 43
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 44
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 45
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 46
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 47
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (padstack 48
+    (plated false)
+    (pad (layer TCOP) (rectf 0.45 1.475 0 0 0))
+   )
+   (model "R7F100GLF2DFA#HA0.stp"
+    (euler 0 0 0)
+    (offset 0 0 0)
+   )
+  )
+ )
+)

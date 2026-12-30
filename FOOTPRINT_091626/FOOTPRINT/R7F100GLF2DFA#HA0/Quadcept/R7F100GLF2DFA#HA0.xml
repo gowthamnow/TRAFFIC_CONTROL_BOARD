@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--/17236478/1856388/2.50/64/2/Integrated Circuit/-->
+<quadcept_library>
+  <setting unit="mil" />
+  <textstyle name="Default" height="47.244094488189" strokewidth="7.8740157480315" charwidth="47.244094488189" />
+  <textstyle name="Dimension" height="19.6850393700787" strokewidth="0" charwidth="19.6850393700787" />
+  <textstyle name="H127W0635TH00762" height="50" strokewidth="3" charwidth="25" />
+  <textstyle name="H15W15TH02" height="59.0551181102362" strokewidth="7.8740157480315" charwidth="59.0551181102362" />
+  <padstyle name="r147.5_45" surface="True" plated="False" isvia="False" nopaste="False" nomask="True" complex="False" holesize="0">
+    <padshape layer="TOP" shape="rectangle" width="17.716535433071" height="58.070866141732" />
+    <padshape layer="TOP_SOLDER_MASK" shape="rectangle" width="25.590551181102" height="65.944881889763" />
+    <padshape layer="TOP_SOLDER_PASTE" shape="rectangle" width="17.716535433071" height="58.070866141732" />
+  </padstyle>
+  <footprint name="QFP65P1400X1400X160-64N" originx="0" originy="0" pickpointx="0" pickpointy="0">
+    <pcbpin number="1" name="1" style="r147.5_45" originx="-265.27559055118" originy="191.92913385827" rotation="90" />
+    <pcbpin number="2" name="2" style="r147.5_45" originx="-265.27559055118" originy="166.33858267716" rotation="90" />
+    <pcbpin number="3" name="3" style="r147.5_45" originx="-265.27559055118" originy="140.74803149606" rotation="90" />
+    <pcbpin number="4" name="4" style="r147.5_45" originx="-265.27559055118" originy="115.15748031496" rotation="90" />
+    <pcbpin number="5" name="5" style="r147.5_45" originx="-265.27559055118" originy="89.566929133857" rotation="90" />
+    <pcbpin number="6" name="6" style="r147.5_45" originx="-265.27559055118" originy="63.976377952755" rotation="90" />
+    <pcbpin number="7" name="7" style="r147.5_45" originx="-265.27559055118" originy="38.385826771653" rotation="90" />
+    <pcbpin number="8" name="8" style="r147.5_45" originx="-265.27559055118" originy="12.795275590551" rotation="90" />
+    <pcbpin number="9" name="9" style="r147.5_45" originx="-265.27559055118" originy="-12.795275590551" rotation="90" />
+    <pcbpin number="10" name="10" style="r147.5_45" originx="-265.27559055118" originy="-38.385826771653" rotation="90" />
+    <pcbpin number="11" name="11" style="r147.5_45" originx="-265.27559055118" originy="-63.976377952755" rotation="90" />
+    <pcbpin number="12" name="12" style="r147.5_45" originx="-265.27559055118" originy="-89.566929133857" rotation="90" />
+    <pcbpin number="13" name="13" style="r147.5_45" originx="-265.27559055118" originy="-115.15748031496" rotation="90" />
+    <pcbpin number="14" name="14" style="r147.5_45" originx="-265.27559055118" originy="-140.74803149606" rotation="90" />
+    <pcbpin number="15" name="15" style="r147.5_45" originx="-265.27559055118" originy="-166.33858267716" rotation="90" />
+    <pcbpin number="16" name="16" style="r147.5_45" originx="-265.27559055118" originy="-191.92913385827" rotation="90" />
+    <pcbpin number="17" name="17" style="r147.5_45" originx="-191.92913385827" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="18" name="18" style="r147.5_45" originx="-166.33858267716" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="19" name="19" style="r147.5_45" originx="-140.74803149606" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="20" name="20" style="r147.5_45" originx="-115.15748031496" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="21" name="21" style="r147.5_45" originx="-89.566929133857" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="22" name="22" style="r147.5_45" originx="-63.976377952755" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="23" name="23" style="r147.5_45" originx="-38.385826771653" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="24" name="24" style="r147.5_45" originx="-12.795275590551" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="25" name="25" style="r147.5_45" originx="12.795275590551" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="26" name="26" style="r147.5_45" originx="38.385826771653" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="27" name="27" style="r147.5_45" originx="63.976377952755" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="28" name="28" style="r147.5_45" originx="89.566929133857" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="29" name="29" style="r147.5_45" originx="115.15748031496" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="30" name="30" style="r147.5_45" originx="140.74803149606" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="31" name="31" style="r147.5_45" originx="166.33858267716" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="32" name="32" style="r147.5_45" originx="191.92913385827" originy="-265.27559055118" rotation="0" />
+    <pcbpin number="33" name="33" style="r147.5_45" originx="265.27559055118" originy="-191.92913385827" rotation="90" />
+    <pcbpin number="34" name="34" style="r147.5_45" originx="265.27559055118" originy="-166.33858267716" rotation="90" />
+    <pcbpin number="35" name="35" style="r147.5_45" originx="265.27559055118" originy="-140.74803149606" rotation="90" />
+    <pcbpin number="36" name="36" style="r147.5_45" originx="265.27559055118" originy="-115.15748031496" rotation="90" />
+    <pcbpin number="37" name="37" style="r147.5_45" originx="265.27559055118" originy="-89.566929133857" rotation="90" />
+    <pcbpin number="38" name="38" style="r147.5_45" originx="265.27559055118" originy="-63.976377952755" rotation="90" />
+    <pcbpin number="39" name="39" style="r147.5_45" originx="265.27559055118" originy="-38.385826771653" rotation="90" />
+    <pcbpin number="40" name="40" style="r147.5_45" originx="265.27559055118" originy="-12.795275590551" rotation="90" />
+    <pcbpin number="41" name="41" style="r147.5_45" originx="265.27559055118" originy="12.795275590551" rotation="90" />
+    <pcbpin number="42" name="42" style="r147.5_45" originx="265.27559055118" originy="38.385826771653" rotation="90" />
+    <pcbpin number="43" name="43" style="r147.5_45" originx="265.27559055118" originy="63.976377952755" rotation="90" />
+    <pcbpin number="44" name="44" style="r147.5_45" originx="265.27559055118" originy="89.566929133857" rotation="90" />
+    <pcbpin number="45" name="45" style="r147.5_45" originx="265.27559055118" originy="115.15748031496" rotation="90" />
+    <pcbpin number="46" name="46" style="r147.5_45" originx="265.27559055118" originy="140.74803149606" rotation="90" />
+    <pcbpin number="47" name="47" style="r147.5_45" originx="265.27559055118" originy="166.33858267716" rotation="90" />
+    <pcbpin number="48" name="48" style="r147.5_45" originx="265.27559055118" originy="191.92913385827" rotation="90" />
+    <pcbpin number="49" name="49" style="r147.5_45" originx="191.92913385827" originy="265.27559055118" rotation="0" />
+    <pcbpin number="50" name="50" style="r147.5_45" originx="166.33858267716" originy="265.27559055118" rotation="0" />
+    <pcbpin number="51" name="51" style="r147.5_45" originx="140.74803149606" originy="265.27559055118" rotation="0" />
+    <pcbpin number="52" name="52" style="r147.5_45" originx="115.15748031496" originy="265.27559055118" rotation="0" />
+    <pcbpin number="53" name="53" style="r147.5_45" originx="89.566929133857" originy="265.27559055118" rotation="0" />
+    <pcbpin number="54" name="54" style="r147.5_45" originx="63.976377952755" originy="265.27559055118" rotation="0" />
+    <pcbpin number="55" name="55" style="r147.5_45" originx="38.385826771653" originy="265.27559055118" rotation="0" />
+    <pcbpin number="56" name="56" style="r147.5_45" originx="12.795275590551" originy="265.27559055118" rotation="0" />
+    <pcbpin number="57" name="57" style="r147.5_45" originx="-12.795275590551" originy="265.27559055118" rotation="0" />
+    <pcbpin number="58" name="58" style="r147.5_45" originx="-38.385826771653" originy="265.27559055118" rotation="0" />
+    <pcbpin number="59" name="59" style="r147.5_45" originx="-63.976377952755" originy="265.27559055118" rotation="0" />
+    <pcbpin number="60" name="60" style="r147.5_45" originx="-89.566929133857" originy="265.27559055118" rotation="0" />
+    <pcbpin number="61" name="61" style="r147.5_45" originx="-115.15748031496" originy="265.27559055118" rotation="0" />
+    <pcbpin number="62" name="62" style="r147.5_45" originx="-140.74803149606" originy="265.27559055118" rotation="0" />
+    <pcbpin number="63" name="63" style="r147.5_45" originx="-166.33858267716" originy="265.27559055118" rotation="0" />
+    <pcbpin number="64" name="64" style="r147.5_45" originx="-191.92913385827" originy="265.27559055118" rotation="0" />
+    <line layer="TOP_PLACE_BOUND" originx="-304.13385826771" originy="304.13385826771" endx="304.13385826771" endy="304.13385826771" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="304.13385826771" originy="304.13385826771" endx="304.13385826771" endy="-304.13385826771" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="304.13385826771" originy="-304.13385826771" endx="-304.13385826771" endy="-304.13385826771" width="1.9685039370079" />
+    <line layer="TOP_PLACE_BOUND" originx="-304.13385826771" originy="-304.13385826771" endx="-304.13385826771" endy="304.13385826771" width="1.9685039370079" />
+    <line layer="TOP_ASSEMBLY" originx="-236.22047244094" originy="236.22047244094" endx="236.22047244094" endy="236.22047244094" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="236.22047244094" originy="236.22047244094" endx="236.22047244094" endy="-236.22047244094" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="236.22047244094" originy="-236.22047244094" endx="-236.22047244094" endy="-236.22047244094" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-236.22047244094" originy="-236.22047244094" endx="-236.22047244094" endy="236.22047244094" width="3.9370078740157" />
+    <line layer="TOP_ASSEMBLY" originx="-236.22047244094" originy="210.62992125984" endx="-210.62992125984" endy="236.22047244094" width="3.9370078740157" />
+    <line layer="TOP_SILKSCREEN" originx="-222.44094488189" originy="222.44094488189" endx="222.44094488189" endy="222.44094488189" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="222.44094488189" originy="222.44094488189" endx="222.44094488189" endy="-222.44094488189" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="222.44094488189" originy="-222.44094488189" endx="-222.44094488189" endy="-222.44094488189" width="7.8740157480314" />
+    <line layer="TOP_SILKSCREEN" originx="-222.44094488189" originy="-222.44094488189" endx="-222.44094488189" endy="222.44094488189" width="7.8740157480314" />
+    <arc layer="TOP_SILKSCREEN" originx="-281.47637795275" originy="230.31496062992" startangle="180" sweepangle="180" radius="6.3976377952755" width="12.795275590551" />
+    <arc layer="TOP_SILKSCREEN" originx="-281.47637795275" originy="230.31496062992" startangle="180" sweepangle="-180" radius="6.3976377952755" width="12.795275590551" />
+  </footprint>
+  <symbol name="R7F100GLF2DFA#HA0" originx="0" originy="0">
+    <line originx="200" originy="1700" endx="4300" endy="1700" width="0" />
+    <line originx="4300" originy="-4000" endx="4300" endy="1700" width="0" />
+    <line originx="4300" originy="-4000" endx="200" endy="-4000" width="0" />
+    <line originx="200" originy="1700" endx="200" endy="-4000" width="0" />
+    <sympin number="1" originx="200" originy="0" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="0" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P120/ANI19/IVCMP1/EI120" />
+      <text name="pindes" originx="140" originy="20" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="1" />
+    </sympin>
+    <sympin number="2" originx="200" originy="-100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P43/CLKA1" />
+      <text name="pindes" originx="140" originy="-80" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="2" />
+    </sympin>
+    <sympin number="3" originx="200" originy="-200" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P42/TXDA1/TI04/TO04" />
+      <text name="pindes" originx="140" originy="-180" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="3" />
+    </sympin>
+    <sympin number="4" originx="200" originy="-300" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-300" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P41/RXDA1/TI07/TO07" />
+      <text name="pindes" originx="140" originy="-280" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="4" />
+    </sympin>
+    <sympin number="5" originx="200" originy="-400" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-400" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P40/TOOL0" />
+      <text name="pindes" originx="140" originy="-380" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="5" />
+    </sympin>
+    <sympin number="6" originx="200" originy="-500" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-500" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="\RESET" />
+      <text name="pindes" originx="140" originy="-480" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="6" />
+    </sympin>
+    <sympin number="7" originx="200" originy="-600" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-600" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P124/XT2/EXCLKS" />
+      <text name="pindes" originx="140" originy="-580" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="7" />
+    </sympin>
+    <sympin number="8" originx="200" originy="-700" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-700" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P123/XT1" />
+      <text name="pindes" originx="140" originy="-680" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="8" />
+    </sympin>
+    <sympin number="9" originx="200" originy="-800" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-800" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P137/EI137/INTP0" />
+      <text name="pindes" originx="140" originy="-780" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="9" />
+    </sympin>
+    <sympin number="10" originx="200" originy="-900" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-900" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P122/X2/EXCLK/EI122" />
+      <text name="pindes" originx="140" originy="-880" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="10" />
+    </sympin>
+    <sympin number="11" originx="200" originy="-1000" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1000" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P121/X1/VBAT/EI121" />
+      <text name="pindes" originx="140" originy="-980" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="11" />
+    </sympin>
+    <sympin number="12" originx="200" originy="-1100" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1100" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="REGC" />
+      <text name="pindes" originx="140" originy="-1080" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="12" />
+    </sympin>
+    <sympin number="13" originx="200" originy="-1200" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1200" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="VSS" />
+      <text name="pindes" originx="140" originy="-1180" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="13" />
+    </sympin>
+    <sympin number="14" originx="200" originy="-1300" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1300" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="EVSS0" />
+      <text name="pindes" originx="140" originy="-1280" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="14" />
+    </sympin>
+    <sympin number="15" originx="200" originy="-1400" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1400" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="VDD" />
+      <text name="pindes" originx="140" originy="-1380" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="15" />
+    </sympin>
+    <sympin number="16" originx="200" originy="-1500" rotation="180" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="230" originy="-1500" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="EVDD0" />
+      <text name="pindes" originx="140" originy="-1480" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="16" />
+    </sympin>
+    <sympin number="17" originx="1500" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1500" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P60/EO60/CCD04/SCLA0" />
+      <text name="pindes" originx="1480" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="17" />
+    </sympin>
+    <sympin number="18" originx="1600" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1600" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P61/EO61/CCD05/SDAA0" />
+      <text name="pindes" originx="1580" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="18" />
+    </sympin>
+    <sympin number="19" originx="1700" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1700" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P62/CCD06/SCLA1" />
+      <text name="pindes" originx="1680" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="19" />
+    </sympin>
+    <sympin number="20" originx="1800" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1800" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P63/CCD07/SDAA1" />
+      <text name="pindes" originx="1780" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="20" />
+    </sympin>
+    <sympin number="21" originx="1900" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1900" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P31/TS01/EI31/TI03/TO03/INTP4/(PCLBUZ0)" />
+      <text name="pindes" originx="1880" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="21" />
+    </sympin>
+    <sympin number="22" originx="2000" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2000" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P77/TS09/KR7/INTP11/(TXD2)" />
+      <text name="pindes" originx="1980" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="22" />
+    </sympin>
+    <sympin number="23" originx="2100" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2100" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P76/TS08/KR6/INTP10/(RXD2)" />
+      <text name="pindes" originx="2080" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="23" />
+    </sympin>
+    <sympin number="24" originx="2200" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2200" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P75/TS07/KR5/INTP9/SCK01/SCL01" />
+      <text name="pindes" originx="2180" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="24" />
+    </sympin>
+    <sympin number="25" originx="2300" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2300" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P74/TS06/KR4/INTP8/SI01/SDA01" />
+      <text name="pindes" originx="2280" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="25" />
+    </sympin>
+    <sympin number="26" originx="2400" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2400" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P73/TS05/KR3/SO01" />
+      <text name="pindes" originx="2380" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="26" />
+    </sympin>
+    <sympin number="27" originx="2500" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2500" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P72/TS04/KR2/SO21/TXDA0" />
+      <text name="pindes" originx="2480" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="27" />
+    </sympin>
+    <sympin number="28" originx="2600" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2600" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P71/TS03/KR1/SI21/SDA21/RXDA0" />
+      <text name="pindes" originx="2580" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="28" />
+    </sympin>
+    <sympin number="29" originx="2700" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2700" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P70/TS02/RIN0/KR0/SCK21/SCL21" />
+      <text name="pindes" originx="2680" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="29" />
+    </sympin>
+    <sympin number="30" originx="2800" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2800" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P06/TS11/TI06/TO06/CLKA0" />
+      <text name="pindes" originx="2780" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="30" />
+    </sympin>
+    <sympin number="31" originx="2900" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2900" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P05/TS10/TI05/TO05" />
+      <text name="pindes" originx="2880" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="31" />
+    </sympin>
+    <sympin number="32" originx="3000" originy="-4000" rotation="270" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="3000" originy="-3970" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="P30/VCOUT0/TSCAP/EI30/INTP3/RTC1HZ/SCK11/SCL11" />
+      <text name="pindes" originx="2980" originy="-4060" style="Default" rotation="0" justify="lowerright" flipped="False" hidden="False" data="32" />
+    </sympin>
+    <sympin number="48" originx="4300" originy="0" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="0" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P147/ANI18/IVCMP0/EI147" />
+      <text name="pindes" originx="4360" originy="20" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="48" />
+    </sympin>
+    <sympin number="47" originx="4300" originy="-100" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-100" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P146" />
+      <text name="pindes" originx="4360" originy="-80" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="47" />
+    </sympin>
+    <sympin number="46" originx="4300" originy="-200" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-200" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P10/EI10/EO10/SCK00/SCL00/(TI07)/(TO07)" />
+      <text name="pindes" originx="4360" originy="-180" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="46" />
+    </sympin>
+    <sympin number="45" originx="4300" originy="-300" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-300" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P11/EI11/EO11/SI00/RXD0/TOOLRXD/SDA00/(TI06)/(TO06)" />
+      <text name="pindes" originx="4360" originy="-280" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="45" />
+    </sympin>
+    <sympin number="44" originx="4300" originy="-400" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-400" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P12/EI12/EO12/SO00/TXD0/TOOLTXD/(INTP5)/(TI05)/(TO05)" />
+      <text name="pindes" originx="4360" originy="-380" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="44" />
+    </sympin>
+    <sympin number="43" originx="4300" originy="-500" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-500" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P13/IVREF1/EO13/TXD2/SO20/(SDAA0)/(TI04)/(TO04)" />
+      <text name="pindes" originx="4360" originy="-480" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="43" />
+    </sympin>
+    <sympin number="42" originx="4300" originy="-600" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-600" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P14/VCOUT1/EO14/RXD2/SI20/SDA20/(SCLA0)/(TI03)/(TO03)" />
+      <text name="pindes" originx="4360" originy="-580" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="42" />
+    </sympin>
+    <sympin number="41" originx="4300" originy="-700" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-700" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P15/EO15/SCK20/SCL20/(TI02)/(TO02)" />
+      <text name="pindes" originx="4360" originy="-680" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="41" />
+    </sympin>
+    <sympin number="40" originx="4300" originy="-800" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-800" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P16/EO16/CCD00/TI01/TO01/INTP5/(SI00)/(RXD0)" />
+      <text name="pindes" originx="4360" originy="-780" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="40" />
+    </sympin>
+    <sympin number="39" originx="4300" originy="-900" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-900" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P17/EO17/CCD01/TI02/TO02/(SO00)/(TXD0)" />
+      <text name="pindes" originx="4360" originy="-880" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="39" />
+    </sympin>
+    <sympin number="38" originx="4300" originy="-1000" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1000" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P55/(PCLBUZ1)/(SCK00)" />
+      <text name="pindes" originx="4360" originy="-980" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="38" />
+    </sympin>
+    <sympin number="37" originx="4300" originy="-1100" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1100" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P54" />
+      <text name="pindes" originx="4360" originy="-1080" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="37" />
+    </sympin>
+    <sympin number="36" originx="4300" originy="-1200" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1200" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P53/(INTP11)" />
+      <text name="pindes" originx="4360" originy="-1180" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="36" />
+    </sympin>
+    <sympin number="35" originx="4300" originy="-1300" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1300" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P52/(INTP10)" />
+      <text name="pindes" originx="4360" originy="-1280" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="35" />
+    </sympin>
+    <sympin number="34" originx="4300" originy="-1400" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1400" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P51/EI51/EO51/CCD02/INTP2/SO11" />
+      <text name="pindes" originx="4360" originy="-1380" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="34" />
+    </sympin>
+    <sympin number="33" originx="4300" originy="-1500" rotation="0" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="4270" originy="-1500" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P50/TS00/EI50/EO50/CCD03/INTP1/SI11/SDA11" />
+      <text name="pindes" originx="4360" originy="-1480" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="33" />
+    </sympin>
+    <sympin number="64" originx="1500" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1500" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P140/PCLBUZ0/INTP6" />
+      <text name="pindes" originx="1480" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="64" />
+    </sympin>
+    <sympin number="63" originx="1600" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1600" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P141/PCLBUZ1/INTP7" />
+      <text name="pindes" originx="1580" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="63" />
+    </sympin>
+    <sympin number="62" originx="1700" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1700" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P00/TS26/EI00/TI00" />
+      <text name="pindes" originx="1680" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="62" />
+    </sympin>
+    <sympin number="61" originx="1800" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1800" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P01/TS27/EI01/EO01/TO00" />
+      <text name="pindes" originx="1780" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="61" />
+    </sympin>
+    <sympin number="60" originx="1900" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="1900" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P02/ANI17/TS28/SO10/TXD1" />
+      <text name="pindes" originx="1880" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="60" />
+    </sympin>
+    <sympin number="59" originx="2000" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2000" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P03/ANI16/TS29/SI10/RXD1/SDA10" />
+      <text name="pindes" originx="1980" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="59" />
+    </sympin>
+    <sympin number="58" originx="2100" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2100" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P04/SCK10/SCL10" />
+      <text name="pindes" originx="2080" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="58" />
+    </sympin>
+    <sympin number="57" originx="2200" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2200" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P130" />
+      <text name="pindes" originx="2180" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="57" />
+    </sympin>
+    <sympin number="56" originx="2300" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2300" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P20/ANI0/AVREFP/EI20" />
+      <text name="pindes" originx="2280" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="56" />
+    </sympin>
+    <sympin number="55" originx="2400" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2400" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P21/ANI1/AVREFM/EI21" />
+      <text name="pindes" originx="2380" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="55" />
+    </sympin>
+    <sympin number="54" originx="2500" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2500" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P22/ANI2/ANO0/TS20/EI22" />
+      <text name="pindes" originx="2480" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="54" />
+    </sympin>
+    <sympin number="53" originx="2600" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2600" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P23/ANI3/ANO1/IVREF0/TS21/EI23" />
+      <text name="pindes" originx="2580" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="53" />
+    </sympin>
+    <sympin number="52" originx="2700" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2700" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P24/ANI4/TS22" />
+      <text name="pindes" originx="2680" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="52" />
+    </sympin>
+    <sympin number="51" originx="2800" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2800" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P25/ANI5/TS23" />
+      <text name="pindes" originx="2780" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="51" />
+    </sympin>
+    <sympin number="50" originx="2900" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="2900" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P26/ANI6/TS24" />
+      <text name="pindes" originx="2880" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="50" />
+    </sympin>
+    <sympin number="49" originx="3000" originy="1700" rotation="90" length="100" width="7.8740157480315" flipped="False">
+      <text name="pinname" originx="3000" originy="1670" style="Default" rotation="0" justify="right" flipped="False" hidden="False" data="P27/ANI7/TS25" />
+      <text name="pindes" originx="2980" originy="1760" style="Default" rotation="0" justify="lowerleft" flipped="False" hidden="False" data="49" />
+    </sympin>
+  </symbol>
+  <component name="R7F100GLF2DFA#HA0" designatorprefix="IC" height="62.992125984251" footprint="QFP65P1400X1400X160-64N">
+    <comppin designator="1" sympin="1" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P120/ANI19/IVCMP1/EI120" />
+    <comppin designator="2" sympin="2" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P43/CLKA1" />
+    <comppin designator="3" sympin="3" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P42/TXDA1/TI04/TO04" />
+    <comppin designator="4" sympin="4" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P41/RXDA1/TI07/TO07" />
+    <comppin designator="5" sympin="5" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P40/TOOL0" />
+    <comppin designator="6" sympin="6" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="|RESET" />
+    <comppin designator="7" sympin="7" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P124/XT2/EXCLKS" />
+    <comppin designator="8" sympin="8" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P123/XT1" />
+    <comppin designator="9" sympin="9" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P137/EI137/INTP0" />
+    <comppin designator="10" sympin="10" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P122/X2/EXCLK/EI122" />
+    <comppin designator="11" sympin="11" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P121/X1/VBAT/EI121" />
+    <comppin designator="12" sympin="12" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="REGC" />
+    <comppin designator="13" sympin="13" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="VSS" />
+    <comppin designator="14" sympin="14" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="EVSS0" />
+    <comppin designator="15" sympin="15" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="VDD" />
+    <comppin designator="16" sympin="16" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="EVDD0" />
+    <comppin designator="17" sympin="17" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P60/EO60/CCD04/SCLA0" />
+    <comppin designator="18" sympin="18" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P61/EO61/CCD05/SDAA0" />
+    <comppin designator="19" sympin="19" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P62/CCD06/SCLA1" />
+    <comppin designator="20" sympin="20" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P63/CCD07/SDAA1" />
+    <comppin designator="21" sympin="21" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P31/TS01/EI31/TI03/TO03/INTP4/(PCLBUZ0)" />
+    <comppin designator="22" sympin="22" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P77/TS09/KR7/INTP11/(TXD2)" />
+    <comppin designator="23" sympin="23" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P76/TS08/KR6/INTP10/(RXD2)" />
+    <comppin designator="24" sympin="24" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P75/TS07/KR5/INTP9/SCK01/SCL01" />
+    <comppin designator="25" sympin="25" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P74/TS06/KR4/INTP8/SI01/SDA01" />
+    <comppin designator="26" sympin="26" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P73/TS05/KR3/SO01" />
+    <comppin designator="27" sympin="27" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P72/TS04/KR2/SO21/TXDA0" />
+    <comppin designator="28" sympin="28" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P71/TS03/KR1/SI21/SDA21/RXDA0" />
+    <comppin designator="29" sympin="29" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P70/TS02/RIN0/KR0/SCK21/SCL21" />
+    <comppin designator="30" sympin="30" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P06/TS11/TI06/TO06/CLKA0" />
+    <comppin designator="31" sympin="31" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P05/TS10/TI05/TO05" />
+    <comppin designator="32" sympin="32" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P30/VCOUT0/TSCAP/EI30/INTP3/RTC1HZ/SCK11/SCL11" />
+    <comppin designator="33" sympin="33" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P50/TS00/EI50/EO50/CCD03/INTP1/SI11/SDA11" />
+    <comppin designator="34" sympin="34" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P51/EI51/EO51/CCD02/INTP2/SO11" />
+    <comppin designator="35" sympin="35" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P52/(INTP10)" />
+    <comppin designator="36" sympin="36" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P53/(INTP11)" />
+    <comppin designator="37" sympin="37" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P54" />
+    <comppin designator="38" sympin="38" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P55/(PCLBUZ1)/(SCK00)" />
+    <comppin designator="39" sympin="39" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P17/EO17/CCD01/TI02/TO02/(SO00)/(TXD0)" />
+    <comppin designator="40" sympin="40" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P16/EO16/CCD00/TI01/TO01/INTP5/(SI00)/(RXD0)" />
+    <comppin designator="41" sympin="41" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P15/EO15/SCK20/SCL20/(TI02)/(TO02)" />
+    <comppin designator="42" sympin="42" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P14/VCOUT1/EO14/RXD2/SI20/SDA20/(SCLA0)/(TI03)/(TO03)" />
+    <comppin designator="43" sympin="43" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P13/IVREF1/EO13/TXD2/SO20/(SDAA0)/(TI04)/(TO04)" />
+    <comppin designator="44" sympin="44" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P12/EI12/EO12/SO00/TXD0/TOOLTXD/(INTP5)/(TI05)/(TO05)" />
+    <comppin designator="45" sympin="45" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P11/EI11/EO11/SI00/RXD0/TOOLRXD/SDA00/(TI06)/(TO06)" />
+    <comppin designator="46" sympin="46" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P10/EI10/EO10/SCK00/SCL00/(TI07)/(TO07)" />
+    <comppin designator="47" sympin="47" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P146" />
+    <comppin designator="48" sympin="48" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P147/ANI18/IVCMP0/EI147" />
+    <comppin designator="49" sympin="49" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P27/ANI7/TS25" />
+    <comppin designator="50" sympin="50" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P26/ANI6/TS24" />
+    <comppin designator="51" sympin="51" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P25/ANI5/TS23" />
+    <comppin designator="52" sympin="52" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P24/ANI4/TS22" />
+    <comppin designator="53" sympin="53" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P23/ANI3/ANO1/IVREF0/TS21/EI23" />
+    <comppin designator="54" sympin="54" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P22/ANI2/ANO0/TS20/EI22" />
+    <comppin designator="55" sympin="55" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P21/ANI1/AVREFM/EI21" />
+    <comppin designator="56" sympin="56" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P20/ANI0/AVREFP/EI20" />
+    <comppin designator="57" sympin="57" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P130" />
+    <comppin designator="58" sympin="58" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P04/SCK10/SCL10" />
+    <comppin designator="59" sympin="59" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P03/ANI16/TS29/SI10/RXD1/SDA10" />
+    <comppin designator="60" sympin="60" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P02/ANI17/TS28/SO10/TXD1" />
+    <comppin designator="61" sympin="61" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P01/TS27/EI01/EO01/TO00" />
+    <comppin designator="62" sympin="62" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P00/TS26/EI00/TI00" />
+    <comppin designator="63" sympin="63" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P141/PCLBUZ1/INTP7" />
+    <comppin designator="64" sympin="64" pinswap="0" gateswap="0" gate="1" group="1" side="" type="Any" name="P140/PCLBUZ0/INTP6" />
+    <attached_symbol gate="1" name="R7F100GLF2DFA#HA0" />
+    <pinmap designator="1" footprintpin="1" />
+    <pinmap designator="2" footprintpin="2" />
+    <pinmap designator="3" footprintpin="3" />
+    <pinmap designator="4" footprintpin="4" />
+    <pinmap designator="5" footprintpin="5" />
+    <pinmap designator="6" footprintpin="6" />
+    <pinmap designator="7" footprintpin="7" />
+    <pinmap designator="8" footprintpin="8" />
+    <pinmap designator="9" footprintpin="9" />
+    <pinmap designator="10" footprintpin="10" />
+    <pinmap designator="11" footprintpin="11" />
+    <pinmap designator="12" footprintpin="12" />
+    <pinmap designator="13" footprintpin="13" />
+    <pinmap designator="14" footprintpin="14" />
+    <pinmap designator="15" footprintpin="15" />
+    <pinmap designator="16" footprintpin="16" />
+    <pinmap designator="17" footprintpin="17" />
+    <pinmap designator="18" footprintpin="18" />
+    <pinmap designator="19" footprintpin="19" />
+    <pinmap designator="20" footprintpin="20" />
+    <pinmap designator="21" footprintpin="21" />
+    <pinmap designator="22" footprintpin="22" />
+    <pinmap designator="23" footprintpin="23" />
+    <pinmap designator="24" footprintpin="24" />
+    <pinmap designator="25" footprintpin="25" />
+    <pinmap designator="26" footprintpin="26" />
+    <pinmap designator="27" footprintpin="27" />
+    <pinmap designator="28" footprintpin="28" />
+    <pinmap designator="29" footprintpin="29" />
+    <pinmap designator="30" footprintpin="30" />
+    <pinmap designator="31" footprintpin="31" />
+    <pinmap designator="32" footprintpin="32" />
+    <pinmap designator="33" footprintpin="33" />
+    <pinmap designator="34" footprintpin="34" />
+    <pinmap designator="35" footprintpin="35" />
+    <pinmap designator="36" footprintpin="36" />
+    <pinmap designator="37" footprintpin="37" />
+    <pinmap designator="38" footprintpin="38" />
+    <pinmap designator="39" footprintpin="39" />
+    <pinmap designator="40" footprintpin="40" />
+    <pinmap designator="41" footprintpin="41" />
+    <pinmap designator="42" footprintpin="42" />
+    <pinmap designator="43" footprintpin="43" />
+    <pinmap designator="44" footprintpin="44" />
+    <pinmap designator="45" footprintpin="45" />
+    <pinmap designator="46" footprintpin="46" />
+    <pinmap designator="47" footprintpin="47" />
+    <pinmap designator="48" footprintpin="48" />
+    <pinmap designator="49" footprintpin="49" />
+    <pinmap designator="50" footprintpin="50" />
+    <pinmap designator="51" footprintpin="51" />
+    <pinmap designator="52" footprintpin="52" />
+    <pinmap designator="53" footprintpin="53" />
+    <pinmap designator="54" footprintpin="54" />
+    <pinmap designator="55" footprintpin="55" />
+    <pinmap designator="56" footprintpin="56" />
+    <pinmap designator="57" footprintpin="57" />
+    <pinmap designator="58" footprintpin="58" />
+    <pinmap designator="59" footprintpin="59" />
+    <pinmap designator="60" footprintpin="60" />
+    <pinmap designator="61" footprintpin="61" />
+    <pinmap designator="62" footprintpin="62" />
+    <pinmap designator="63" footprintpin="63" />
+    <pinmap designator="64" footprintpin="64" />
+    <text name="Datasheet" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="https://www.renesas.com/us/en/products/microcontrollers-microprocessors/rl78-low-power-8-16-bit-mcus/rl78g23-new-generation-rl78-general-purpose-microcontrollers-further-refined-low-power-performance-and" />
+    <text name="Description" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="The RL78/G23 microcontroller group is a new generation of the RL78 family of microcontrollers, with 41uA/MHz CPU operation. The RL78/G23 group has the industrys lowest power consumption with 210nA at stop (4KB SRAM retention), and a snooze mode sequencer which significantly reduces power consumption during intermittent operation. The RL78/G23 group features a wide operating voltage range of 1.6V to 5.5V at up to 32MHz, a broad range of package pin counts from 30 pins to 128 pins, and up to 768KB of flash m" />
+    <text name="Manufacturer_Name" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="Renesas Electronics" />
+    <text name="Manufacturer_Part_Number" originx="4350" originy="1800" style="Default" rotation="0" justify="left" flipped="False" hidden="False" data="R7F100GLF2DFA#HA0" />
+    <text name="Mouser Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Mouser Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Arrow Part Number" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+    <text name="Arrow Price/Stock" originx="0" originy="0" style="Default" rotation="0" justify="" flipped="False" hidden="True" data="" />
+  </component>
+</quadcept_library>
