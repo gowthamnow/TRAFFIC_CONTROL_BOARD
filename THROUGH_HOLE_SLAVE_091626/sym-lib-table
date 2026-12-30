@@ -19,4 +19,6 @@
   (lib (name "TSW-107-14-T-D")(type "KiCad")(uri "F:/kicad/Ext_Library/SYMBOL/TSW-107-14-T-D.kicad_sym")(options "")(descr ""))
   (lib (name "SN74LVC1G126DCKR")(type "KiCad")(uri "F:/kicad/Ext_Library/SYMBOL/SN74LVC1G126DCKR.kicad_sym")(options "")(descr ""))
   (lib (name "SFH11-PBPC-D05-RA-BK")(type "KiCad")(uri "F:/kicad/Ext_Library/SYMBOL/SFH11-PBPC-D05-RA-BK.kicad_sym")(options "")(descr ""))
+  (lib (name "R7F100GLF2DFA#HA0")(type "KiCad")(uri "${KIPRJMOD}/../FOOTPRINT_091626/FOOTPRINT/R7F100GLF2DFA#HA0/KiCad/R7F100GLF2DFA#HA0.kicad_sym")(options "")(descr ""))
+  (lib (name "R7F100GLF2DFA_CLEAN")(type "KiCad")(uri "${KIPRJMOD}/deva_lib_custom_mcu.kicad_sym")(options "")(descr ""))
 )

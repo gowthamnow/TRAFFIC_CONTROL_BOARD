@@ -2,6 +2,7 @@
 	(version 7)
 	(lib (name "DOWNLOADED_FOOTPRINT")(type "KiCad")(uri "${KIPRJMOD}/../FOOTPRINT_091626/FOOTPRINT")(options "")(descr ""))
 	(lib (name "DEVA")(type "KiCad")(uri "${KIPRJMOD}/../FOOTPRINT_091626/FOOTPRINT")(options "")(descr ""))
+	(lib (name "R7F100GLF2DFA#HA0")(type "KiCad")(uri "${KIPRJMOD}/../FOOTPRINT_091626/FOOTPRINT/R7F100GLF2DFA#HA0/KiCad")(options "")(descr ""))
 	(lib (name "deva_lib")(type "KiCad")(uri "${KIPRJMOD}/deva_lib.pretty")(options "")(descr ""))
 	(lib (name "Library")(type "KiCad")(uri "${KIPRJMOD}/deva_lib.pretty/Library.pretty")(options "")(descr ""))
 )
